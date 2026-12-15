@@ -11,10 +11,9 @@ Do not update any of these without first testing the new version in a scratch pr
 
 | Component | Pin | Source of the pin |
 |---|---|---|
-| Baldur's Gate 3 | Steam app 1086940, build **27290467** (`Data/` contains `Patch8_HotFix11.pak`). **Pinned by the owner 2026-12-16.** | Steam `appmanifest_1086940.acf` on the owner's Linux machine, 2026-12-15 |
-| BG3 Toolkit | Steam app 2934770, build **19988805** | Steam `appmanifest_2934770.acf`, same machine |
-| Version string `4.1.1.7854485` | Given by the owner on 2026-12-16 in answer to the Toolkit/unlock question. It has the shape of a BG3 game/Toolkit version number, so **which component it belongs to is to be confirmed in M1.0** (game main menu, Toolkit About box, or the unlock) | owner |
-| BG3 Toolkit Unlocked | **Not pinned until the line above is resolved.** Record version, download source, and file hash here | owner |
+| Baldur's Gate 3 | Steam app 1086940, build **27290467**, main-menu version **4.1.1.7854485** (`Data/` contains `Patch8_HotFix11.pak`). Pinned by the owner 2026-12-16 | Steam `appmanifest_1086940.acf`; version string from the owner |
+| BG3 Toolkit | Steam app 2934770, build **19988805**, `Glasses.exe` version **4.1.1.6931813**. Stock `EditorFramework.dll` sha256 `317c2fac6fa21e30321f8e4be584d44231a267f5c5f4b37f870f7267022c2734` (1,475,072 bytes) | Steam `appmanifest_2934770.acf`; version string read from `Glasses.exe`, 2026-12-16 |
+| BG3 Toolkit Unlocked | **Not installed, not pinned.** Nexus Mods, Baldur's Gate 3 mod 12021. Record here: version, file name, sha256 of the downloaded archive and of its `EditorFramework.dll`, and the Toolkit version it states it supports | owner download (Nexus needs a login) |
 | KOTOR 1 | Steam app 32370, build 4143502; `swkotor.exe` hash in `docs/kotor-reference/manifest.json` | extraction run 2026-12-15 |
 | Python | 3.10 or newer (developed on 3.14) | |
 | PyYAML | 6.x (`requirements.txt`) | |
@@ -64,7 +63,28 @@ Expected: `self-test: 30/30 ok`.
 
 ### 5. BG3 Toolkit Unlocked (Toolkit machine)
 
-**To be written and verified in M1.0.** The unlock's version and install procedure have not been confirmed on any BOTOR machine yet, and this document does not guess them. M1.0 records: where it was downloaded, the exact version and file hash, the install steps as actually performed, and how to confirm it is active (level/save/custom-campaign write access available in the Toolkit).
+**Not done yet (M1.0).** What is known so far, from secondary sources only (the mod page could not be read by automation):
+
+- It is Nexus Mods BG3 mod 12021. It ships a replacement `EditorFramework.dll` for the Toolkit folder; when active, the Toolkit's title bar shows "(Dev)".
+- A replacement DLL is tied to a Toolkit build. One source lists a requirement of Toolkit 4.1.1.5854927, which is older than the installed 4.1.1.6931813. **Before installing, read the mod page for the Toolkit version the current file supports.** If it does not match the pinned Toolkit build, stop and log it in `RISKS.md`.
+
+Procedure once the file is downloaded and the version matches:
+
+1. Record the archive's sha256 and the mod version in the pins table.
+2. Back up the stock DLL: copy `EditorFramework.dll` in the Toolkit folder to `EditorFramework.dll.stock` (its sha256 must equal the pin above).
+3. Copy the mod's `EditorFramework.dll` into the Toolkit folder.
+4. Launch the Toolkit; confirm "(Dev)" in the title bar and that level editing is available.
+5. In Steam, set the Toolkit to update only on launch: a Toolkit update or "Verify integrity" restores the stock DLL.
+
+### 5a. Running the Toolkit on Linux (this machine)
+
+State on 2026-12-16:
+
+- The Toolkit is a .NET Framework 4.7.1 (WPF) application. Its Proton prefix is `steamapps/compatdata/2934770`, created by Proton-CachyOS (`CachyOS-11.0-100`), using Wine Mono for .NET.
+- **Test launch:** `Glasses.exe` started directly with that Proton build and no launch options stayed running for 100 seconds with no crash or unhandled exception in the Wine log. Whether the window is usable (project browser, viewport, saving) has **not** been checked by a human.
+- **No Steam launch options are set and none are known to be required.** Do not add any until a concrete failure shows which one is needed; record the failure and the fix here.
+- `protontricks` cannot currently target this prefix (it fails reading Steam's `appinfo.vdf`), so prefix tweaks would need another route.
+- If the Toolkit misbehaves under Wine Mono (blank panels, crashes in WPF), the usual remedy is real .NET Framework 4.8 in the prefix. Not done; try only if needed and log the result.
 
 ### 6. Smoke test (Toolkit machine)
 
@@ -84,4 +104,4 @@ Decision: binary mod assets (`.lsf`, `.dds`, `.gr2`, `.wem`, images, level data;
 
 | Machine | OS | Role | Notes |
 |---|---|---|---|
-| owner's desktop | Linux (CachyOS) | docs/scripts; games installed via Steam | `git-lfs` and `gh` not installed as of 2026-12-15. Whether the Toolkit runs here (Proton) is unknown: open question |
+| owner's desktop | Linux (CachyOS) | everything: docs/scripts and the Toolkit (under Proton) | Steam library on `/mnt/4tb-NVME/SteamGames`. `git-lfs` 3.8.1 installed 2026-12-16. `gh` not installed. Toolkit starts under Proton-CachyOS; usability not yet confirmed by the owner |
