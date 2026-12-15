@@ -119,9 +119,11 @@ State on 2026-12-15:
     6. Run `ndp48-x86-x64-allos-enu.exe /sfxlang:1027 /q /norestart` with `WINEDLLOVERRIDES=fusion=b` (from `~/.cache/winetricks/dotnet48`).
     7. `winetricks -q mscoree=native win10`
   - Plain `winetricks -q dotnet48` fails here unless step 4 is done between its Mono removal and its .NET 4.0 step.
-  - **Not yet known:** whether the Toolkit and Larian's launcher run correctly on Microsoft .NET in this prefix, and whether it changes the viewport problem. The live prefix has not been converted yet.
+  - **Live prefix converted 2026-12-15** with this procedure: `.NET Framework 4.8.03761`, Wine Mono removed, `mscoree` native, prefix version unchanged (`CachyOS-11.0-100`), Toolkit configuration and game profile folders intact.
+  - A Proton update (new prefix version) may restore the symlinks or reinstall Wine Mono. After any Proton change, check `Version` under `HKLM\Software\Microsoft\NET Framework Setup\NDP\v4\Full` and repeat the procedure if needed.
+  - **Not yet known:** whether the Toolkit, Larian's launcher and the game run correctly on Microsoft .NET in this prefix, and whether it changes the viewport problem.
 - `protontricks` 1.14.1 does not work on this machine: Steam keeps its app cache in `appcache/appinfo/` and protontricks looks for `appcache/appinfo.vdf`. Use `winetricks` directly with Proton's Wine (`WINEPREFIX=<compatdata>/1086940/pfx WINE=<proton>/files/bin/wine WINESERVER=<proton>/files/bin/wineserver`).
-- **Prefix backup:** `compatdata/1086940.bak-2026-12-16-pre-dotnet48` is a full copy of the game's prefix from before the .NET attempts. The copy the failed install left behind was deleted on 2026-12-15.
+- **Prefix backups:** `compatdata/1086940.bak-2026-12-15-pre-dotnet48-live` is the prefix immediately before the .NET 4.8 conversion (Wine Mono, Toolkit configured); restore it to go back to Wine Mono. `compatdata/1086940.bak-2026-12-16-pre-dotnet48` is older (before the Toolkit Data DLC and Toolkit configuration). The copy the failed install left behind was deleted on 2026-12-15.
 - Before changing anything in the game's prefix: close the game and the Toolkit, and copy `compatdata/1086940` first.
 
 ### 6. Smoke test (Toolkit machine)

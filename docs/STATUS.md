@@ -22,14 +22,14 @@ Always current. Rewritten by `/handoff` at the end of every chat.
 
 ## Next
 
-1. Convert the live prefix to Microsoft .NET Framework 4.8 using the verified procedure in `SETUP.md` 5a (owner's instruction; waiting on who runs it).
-2. Then the owner starts the Toolkit, opens the scratch project and a level, and reports what the viewport shows; read the Toolkit logs and `~/steam-2934770-*.log` before proposing anything further.
+1. Owner starts the game once (launcher and profile still fine?) and then the Toolkit: open the scratch project and a level, report what the viewport shows and whether it crashes.
+2. Read the Toolkit logs and `~/steam-2934770-*.log` from that run before proposing anything further.
 
 ## Blocked
 
-- **Viewport shows nothing and opening a level ends in a crash** (Wine Mono, WPF acceleration off). Cause not established; see the `RISKS.md` log for what the logs show.
-- WPF hardware acceleration must stay **off** in this setup: with it on, the engine cannot create its Direct3D 11 device at all (3 of 3 launches).
-- A prefix copy with Microsoft .NET 4.8 installed exists at `compatdata/1086940.exp-dotnet48`. It was made from the pre-change backup, so it lacks the Toolkit's saved configuration; it is a test copy, not a replacement for the live prefix.
+- **Viewport showed nothing and opening a level ended in a crash** under Wine Mono. The live prefix now has Microsoft .NET Framework 4.8 (converted 2026-12-15); whether that changes it is untested.
+- WPF hardware acceleration stays **off**: with it on (under Wine Mono) the engine could not create its Direct3D 11 device in 3 of 3 launches. Not retested on Microsoft .NET.
+- To return to Wine Mono: restore `compatdata/1086940.bak-2026-12-15-pre-dotnet48-live`.
 
 ## Rule added after this session
 
@@ -37,7 +37,7 @@ Test launches of the Toolkit open windows on the owner's desktop. Announce them 
 
 ## Open questions for the owner
 
-1. Who converts the live prefix to .NET 4.8: the owner, or the assistant with the verified procedure?
+1. Results of the first runs on Microsoft .NET (game, then Toolkit).
 2. Test setup for M1: custom test level or spawning into a vanilla area?
 
 ## In-game checks awaiting the owner
