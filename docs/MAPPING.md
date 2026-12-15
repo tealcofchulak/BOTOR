@@ -14,12 +14,12 @@ Every mapping decision, with rationale, so every chat decides the same way. Rule
 |---|---|---|---|---|
 | MAP-001 | Models, textures, audio, VO | Original placeholders; text for voice | policy | decided |
 | MAP-002 | Force powers (`spells.2da`) | BG3 spells | native | decided |
-| MAP-003 | Force point cost, no spell slots | Custom `ForcePoint` action resource | custom | proposed |
+| MAP-003 | Force point cost, no spell slots | Custom `ForcePoint` action resource | custom | decided |
 | MAP-004 | Lightsabers, vibroblades, melee (`baseitems.2da`) | BG3 melee weapons | native | decided |
 | MAP-005 | Blasters (`baseitems.2da`) | BG3 ranged weapons, crossbow family | native | decided |
 | MAP-006 | Round-based real-time-with-pause combat | BG3 turn-based action economy | native | proposed |
 | MAP-007 | Light/Dark alignment and corruption | Custom alignment score + tiered statuses | custom | proposed |
-| MAP-008 | K1 damage types | BG3 damage types (fixed set) | native | proposed |
+| MAP-008 | K1 damage types | BG3 damage types (fixed set) | native | decided (M1 part) |
 | MAP-009 | Six player classes (`classes.2da`) | New BG3 classes | custom data | proposed |
 | MAP-010 | Species (`racialtypes.2da`) | BG3 races | native | proposed |
 | MAP-011 | XP curve and level range (`exptable.2da`) | BG3 levelling | native + risk | proposed |
@@ -34,6 +34,7 @@ Every mapping decision, with rationale, so every chat decides the same way. Rule
 **Status:** decided
 
 Models, textures, VFX, sound and voice may be placeholders. Dialogue ships as text; no voice acting is required. Placeholders are original work or vanilla BG3 assets referenced in place (never extracted and redistributed). K1 / Star Wars assets and other authors' mod assets are not copied. Any third-party material must be listed in the entry's `third_party` field.
+**Placeholder direction (owner, 2026-12-16):** reuse vanilla BG3 visuals in place with BOTOR names and text: longsword for the lightsaber, hand crossbow for the blaster, stock spell VFX for powers. Original models come later (M8) if wanted.
 **Rationale:** owner's principle 3 and the IP constraints; keeps the mod buildable long before art exists.
 **Used by:** reg:weapon.lightsaber, reg:weapon.blaster_pistol, reg:npc.poc_test_character, reg:npc.poc_blaster_enemy
 
@@ -55,19 +56,25 @@ Each K1 Force power is a row of `spells.2da` with `usertype` 1 (44 such rows in 
 **Used by:** reg:power.force_push, reg:system.force_points
 
 ### MAP-003 — Force cost model: a Force point pool
-**Status:** proposed
+**Status:** decided
 
-K1 powers cost Force points (`spells.2da.forcepoints`, 0–25 in the extracted rows) and there are no spell slots. Each Jedi class has a `forcedie` in `classes.2da` (Guardian 4, Consular 8, Sentinel 6; non-Jedi 0).
+Approved by the owner on 2026-12-16: "Force Points = Magic Points".
 
-**Proposal (A, recommended):** a custom BG3 action resource `BOTOR_ForcePoint` (the same engine feature as Ki Points and Sorcery Points). Powers pay their K1 `forcepoints` value 1:1 so costs stay traceable to the table. No spell slots, no spell levels gating casts; power access is gated by class level (MAP-002).
+K1 data: powers cost Force points (`spells.2da.forcepoints`, 0–25 in the extracted rows) and there are no spell slots. Each Jedi class has a `forcedie` in `classes.2da` (Guardian 4, Consular 8, Sentinel 6; non-Jedi 0).
 
-Open parameters, to be settled when this is approved:
-- **Pool size.** K1's maximum-FP formula is engine behaviour (**unverified**). Proposed BOTOR rule: per Jedi class level, gain `forcedie` + Wisdom modifier Force points (mirrors how BG3 grants HP from hit dice).
-- **Regeneration.** K1 regenerates FP over time (**unverified** rate). Proposed: regain a small amount at the start of each of your turns in combat, full restore on short rest. Exact number is tuned in M5.
-- **M1 simplification:** fixed pool on the test character, full restore on short rest, no per-turn regeneration.
+**Decision:**
+- One shared pool per character: a custom BG3 action resource `BOTOR_ForcePoint` (the same engine feature as Ki Points and Sorcery Points).
+- Powers pay their K1 `forcepoints` value 1:1, so costs stay traceable to the table. No spell slots and no spell levels.
+- **The pool refills fully on a short rest.** That is the baseline for every character.
+- **Refilling over time is not baseline.** It is something individual feats, classes, races and items may grant (for example a passive that restores some Force points at the start of each turn). Each such source is its own registry entry depending on reg:system.force_points.
+- M1: a fixed pool on the test character, short-rest refill only.
 
-**Alternatives rejected:** (B) spell slots — contradicts K1 and the owner's seed; (C) per-power cooldowns — native but loses the shared-pool trade-off that defines K1 Force use.
-**Why custom:** nothing native is a shared, numeric, regenerating pool with per-spell costs; a custom action resource is the smallest custom piece that gives it.
+Still open (settled in M3/M5 design, not blocking M1):
+- **Pool size by level.** K1's maximum-FP formula is engine behaviour (**unverified**). Draft: per Jedi class level, gain `forcedie` + Wisdom modifier Force points.
+- Which feats/classes/races/items grant refill over time, and how much.
+
+**Alternatives rejected:** spell slots (contradicts K1 and the owner's seed); per-power cooldowns (loses the shared-pool trade-off).
+**Why custom:** nothing native is a shared numeric pool with per-spell costs; a custom action resource is the smallest custom piece that gives it.
 **Used by:** reg:system.force_points, reg:power.force_push
 
 ### MAP-004 — Melee weapons
@@ -127,9 +134,20 @@ Structural precedent in BG3: Oathbreaker (choice-driven state change with mechan
 **Used by:** reg:system.alignment
 
 ### MAP-008 — Damage types
-**Status:** proposed
+**Status:** decided
 
-BG3's damage type list is fixed; new types cannot be added. K1's types are listed in `iprp_damagetype.2da`. A full table is due in M2. **Needed for M1:** what a lightsaber and a blaster bolt deal. Recommendation: lightsaber → Radiant, blaster → Fire (both read as "energy", both have distinct native hit VFX, and neither collides with the Lightning used by Force lightning powers). Owner to confirm (open question in `docs/STATUS.md`).
+BG3's damage type list is fixed; new types cannot be added. K1's types are listed in `iprp_damagetype.2da`.
+
+**Decided for M1 (owner, 2026-12-16):** lightsaber → **Radiant**, blaster bolt → **Fire**. Both read as "energy", have distinct native hit VFX, and do not collide with the Lightning used by Force lightning powers.
+
+**Owner's condition:** Radiant here is only a damage label. It must not carry D&D's holy-damage behaviour: no extra damage against undead, fiends or "evil" characters, and none of the vanilla radiant-triggered riders. In practice:
+- BOTOR weapons deal plain Radiant damage with no conditional bonus dice or on-hit riders tied to creature type or alignment;
+- BOTOR creatures get no Radiant (or Fire) vulnerability, resistance or sensitivity merely because of their type; any such property must be a deliberate, registered decision;
+- vanilla items and passives that react to Radiant damage are not granted to BOTOR characters;
+- the M1 checklist includes a step that checks the combat log for unexpected bonus damage.
+
+**Still to do (M2):** the full K1 → BG3 damage type table for the remaining types.
+**Used by:** reg:weapon.lightsaber, reg:weapon.blaster_pistol
 
 ### MAP-009 — Classes
 **Status:** proposed

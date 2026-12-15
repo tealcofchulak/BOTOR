@@ -11,9 +11,10 @@ Do not update any of these without first testing the new version in a scratch pr
 
 | Component | Pin | Source of the pin |
 |---|---|---|
-| Baldur's Gate 3 | Steam app 1086940, build **27290467** (`Data/` contains `Patch8_HotFix11.pak`). In-game version string: **TO RECORD in M1.0** | Steam `appmanifest_1086940.acf` on the owner's Linux machine, 2026-12-15 |
+| Baldur's Gate 3 | Steam app 1086940, build **27290467** (`Data/` contains `Patch8_HotFix11.pak`). **Pinned by the owner 2026-12-16.** | Steam `appmanifest_1086940.acf` on the owner's Linux machine, 2026-12-15 |
 | BG3 Toolkit | Steam app 2934770, build **19988805** | Steam `appmanifest_2934770.acf`, same machine |
-| BG3 Toolkit Unlocked | **NOT PINNED: open question.** Record version, download source, and file hash here | owner |
+| Version string `4.1.1.7854485` | Given by the owner on 2026-12-16 in answer to the Toolkit/unlock question. It has the shape of a BG3 game/Toolkit version number, so **which component it belongs to is to be confirmed in M1.0** (game main menu, Toolkit About box, or the unlock) | owner |
+| BG3 Toolkit Unlocked | **Not pinned until the line above is resolved.** Record version, download source, and file hash here | owner |
 | KOTOR 1 | Steam app 32370, build 4143502; `swkotor.exe` hash in `docs/kotor-reference/manifest.json` | extraction run 2026-12-15 |
 | Python | 3.10 or newer (developed on 3.14) | |
 | PyYAML | 6.x (`requirements.txt`) | |
@@ -40,7 +41,7 @@ cd BOTOR && python -m pip install -r requirements.txt
 
 On Arch-based systems install the package instead: `sudo pacman -S python-yaml`.
 
-The remote URL is **not set up yet** (open question in `STATUS.md`). Until it is, the repo exists only on the owner's Linux machine.
+Remote: `git@github.com:tealcofchulak/BOTOR.git` (private, GitHub, SSH). See `STATUS.md` for whether it has been created and pushed yet.
 
 ### 3. Verify
 
@@ -74,7 +75,7 @@ Expected: `self-test: 30/30 ok`.
 Decision: binary mod assets (`.lsf`, `.dds`, `.gr2`, `.wem`, images, level data; full list in `.gitattributes`) are stored with Git LFS.
 
 - Why LFS over a hash manifest: the repo is the only sync layer between machines. A hash manifest would need a second storage location and a fetch step that every chat has to remember; LFS keeps `git pull` sufficient.
-- Cost: every machine needs `git-lfs`, and the remote must support LFS with enough quota. If the chosen host cannot, revisit this decision (it is logged in `RISKS.md`).
+- Cost: every machine needs `git-lfs`. The remote is GitHub, which supports LFS with a limited free storage and bandwidth quota; if BOTOR's binaries outgrow it, revisit this decision (logged in `RISKS.md`).
 - Sources stay text wherever possible (LSX rather than LSF) so diffs and the registry checker can read them.
 - Built `.pak` files are never committed.
 - A machine without `git-lfs` must not commit binaries (they would be stored as plain Git objects). The checker prints a warning on such a machine.

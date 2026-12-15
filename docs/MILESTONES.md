@@ -7,8 +7,8 @@ In-game acceptance steps are run by the owner, who reports results; only then do
 | Milestone | State |
 |---|---|
 | M0 Bootstrap | done (2026-12-15) |
-| M1 PoC "one Force moment" | specified, blocked on open questions (see `STATUS.md`) |
-| M2–M8 | draft, awaiting owner approval |
+| M1 PoC "one Force moment" | specified; design decisions approved 2026-12-16; M1.0 blocked on the unlock pin (see `STATUS.md`) |
+| M2–M8 | arc approved 2026-12-16 as the working plan; milestones may be inserted or removed (see "Changing the plan") |
 
 ---
 
@@ -31,7 +31,7 @@ In-game acceptance steps are run by the owner, who reports results; only then do
 
 **Rules:** existing Force/lightsaber mods may be unpacked as structural references only. Nothing of theirs is copied or ported.
 
-**Dependencies:** M0; owner answers to the open questions in `STATUS.md`; approval of MAP-003 (cost model) and MAP-008 (damage types).
+**Dependencies:** M0; the unlock version pin and Toolkit machine (open in `STATUS.md`). MAP-003 (cost model) and MAP-008 (damage types) were approved on 2026-12-16.
 
 ### Sub-milestones
 
@@ -47,11 +47,11 @@ In-game acceptance steps are run by the owner, who reports results; only then do
 - *Acceptance:* steps F1–F4 below.
 
 **M1.2 — Placeholder lightsaber** (`weapon.lightsaber`)
-- `BOTOR_WPN_Lightsaber`: one-handed melee weapon, damage dice and crit values from `baseitems.2da` row 8, damage type per MAP-008, vanilla longsword visuals as placeholder.
+- `BOTOR_WPN_Lightsaber`: one-handed melee weapon, damage dice and crit values from `baseitems.2da` row 8, Radiant damage with no riders (MAP-008), vanilla longsword visuals as placeholder.
 - *Acceptance:* steps L1–L3.
 
 **M1.3 — Blaster and blaster enemy** (`weapon.blaster_pistol`, `npc.poc_blaster_enemy`)
-- `BOTOR_WPN_BlasterPistol`: ranged weapon in the hand-crossbow family, dice from `baseitems.2da` row 12; a hostile humanoid equipped with it.
+- `BOTOR_WPN_BlasterPistol`: ranged weapon in the hand-crossbow family, dice from `baseitems.2da` row 12, Fire damage; a hostile humanoid equipped with it.
 - *Acceptance:* steps B1–B3.
 
 **M1.4 — Integrated checklist** (`npc.poc_test_character`)
@@ -67,11 +67,12 @@ Setup (exact load/console steps are filled in by M1.0): enable only the M1 PoC m
 | F2 | Cast Force Push on the enemy | Cast succeeds; the enemy is pushed away from you (or resists on a successful save, shown in the combat log) |
 | F3 | Check Force points after the cast | Reduced by exactly the K1 cost (10) |
 | F4 | Cast until Force points are below the cost, then take a short rest | The spell becomes unusable when points are insufficient; after the short rest the pool is full again |
-| L1 | Inspect the lightsaber tooltip | Named as the BOTOR lightsaber; one-handed melee; damage 2d8 of the approved type |
+| L1 | Inspect the lightsaber tooltip | Named as the BOTOR lightsaber; one-handed melee; damage 2d8 Radiant, with no conditional bonus lines |
 | L2 | Attack the enemy with it in melee | Attack roll and damage appear in the combat log; damage falls within 2d8 + modifiers |
+| L2b | Hit the enemy several times and expand each damage entry in the combat log | Only weapon dice + ability modifier appear. No extra damage, vulnerability, or status triggered by the damage being Radiant |
 | L3 | Unequip and re-equip it; drop it and pick it up | No errors; item behaves like any weapon |
 | B1 | End your turn at range and let the enemy act | The enemy makes a ranged attack with the blaster (projectile from enemy to you) |
-| B2 | Read the combat log for that attack | A ranged weapon attack roll; on hit, damage within 1d6 + modifiers of the approved type |
+| B2 | Read the combat log for that attack | A ranged weapon attack roll; on hit, damage within 1d6 + modifiers, Fire |
 | B3 | Kill the enemy and loot it | The blaster pistol is in its inventory with a correct tooltip; you can equip and fire it |
 | V1 | Disable the PoC mod, load a vanilla save from before it was enabled | Loads and plays normally |
 | V2 | With the PoC enabled, start a normal new game and reach the first combat | Vanilla classes, spells and weapons are unchanged |
@@ -80,9 +81,15 @@ Report format: for each step, pass / fail, plus a screenshot or the combat-log l
 
 ---
 
-## M2+ — proposed arc (awaiting approval)
+## M2+ — approved working arc
 
-Order and split are proposals. Each milestone begins with a short design sub-milestone that turns the relevant `MAP-###` drafts into approved decisions and extracts any K1 data it needs.
+Approved by the owner on 2026-12-16 as the working plan, with the option to insert or remove milestones as needed.
+
+### Changing the plan
+
+Inserting, removing or reordering a milestone is one change that updates every reference in the same commit: this file (summary table, the milestone, the `Depends on` lines of others), `milestone:` fields in `docs/registry/`, milestone mentions in `docs/MAPPING.md`, `docs/STATUS.md`, `docs/RISKS.md`, `docs/kotor-reference/EXTRACTION.md` ("Needed by"), and `poc/README.md`. Find them with `grep -rn "M<#>" docs poc mod CLAUDE.md`. Do not renumber milestones that already have tags; insert as `M<#>a` or append instead.
+
+The split into sub-milestones below is still a proposal. Each milestone begins with a short design sub-milestone that turns the relevant `MAP-###` drafts into approved decisions and extracts any K1 data it needs.
 
 ### M2 — Core combat parity
 **Goal:** K1's weapon and combat table data running on BG3 rules.

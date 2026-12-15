@@ -12,8 +12,10 @@ entries:
     milestone: M1.1
     notes: >-
       Force point pool as a custom BG3 ActionResource (same engine feature as Ki/Sorcery
-      Points). Pool size, regeneration and rest behaviour are PROPOSED in MAP-003 and need
-      owner approval before M1.1. resref is the planned ActionResource name.
+      Points). Decided in MAP-003: K1 costs 1:1, full refill on short rest. Refill over time
+      is not baseline; feats/classes/races/items that grant it get their own entries
+      depending on this one. Pool size by level is still open (M3/M5). resref is the planned
+      ActionResource name.
 
   - id: system.alignment
     kind: system

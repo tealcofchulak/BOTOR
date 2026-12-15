@@ -5,22 +5,24 @@ entries:
     kotor_source: {file: baseitems.2da, row: 8}
     bg3_impl: BOTOR_WPN_Lightsaber
     depends_on: []
-    mapping: [MAP-004, MAP-001]
+    mapping: [MAP-004, MAP-008, MAP-001]
     status: proposed
     milestone: M1.2
     notes: >-
       Single-bladed lightsaber as a BG3 one-handed melee weapon. Damage dice and crit values
-      come from the cited row (numdice/dietoroll/critthreat/crithitmult). Model/VFX/sound:
-      original placeholder (see MAP-001), no third-party assets.
+      come from the cited row (numdice/dietoroll/critthreat/crithitmult). Damage type Radiant
+      with no creature-type or alignment riders (MAP-008). Visuals: vanilla longsword in
+      place (MAP-001), no third-party assets.
 
   - id: weapon.blaster_pistol
     kind: weapon
     kotor_source: {file: baseitems.2da, row: 12}
     bg3_impl: BOTOR_WPN_BlasterPistol
     depends_on: []
-    mapping: [MAP-005, MAP-001]
+    mapping: [MAP-005, MAP-008, MAP-001]
     status: proposed
     milestone: M1.3
     notes: >-
       Blaster pistol as a BG3 ranged weapon in the crossbow family (hand-crossbow slot
-      behaviour). Damage dice and crit values from the cited row. Placeholder visuals.
+      behaviour). Damage dice and crit values from the cited row. Damage type Fire (MAP-008).
+      Visuals: vanilla hand crossbow in place (MAP-001).
