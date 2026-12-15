@@ -22,18 +22,22 @@ Always current. Rewritten by `/handoff` at the end of every chat.
 
 ## Next
 
-1. Owner: install the "Baldur's Gate 3 Toolkit Data" DLC for the game in Steam (`SETUP.md` step 4), then confirm the game is still on build 27290467.
-2. Owner: start the Toolkit, enter the data path `S:\steamapps\common\Baldurs Gate 3\Data`, and report: accepted? Perforce prompt gone? menus still black?
-3. Then checks T1–T8, the scratch mod smoke test, the M1 test setup decision, and tag `m1.0-done`.
+1. Owner: remaining Toolkit checks T2–T8 below (T1 passed on 2026-12-16: the editor opens).
+2. Then the empty scratch mod smoke test in game, the M1 test setup decision, and tag `m1.0-done`.
 
 ## Blocked
 
-- **Toolkit data missing.** The game's `Data` folder has no `Editor` folder because the Toolkit Data DLC is not installed; the Toolkit therefore rejects the data path. Only the owner can install it (Steam UI, large download).
-- **Menu fix and configuration fix unconfirmed** until the Toolkit gets past its settings dialog.
+Nothing. Waiting on the owner's checks.
+
+## Confirmed by the owner (2026-12-16)
+
+- With the Toolkit Data DLC installed the data path is accepted and the editor opens.
+- No Perforce prompt (configuration fix in the unlock helper works).
+- Menus draw correctly (WPF hardware acceleration off in the shared prefix).
 
 ## Open questions for the owner
 
-1. After the DLC: is the data path accepted, is the Perforce prompt gone, are the menus still black?
+1. Does the title bar show "(Dev)" (T6), and do levels open and save (T7, T8)?
 2. Delete `compatdata/1086940.failed-dotnet48` (3.2 GB)?
 3. Test setup for M1: custom test level or spawning into a vanilla area?
 
@@ -43,7 +47,7 @@ Toolkit under Proton with the shared-prefix launch option set and the unlock pat
 
 | # | Step | Expected |
 |---|---|---|
-| T1 | In Steam, press Play on "Baldur's Gate 3 Toolkit" | A Toolkit window appears within a minute or two. A first-run configuration dialog (paths) may come first; note what it asks and what you entered |
+| T1 ✅ | In Steam, press Play on "Baldur's Gate 3 Toolkit" | A Toolkit window appears within a minute or two. A first-run configuration dialog (paths) may come first; note what it asks and what you entered |
 | T2 | Go through the start screen and create a new empty project called `BOTOR_Scratch` | The project is created and the main editor opens |
 | T3 | Open a few panels (root templates, stats editor) | Panels render and respond; no blank or black panels |
 | T4 | Save and close the Toolkit, reopen it | The scratch project is listed and opens |
