@@ -22,22 +22,26 @@ Always current. Rewritten by `/handoff` at the end of every chat.
 
 ## Next
 
-1. Owner: remaining Toolkit checks T2–T8 below (T1 passed on 2026-12-16: the editor opens).
-2. Then the empty scratch mod smoke test in game, the M1 test setup decision, and tag `m1.0-done`.
+1. Owner runs the A/B test below and reports; attach `~/steam-2934770.log`.
+2. Diagnose the crash from the managed exception in that log. No fix is proposed until the cause is read from it.
 
 ## Blocked
 
-Nothing. Waiting on the owner's checks.
+- **Opening a level crashes the Toolkit, and the viewport shows nothing** (owner, 2026-12-15 session at 16:22 local).
+  - Logs (`errors.*.txt`, `log.*.txt` in the Toolkit folder): the engine initialises Direct3D 11 on the GPU and loads level `WLD_Campfire_E` to the running state; two seconds later the editor raises `!CRITICAL!ASSERT! CRITICAL!` from `LSFrameworkPlugin::Helpers::Error` with no message and no stack, and the process tears down. The underlying exception is not in the Toolkit's own logs.
+  - Both logged sessions contain `RenderFrameDesc doesn't have a valid SwapChain width/height!` at startup. There is no log from a known-good run to compare with, so whether that is normal is unknown.
+  - Owner's hypothesis: turning off WPF hardware acceleration (done for the black menus) broke the viewport. Evidence so far: the Toolkit binaries host the viewport through `HwndHost` / `WindowsFormsHost` and do not use `D3DImage`, which argues against it, but nobody observed the viewport before the switch was set, so it is untested. The switch is now back to 0 for a one-variable test.
+- Unknowns: whether the stock (unpatched) Toolkit opens levels on this setup; whether the unlock patch is involved.
 
-## Confirmed by the owner (2026-12-16)
+## A/B test (owner)
 
-- With the Toolkit Data DLC installed the data path is accepted and the editor opens.
-- No Perforce prompt (configuration fix in the unlock helper works).
-- Menus draw correctly (WPF hardware acceleration off in the shared prefix).
+Launch options (adds logging only): `PROTON_LOG=1 WINE_MONO_TRACE=E:all PROTON_ENABLE_WAYLAND=0 PROTON_ENABLE_HDR=0 STEAM_COMPAT_DATA_PATH="/mnt/4tb-NVME/SteamGames/steamapps/compatdata/1086940" %command%`
+
+With WPF hardware acceleration back ON (menus will be black until moused over again): open the same project, open the same level. Report: does the viewport show anything before and after opening the level, and does it still crash?
 
 ## Open questions for the owner
 
-1. With a project created: do vanilla levels open (T7) and does a level save without a permission error (T8)?
+1. Result of the A/B test.
 2. Test setup for M1: custom test level or spawning into a vanilla area?
 
 ## In-game checks awaiting the owner
