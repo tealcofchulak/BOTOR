@@ -11,10 +11,10 @@ Do not update any of these without first testing the new version in a scratch pr
 
 | Component | Pin | Source of the pin |
 |---|---|---|
-| Baldur's Gate 3 | Steam app 1086940, build **27290467**, main-menu version **4.1.1.7854485** (`Data/` contains `Patch8_HotFix11.pak`). Pinned by the owner 2026-12-16 | Steam `appmanifest_1086940.acf`; version string from the owner |
-| BG3 Toolkit | Steam app 2934770, build **19988805**, `Glasses.exe` version **4.1.1.6931813**. Stock `EditorFramework.dll` sha256 `317c2fac6fa21e30321f8e4be584d44231a267f5c5f4b37f870f7267022c2734` (1,475,072 bytes) | Steam `appmanifest_2934770.acf`; version string read from `Glasses.exe`, 2026-12-16 |
-| Toolkit unlock | **BOTOR's own patch of the pinned `EditorFramework.dll`** (`tools/toolkit-unlock/`), installed 2026-12-16 on the owner's desktop. Installed `EditorFramework.dll` sha256 `17560938215cc86511d70113dce07f07ffc588456321b324f61a8eb9c491605a`; `BotorToolkitUnlock.dll` sha256 `a87166be84ef2afc5b6e17c1d12fd9396318dd9e3d15f8f6baac525e1f14691d` (rebuilt 2026-12-16 with the configuration fix); stock kept as `EditorFramework.dll.stock` | `tools/toolkit-unlock/README.md` |
-| BG3 Toolkit Unlocked (reference only) | Release 0.2.0, Nexus Mods BG3 mod 12021, file id 71054, by Siegfre; archive sha256 `8be2b8b0c80524fe5463fcbbcb48860cfa979bab2f6b91daf46a5e4723a0d1db`. **Not installed**: built from Toolkit 4.1.1.5854927. Its documented edits are what BOTOR's patch re-applies | Nexus API, 2026-12-16 |
+| Baldur's Gate 3 | Steam app 1086940, build **27290467**, main-menu version **4.1.1.7854485** (`Data/` contains `Patch8_HotFix11.pak`). Pinned by the owner 2026-12-15 | Steam `appmanifest_1086940.acf`; version string from the owner |
+| BG3 Toolkit | Steam app 2934770, build **19988805**, `Glasses.exe` version **4.1.1.6931813**. Stock `EditorFramework.dll` sha256 `317c2fac6fa21e30321f8e4be584d44231a267f5c5f4b37f870f7267022c2734` (1,475,072 bytes) | Steam `appmanifest_2934770.acf`; version string read from `Glasses.exe`, 2026-12-15 |
+| Toolkit unlock | **BOTOR's own patch of the pinned `EditorFramework.dll`** (`tools/toolkit-unlock/`), installed 2026-12-15 on the owner's desktop. Installed `EditorFramework.dll` sha256 `17560938215cc86511d70113dce07f07ffc588456321b324f61a8eb9c491605a`; `BotorToolkitUnlock.dll` sha256 `a87166be84ef2afc5b6e17c1d12fd9396318dd9e3d15f8f6baac525e1f14691d` (rebuilt 2026-12-15 with the configuration fix); stock kept as `EditorFramework.dll.stock` | `tools/toolkit-unlock/README.md` |
+| BG3 Toolkit Unlocked (reference only) | Release 0.2.0, Nexus Mods BG3 mod 12021, file id 71054, by Siegfre; archive sha256 `8be2b8b0c80524fe5463fcbbcb48860cfa979bab2f6b91daf46a5e4723a0d1db`. **Not installed**: built from Toolkit 4.1.1.5854927. Its documented edits are what BOTOR's patch re-applies | Nexus API, 2026-12-15 |
 | KOTOR 1 | Steam app 32370, build 4143502; `swkotor.exe` hash in `docs/kotor-reference/manifest.json` | extraction run 2026-12-15 |
 | Python | 3.10 or newer (developed on 3.14) | |
 | PyYAML | 6.x (`requirements.txt`) | |
@@ -67,7 +67,7 @@ Expected: `self-test: 30/30 ok`.
 
 ### 5. Toolkit unlock (Toolkit machine)
 
-Owner's decision (2026-12-16): do not install the "BG3 Toolkit Unlocked" 0.2.0 DLLs, because they were built from an older Toolkit and do not match the pinned one. Instead, re-apply the mod author's documented edits to the pinned Toolkit's own `EditorFramework.dll`.
+Owner's decision (2026-12-15): do not install the "BG3 Toolkit Unlocked" 0.2.0 DLLs, because they were built from an older Toolkit and do not match the pinned one. Instead, re-apply the mod author's documented edits to the pinned Toolkit's own `EditorFramework.dll`.
 
 1. Close the Toolkit.
 2. Run:
@@ -85,7 +85,7 @@ What the patch changes, what it does not (the dialogue DLLs, needed at M7), and 
 
 ### 5a. Running the Toolkit on Linux (this machine)
 
-State on 2026-12-16:
+State on 2026-12-15:
 
 - The Toolkit is a .NET Framework 4.7.1 (WPF) application running under Proton-CachyOS (`proton-cachyos-slr`, prefix version `CachyOS-11.0-100`) with Wine Mono.
 - **The Toolkit must share Baldur's Gate 3's Proton prefix**, so it sees the game's `AppData/Local/Larian Studios/Baldur's Gate 3` folder (Mods, PlayerProfiles) and the same Documents folder. Steam gives each app its own prefix by default (`compatdata/2934770` for the Toolkit, `compatdata/1086940` for the game). Set this in Steam → Baldur's Gate 3 Toolkit → Properties → Launch Options:
@@ -100,20 +100,28 @@ State on 2026-12-16:
 - Do not run the Toolkit and the game at the same time until that has been tried deliberately: they would share one Wine server.
 - Steam rewrites its config files when it exits, so set launch options in the Steam UI (or edit `localconfig.vdf` only while Steam is closed).
 - `protontricks` cannot currently target these prefixes (it fails reading Steam's `appinfo.vdf`).
-- **Wayland is switched off for the Toolkit** (owner's instruction). This machine sets `PROTON_ENABLE_WAYLAND=1` and `PROTON_ENABLE_HDR=1` globally; Proton-CachyOS drops its Wayland driver again when the variable is `0`, so the launch option above puts the Toolkit on X11 (XWayland). Applied by the owner in Steam on 2026-12-16.
-- **Black menus fix.** Under Wine Mono the Toolkit's WPF menus and popups stayed black until the mouse passed over them (owner's report, 2026-12-16). WPF hardware acceleration is switched off in the shared prefix, which Wine Mono's WPF renderer honours:
+- **Wayland is switched off for the Toolkit** (owner's instruction). This machine sets `PROTON_ENABLE_WAYLAND=1` and `PROTON_ENABLE_HDR=1` globally; Proton-CachyOS drops its Wayland driver again when the variable is `0`, so the launch option above puts the Toolkit on X11 (XWayland). Applied by the owner in Steam on 2026-12-15.
+- **Black menus fix.** Under Wine Mono the Toolkit's WPF menus and popups stayed black until the mouse passed over them (owner's report, 2026-12-15). WPF hardware acceleration is switched off in the shared prefix, which Wine Mono's WPF renderer honours:
 
   ```
   wine reg add "HKCU\Software\Microsoft\Avalon.Graphics" /v DisableHWAcceleration /t REG_DWORD /d 1 /f
   ```
 
   run with Proton's Wine and `WINEPREFIX=<compatdata>/1086940/pfx` while the game and Toolkit are closed. It only affects WPF user interface drawing (the Toolkit's panels and Larian's launcher), not the 3D viewport or the game. Undo by deleting the value. If menus are still black, the next thing to try is adding `WINEDLLOVERRIDES="d3d9=b"` to the Toolkit's launch options (Wine's own Direct3D 9 instead of DXVK for WPF).
-- **.NET in the prefix:** Wine Mono 11.3 (bundled with Proton-CachyOS; it presents itself as .NET Framework 4.x). Microsoft's .NET Framework is **not** installed and **could not be installed** on this Proton build:
-  - 2026-12-16, `winetricks -q dotnet48` with Proton's Wine against the game's prefix: the .NET 4.0 prerequisite installer aborted with status 67 after Wine Mono had already been removed. The prefix was restored from a backup.
-  - 2026-12-16, Microsoft's `ndp48-x86-x64-allos-enu.exe` run directly (Wine Mono removed, Windows 7 mode, `fusion=b`) on a copy of the prefix: also status 67.
-  - Do not repeat either on the live prefix. Untried routes: a different Proton/Wine build for both the game and the Toolkit, or a Windows VM.
+- **.NET in the prefix.** The Toolkit asks for .NET Framework 4.7.1 (`Glasses.exe.config`); 4.8 is its in-place replacement. Out of the box the prefix has Wine Mono 11.3 instead. The owner wants Microsoft's .NET Framework (2026-12-15).
+  - **Why the installer fails on this machine:** Proton-CachyOS is installed system-wide in `/usr/share` (root-owned). In the prefix, files under `drive_c/windows/Microsoft.NET` (`fusion.dll`, `ngen.exe`, `diasymreader.dll`, ...) are symlinks into that read-only install. Microsoft's installer cannot overwrite them: its MSI log shows `Failed to extract cabinet: netfx_core.mzz`, Wine logs `err:msi:extract_cabinet FDICopy failed`, and winetricks reports installer status 67.
+  - **Working procedure (verified on a copy of the prefix, 2026-12-15: result `Version 4.8.03761`, Wine Mono gone, `mscoree` set to native):**
+    1. Close the game and the Toolkit. Copy `compatdata/1086940` as a backup.
+    2. Set `WINEPREFIX=<compatdata>/1086940/pfx`, `WINE=<proton>/files/bin/wine`, `WINESERVER=<proton>/files/bin/wineserver`, `PROTON_ENABLE_WAYLAND=0`.
+    3. `winetricks -q remove_mono win7`
+    4. Replace every symlink under `drive_c/windows/Microsoft.NET` with a real, writable copy of its target.
+    5. Run `dotNetFx40_Full_x86_x64.exe /q /c:"install.exe /q"` (from `~/.cache/winetricks/dotnet40`).
+    6. Run `ndp48-x86-x64-allos-enu.exe /sfxlang:1027 /q /norestart` with `WINEDLLOVERRIDES=fusion=b` (from `~/.cache/winetricks/dotnet48`).
+    7. `winetricks -q mscoree=native win10`
+  - Plain `winetricks -q dotnet48` fails here unless step 4 is done between its Mono removal and its .NET 4.0 step.
+  - **Not yet known:** whether the Toolkit and Larian's launcher run correctly on Microsoft .NET in this prefix, and whether it changes the viewport problem. The live prefix has not been converted yet.
 - `protontricks` 1.14.1 does not work on this machine: Steam keeps its app cache in `appcache/appinfo/` and protontricks looks for `appcache/appinfo.vdf`. Use `winetricks` directly with Proton's Wine (`WINEPREFIX=<compatdata>/1086940/pfx WINE=<proton>/files/bin/wine WINESERVER=<proton>/files/bin/wineserver`).
-- **Prefix backup:** `compatdata/1086940.bak-2026-12-16-pre-dotnet48` is a full copy of the game's prefix from before the .NET attempts. The copy the failed install left behind was deleted on 2026-12-16.
+- **Prefix backup:** `compatdata/1086940.bak-2026-12-16-pre-dotnet48` is a full copy of the game's prefix from before the .NET attempts. The copy the failed install left behind was deleted on 2026-12-15.
 - Before changing anything in the game's prefix: close the game and the Toolkit, and copy `compatdata/1086940` first.
 
 ### 6. Smoke test (Toolkit machine)
@@ -134,4 +142,4 @@ Decision: binary mod assets (`.lsf`, `.dds`, `.gr2`, `.wem`, images, level data;
 
 | Machine | OS | Role | Notes |
 |---|---|---|---|
-| owner's desktop | Linux (CachyOS) | everything: docs/scripts and the Toolkit (under Proton) | Steam library on `/mnt/4tb-NVME/SteamGames`. `git-lfs` 3.8.1 installed 2026-12-16. `gh` not installed. Toolkit starts under Proton-CachyOS; usability not yet confirmed by the owner |
+| owner's desktop | Linux (CachyOS) | everything: docs/scripts and the Toolkit (under Proton) | Steam library on `/mnt/4tb-NVME/SteamGames`. `git-lfs` 3.8.1 installed 2026-12-15. `gh` not installed. Toolkit starts under Proton-CachyOS; usability not yet confirmed by the owner |

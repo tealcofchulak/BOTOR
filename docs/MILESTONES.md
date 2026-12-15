@@ -7,8 +7,8 @@ In-game acceptance steps are run by the owner, who reports results; only then do
 | Milestone | State |
 |---|---|
 | M0 Bootstrap | done (2026-12-15) |
-| M1 PoC "one Force moment" | specified; design decisions approved 2026-12-16; M1.0 blocked on the unlock pin (see `STATUS.md`) |
-| M2–M8 | arc approved 2026-12-16 as the working plan; milestones may be inserted or removed (see "Changing the plan") |
+| M1 PoC "one Force moment" | specified; design decisions approved 2026-12-15; M1.0 blocked on the unlock pin (see `STATUS.md`) |
+| M2–M8 | arc approved 2026-12-15 as the working plan; milestones may be inserted or removed (see "Changing the plan") |
 
 ---
 
@@ -31,7 +31,7 @@ In-game acceptance steps are run by the owner, who reports results; only then do
 
 **Rules:** existing Force/lightsaber mods may be unpacked as structural references only. Nothing of theirs is copied or ported.
 
-**Dependencies:** M0; the unlock version pin and Toolkit machine (open in `STATUS.md`). MAP-003 (cost model) and MAP-008 (damage types) were approved on 2026-12-16.
+**Dependencies:** M0; the unlock version pin and Toolkit machine (open in `STATUS.md`). MAP-003 (cost model) and MAP-008 (damage types) were approved on 2026-12-15.
 
 ### Sub-milestones
 
@@ -83,7 +83,7 @@ Report format: for each step, pass / fail, plus a screenshot or the combat-log l
 
 ## M2+ — approved working arc
 
-Approved by the owner on 2026-12-16 as the working plan, with the option to insert or remove milestones as needed.
+Approved by the owner on 2026-12-15 as the working plan, with the option to insert or remove milestones as needed.
 
 ### Changing the plan
 

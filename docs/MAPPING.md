@@ -34,7 +34,7 @@ Every mapping decision, with rationale, so every chat decides the same way. Rule
 **Status:** decided
 
 Models, textures, VFX, sound and voice may be placeholders. Dialogue ships as text; no voice acting is required. Placeholders are original work or vanilla BG3 assets referenced in place (never extracted and redistributed). K1 / Star Wars assets and other authors' mod assets are not copied. Any third-party material must be listed in the entry's `third_party` field.
-**Placeholder direction (owner, 2026-12-16):** reuse vanilla BG3 visuals in place with BOTOR names and text: longsword for the lightsaber, hand crossbow for the blaster, stock spell VFX for powers. Original models come later (M8) if wanted.
+**Placeholder direction (owner, 2026-12-15):** reuse vanilla BG3 visuals in place with BOTOR names and text: longsword for the lightsaber, hand crossbow for the blaster, stock spell VFX for powers. Original models come later (M8) if wanted.
 **Rationale:** owner's principle 3 and the IP constraints; keeps the mod buildable long before art exists.
 **Used by:** reg:weapon.lightsaber, reg:weapon.blaster_pistol, reg:npc.poc_test_character, reg:npc.poc_blaster_enemy
 
@@ -58,7 +58,7 @@ Each K1 Force power is a row of `spells.2da` with `usertype` 1 (44 such rows in 
 ### MAP-003 — Force cost model: a Force point pool
 **Status:** decided
 
-Approved by the owner on 2026-12-16: "Force Points = Magic Points".
+Approved by the owner on 2026-12-15: "Force Points = Magic Points".
 
 K1 data: powers cost Force points (`spells.2da.forcepoints`, 0–25 in the extracted rows) and there are no spell slots. Each Jedi class has a `forcedie` in `classes.2da` (Guardian 4, Consular 8, Sentinel 6; non-Jedi 0).
 
@@ -138,7 +138,7 @@ Structural precedent in BG3: Oathbreaker (choice-driven state change with mechan
 
 BG3's damage type list is fixed; new types cannot be added. K1's types are listed in `iprp_damagetype.2da`.
 
-**Decided for M1 (owner, 2026-12-16):** lightsaber → **Radiant**, blaster bolt → **Fire**. Both read as "energy", have distinct native hit VFX, and do not collide with the Lightning used by Force lightning powers.
+**Decided for M1 (owner, 2026-12-15):** lightsaber → **Radiant**, blaster bolt → **Fire**. Both read as "energy", have distinct native hit VFX, and do not collide with the Lightning used by Force lightning powers.
 
 **Owner's condition:** Radiant here is only a damage label. It must not carry D&D's holy-damage behaviour: no extra damage against undead, fiends or "evil" characters, and none of the vanilla radiant-triggered riders. In practice:
 - BOTOR weapons deal plain Radiant damage with no conditional bonus dice or on-hit riders tied to creature type or alignment;

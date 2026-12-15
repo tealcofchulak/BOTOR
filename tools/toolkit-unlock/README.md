@@ -18,7 +18,7 @@ The behaviour follows the edits Siegfre documents in that mod's "DIY - Code Chan
 
 The caller checks live in `UnlockHelper.cs`, built as `BotorToolkitUnlock.dll` and placed next to the patched DLL.
 
-**Why configuration code stays "retail".** In Toolkit 4.1.1.6931813 the stock DLL reads `IsBuildExternal` in nine places. Those in `Configuration` (`.ctor`, `get_UseP4`), `ConfigControl` and `FrameworkClass.UpdateConfigFromCmdLine` decide whether Perforce is used and whether the settings dialog shows developer categories; they must keep seeing a retail build, or the Toolkit asks for Perforce settings and raw data paths. The others (`FrameworkClass.Setup`, `WorkflowService.set_SelectedWorkflow` / `Prepare`, `FileAccess.IsAccessGranted`) grant developer permission and non-public workflows; they see a developer build. The mod's original rule looked at the first caller outside `EditorFramework`, which no longer matches because this Toolkit's configuration code is inside `EditorFramework`; first found by the owner on 2026-12-16 (P4/data-path prompts). For `HasDeveloperPermissions` the mod's rule (first frame outside `EditorFramework`) is kept.
+**Why configuration code stays "retail".** In Toolkit 4.1.1.6931813 the stock DLL reads `IsBuildExternal` in nine places. Those in `Configuration` (`.ctor`, `get_UseP4`), `ConfigControl` and `FrameworkClass.UpdateConfigFromCmdLine` decide whether Perforce is used and whether the settings dialog shows developer categories; they must keep seeing a retail build, or the Toolkit asks for Perforce settings and raw data paths. The others (`FrameworkClass.Setup`, `WorkflowService.set_SelectedWorkflow` / `Prepare`, `FileAccess.IsAccessGranted`) grant developer permission and non-public workflows; they see a developer build. The mod's original rule looked at the first caller outside `EditorFramework`, which no longer matches because this Toolkit's configuration code is inside `EditorFramework`; first found by the owner on 2026-12-15 (P4/data-path prompts). For `HasDeveloperPermissions` the mod's rule (first frame outside `EditorFramework`) is kept.
 
 **Not patched:** `DialogPlugin.dll` and `DialogPluginUI.dll` (mixed C++/.NET). The mod changes them to fix dialogue saving; BOTOR needs that at M7.
 
@@ -37,7 +37,7 @@ tools/toolkit-unlock/patch.sh install "<Toolkit folder>" "<empty work folder>"
 
 A Toolkit update or Steam "Verify integrity of files" restores the stock DLL. After a Toolkit update: re-pin in `docs/SETUP.md`, check that the nine methods still exist and still do what the table says, update `STOCK_SHA256`, test on a scratch project, log in `docs/RISKS.md`.
 
-## How it was verified (2026-12-16)
+## How it was verified (2026-12-15)
 
 - The patched DLL was disassembled and diffed against the stock disassembly: same 954 classes, 8209 methods and 5 resources; the only differences are the nine method bodies, the added assembly reference, the image base, and the textual form of 12 security attributes.
 - The Toolkit was started with the patched DLL inside BG3's Proton prefix and ran 110 s with no exception in the Wine log.
