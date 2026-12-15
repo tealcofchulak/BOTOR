@@ -16,30 +16,29 @@ Always current. Rewritten by `/handoff` at the end of every chat.
 - The Toolkit runs on this Linux machine (owner's answer: this is the Toolkit machine). A direct test launch under Proton-CachyOS stayed up 100 s with no crash; details in `SETUP.md` 5a and the `RISKS.md` log.
 - The Toolkit also starts inside BG3's Proton prefix (the owner's requirement: shared game files and profile folder). Launch option documented in `SETUP.md` 5a.
 - Unlock 0.2.0 fetched via the owner's Nexus API key and compared against the stock DLLs: version mismatch, not installed. The key was not stored.
+- Owner chose route 1: BOTOR's own patch (`tools/toolkit-unlock/`) re-applies the author's documented edits to the pinned `EditorFramework.dll`. Built, statically verified, installed with the stock DLL backed up; the Toolkit starts with it (110 s, no exceptions).
 
 **Earlier:** owner decisions of 2026-12-16 (MAP-003, MAP-008, placeholder direction, M2–M8 arc); M0 on 2026-12-15.
 
 ## Next
 
-1. Owner: paste the shared-prefix launch option into Steam (`SETUP.md` 5a) and run checks T1–T5 below.
-2. Owner: choose how to handle the unlock/Toolkit version mismatch (`SETUP.md` step 5, options 1–3).
-3. Carry out the chosen unlock route; record hashes; confirm "(Dev)".
-4. Empty scratch mod smoke test; decide the M1 test setup; then tag `m1.0-done`.
+1. Owner: paste the shared-prefix launch option into Steam (`SETUP.md` 5a) and run checks T1–T8 below.
+2. If T6–T8 pass: empty scratch mod smoke test in game, decide the M1 test setup, tag `m1.0-done`.
+3. If a check fails: report the error text; restore the stock DLL with `tools/toolkit-unlock/patch.sh restore` if the Toolkit will not start.
 
 ## Blocked
 
-- **Unlock not installed.** Release 0.2.0 was built from an older Toolkit (4.1.1.5854927) than the pinned one (4.1.1.6931813) and its DLLs do not match. Needs the owner's choice of route (R-14).
 - **Launch option not applied.** Steam was running and overwrites its config on exit; the owner sets it in the Steam UI.
+- **Unlock unconfirmed.** Installed and starts cleanly, but nobody has looked at the window yet.
 
 ## Open questions for the owner
 
-1. Unlock route: re-apply the author's edits to the current DLLs (recommended), try 0.2.0 as-is on a scratch project, or downgrade the Toolkit?
-2. Does the Toolkit work from Steam with the shared prefix (checks below)?
-3. Test setup for M1: custom test level or spawning into a vanilla area? Decided at the end of M1.0 unless you have a preference.
+1. Results of checks T1–T8.
+2. Test setup for M1: custom test level or spawning into a vanilla area? Decided at the end of M1.0 unless you have a preference.
 
 ## In-game checks awaiting the owner
 
-Toolkit usability under Proton with the shared-prefix launch option set (stock, before the unlock):
+Toolkit under Proton with the shared-prefix launch option set and the unlock patch installed:
 
 | # | Step | Expected |
 |---|---|---|
@@ -48,6 +47,9 @@ Toolkit usability under Proton with the shared-prefix launch option set (stock, 
 | T3 | Open a few panels (root templates, stats editor) | Panels render and respond; no blank or black panels |
 | T4 | Save and close the Toolkit, reopen it | The scratch project is listed and opens |
 | T5 | Look for the scratch project on disk and start the game afterwards | The project's files are under the BG3 install's `Data` folder and/or the game prefix's `Larian Studios` folder (not in `compatdata/2934770`); the game still starts and shows your existing profile and saves |
+| T6 | Look at the Toolkit's title bar | It contains "(Dev)" |
+| T7 | Open the level browser, tick "Show Inherited Levels", open a small vanilla level | Levels are listed and one opens in the viewport |
+| T8 | In `BOTOR_Scratch`, create a new level (or change something in an opened one), save, close and reopen the Toolkit | The save succeeds without a permission error and the change is still there |
 
 Report pass/fail per step and any error text.
 

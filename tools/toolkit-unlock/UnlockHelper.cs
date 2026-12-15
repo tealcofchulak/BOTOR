@@ -1,0 +1,81 @@
+// BOTOR Toolkit unlock helper.
+//
+// Small assembly placed next to the patched EditorFramework.dll. The patched
+// FileAccess.IsBuildExternal getter and FileAccess.HasDeveloperPermissions() call into it.
+//
+// Behaviour follows the edits documented by Siegfre in "BG3 Toolkit Unlocked" 0.2.0
+// (Nexus Mods BG3 mod 12021, "DIY - Code Changes"): the Toolkit is treated as a developer
+// build everywhere except for a few callers that must keep seeing the retail behaviour so
+// that configuration paths and resource importing keep working. The caller is the first
+// stack frame outside EditorFramework.
+using System;
+using System.Diagnostics;
+using System.Reflection;
+
+namespace BotorToolkitUnlock
+{
+    public static class Caller
+    {
+        // Callers that must still see an "external" (retail) build.
+        static readonly string[] ExternalForMethods = { "Configuration" };
+
+        // Callers that must NOT get developer permissions (resource import paths).
+        static readonly string[] NoDevForMethods =
+            { "AddToTreeView", "ValidateSourceDataPath", "BtnAddSoundClick", "BtnAddModelClick" };
+        static readonly string[] NoDevForClasses =
+            { "EoCPlugin.LevelPlugin", "SceneSettingsViewModel", "LODSettingsModel" };
+
+        static void Find(out string className, out string methodName)
+        {
+            className = "Unknown";
+            methodName = "Unknown";
+            Assembly self = typeof(Caller).Assembly;
+            StackTrace trace = new StackTrace(false);
+            for (int i = 1; i < trace.FrameCount; i++)
+            {
+                MethodBase method = trace.GetFrame(i).GetMethod();
+                if (method == null || method.DeclaringType == null) continue;
+                Assembly asm = method.DeclaringType.Assembly;
+                if (asm == self || asm.GetName().Name == "EditorFramework") continue;
+                className = method.DeclaringType.FullName ?? "Unknown";
+                methodName = method.Name ?? "Unknown";
+                return;
+            }
+        }
+
+        static bool ContainsAny(string value, string[] needles)
+        {
+            foreach (string n in needles)
+                if (value.IndexOf(n, StringComparison.Ordinal) >= 0) return true;
+            return false;
+        }
+
+        public static bool IsBuildExternal()
+        {
+            try
+            {
+                string cls, method;
+                Find(out cls, out method);
+                return ContainsAny(method, ExternalForMethods);
+            }
+            catch (Exception)
+            {
+                return false;
+            }
+        }
+
+        public static bool HasDeveloperPermissions()
+        {
+            try
+            {
+                string cls, method;
+                Find(out cls, out method);
+                return !ContainsAny(method, NoDevForMethods) && !ContainsAny(cls, NoDevForClasses);
+            }
+            catch (Exception)
+            {
+                return true;
+            }
+        }
+    }
+}
