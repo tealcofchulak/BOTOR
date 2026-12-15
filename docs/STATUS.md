@@ -37,10 +37,12 @@ Nothing. Waiting on the owner's checks.
 
 ## Open questions for the owner
 
-1. Does the title bar show "(Dev)" (T6), and do levels open and save (T7, T8)?
+1. With a project created: do vanilla levels open (T7) and does a level save without a permission error (T8)?
 2. Test setup for M1: custom test level or spawning into a vanilla area?
 
 ## In-game checks awaiting the owner
+
+**Note on these steps:** nobody working on this repo has seen the Toolkit's interface. The steps were inferred from the unlock mod's readme and from reading the Toolkit's code, so the click paths and their order may be wrong; the expected *outcomes* are what matter. Known correction (owner, 2026-12-16): nothing can be done in the Toolkit until a project has been created, so creating `BOTOR_Scratch` comes first. The owner corrects any step that does not match the real interface, and the correction is recorded here.
 
 Toolkit under Proton with the shared-prefix launch option set and the unlock patch installed:
 
@@ -51,7 +53,7 @@ Toolkit under Proton with the shared-prefix launch option set and the unlock pat
 | T3 | Open a few panels (root templates, stats editor) | Panels render and respond; no blank or black panels |
 | T4 | Save and close the Toolkit, reopen it | The scratch project is listed and opens |
 | T5 | Look for the scratch project on disk and start the game afterwards | The project's files are under the BG3 install's `Data` folder and/or the game prefix's `Larian Studios` folder (not in `compatdata/2934770`); the game still starts and shows your existing profile and saves |
-| T6 | Look at the Toolkit's title bar | It contains "(Dev)" |
+| T6 ✅ | Look at the Toolkit's title bar | It contains "(Dev)" (confirmed by the owner 2026-12-16) |
 | T7 | Open the level browser, tick "Show Inherited Levels", open a small vanilla level | Levels are listed and one opens in the viewport |
 | T8 | In `BOTOR_Scratch`, create a new level (or change something in an opened one), save, close and reopen the Toolkit | The save succeeds without a permission error and the change is still there |
 

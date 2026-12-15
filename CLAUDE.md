@@ -9,7 +9,7 @@ Total-conversion mod: the **KOTOR 1** campaign (not TSL) rebuilt in **Baldur's G
 3. **The registry is the relationship web.** Before touching anything, read the registry entries of everything you will touch plus transitive dependents (`python scripts/check_registry.py --dependents <id>`). After the change, update every affected entry in the SAME commit. A change with a stale registry is not complete. A hook blocks `git commit` while the checker fails.
 4. **Placeholder-first.** Models, textures, sound, voice may be placeholders; text stands in for voice.
 5. **IP:** never copy or port another author's mod assets (unpacking for structural reference only). Prefer original placeholders over K1/Star Wars assets. Any third-party material is recorded in the registry (`third_party`) with source and license.
-6. **You cannot playtest.** Every in-game criterion is written as concrete steps + expected results for the human to run and report.
+6. **You cannot playtest.** Every in-game criterion is written as concrete steps + expected results for the human to run and report. You have also never seen the Toolkit's or the game's interface: state the expected outcome, mark any click path as a guess unless the owner or a cited source confirmed it, and record the owner's corrections.
 7. `main` always passes `python scripts/check_registry.py` with a clean tree.
 
 ## Every work chat
