@@ -406,7 +406,7 @@ def self_test() -> int:
         print("self-test FAILED", got, strs, sep="\n")
         return 1
     print("self-test ok: KEY/BIF/2DA/TLK round-trip on synthetic data "
-          "(parsers are NOT yet validated against a real K1 install)")
+          "(synthetic data only; real-install results are in docs/kotor-reference/INDEX.md)")
     return 0
 
 
