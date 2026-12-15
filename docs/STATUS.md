@@ -22,14 +22,13 @@ Always current. Rewritten by `/handoff` at the end of every chat.
 
 ## Next
 
-1. Owner starts the game once (launcher and profile still fine?) and then the Toolkit: open the scratch project and a level, report what the viewport shows and whether it crashes.
-2. Read the Toolkit logs and `~/steam-2934770-*.log` from that run before proposing anything further.
+Waiting on the owner's decision (see open questions): where the Toolkit's prefix lives, and where level editing will happen.
 
 ## Blocked
 
-- **Viewport showed nothing and opening a level ended in a crash** under Wine Mono. The live prefix now has Microsoft .NET Framework 4.8 (converted 2026-12-15); whether that changes it is untested.
-- WPF hardware acceleration stays **off**: with it on (under Wine Mono) the engine could not create its Direct3D 11 device in 3 of 3 launches. Not retested on Microsoft .NET.
-- To return to Wine Mono: restore `compatdata/1086940.bak-2026-12-15-pre-dotnet48-live`.
+- **Shared prefix after the .NET 4.8 conversion:** the game only starts with `--skip-launcher` (launcher path fails with a Vulkan device error); the Toolkit dies at startup with a `COMException` in `Glasses.Program.Main`. Backup of the pre-conversion prefix: `compatdata/1086940.bak-2026-12-15-pre-dotnet48-live`.
+- **No viewport on Linux.** Under Wine Mono the viewport showed nothing; the community guide for this exact setup says the Toolkit cannot render on Linux. See R-03.
+- The shared-prefix design (owner's requirement, 2026-12-15) differs from the guide, which uses the Toolkit's own prefix and leaves the game's alone.
 
 ## Rule added after this session
 
@@ -37,8 +36,9 @@ Test launches of the Toolkit open windows on the owner's desktop. Announce them 
 
 ## Open questions for the owner
 
-1. Results of the first runs on Microsoft .NET (game, then Toolkit).
-2. Test setup for M1: custom test level or spawning into a vanilla area?
+1. Restore the game's prefix from the pre-conversion backup and move the Toolkit to its own prefix as in the guide?
+2. Where will level editing happen, given the guide's statement that the Toolkit cannot render on Linux: Windows, or keep trying on Linux?
+3. Test setup for M1: with no viewport, spawning into a vanilla area is the only option on Linux.
 
 ## In-game checks awaiting the owner
 
