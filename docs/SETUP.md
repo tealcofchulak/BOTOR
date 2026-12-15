@@ -97,7 +97,9 @@ State on 2026-12-16:
 - Do not run the Toolkit and the game at the same time until that has been tried deliberately: they would share one Wine server.
 - Steam rewrites its config files when it exits, so set launch options in the Steam UI (or edit `localconfig.vdf` only while Steam is closed).
 - `protontricks` cannot currently target these prefixes (it fails reading Steam's `appinfo.vdf`).
-- If the Toolkit misbehaves under Wine Mono (blank panels, WPF crashes), the usual remedy is real .NET Framework 4.8 in the prefix. That would now change the game's prefix too, so back it up first. Not done.
+- **.NET in the prefix (checked 2026-12-16):** both the game's and the Toolkit's prefix already have a .NET Framework implementation: Wine Mono 11.3 (bundled with Proton-CachyOS), which reports itself as .NET Framework 4.8.1. Microsoft's own .NET Framework is not installed in either. With .NET exception tracing on, the Toolkit loads its plugins and WPF and reaches its configuration panel code on Wine Mono; the exceptions logged are handled ones (missing satellite resource DLLs, a missing font family, no `p4` executable).
+- **Do not install Microsoft .NET Framework 4.8 pre-emptively.** It replaces Wine Mono in the game's own prefix, is slow, frequently fails on current Proton, and is hard to undo. Do it only if the owner sees concrete WPF breakage (blank or black panels, crashes on opening editors), and then: back up `compatdata/1086940` first, and log the result in `RISKS.md`.
+- `protontricks` 1.14.1 does not work on this machine: Steam now keeps its app cache in `appcache/appinfo/` and protontricks looks for `appcache/appinfo.vdf`. If .NET must be installed, run `winetricks` directly against the prefix with Proton's Wine (`WINEPREFIX=<compatdata>/1086940/pfx WINE=<proton>/files/bin/wine winetricks dotnet48`) or update protontricks.
 
 ### 6. Smoke test (Toolkit machine)
 

@@ -42,7 +42,7 @@ Toolkit under Proton with the shared-prefix launch option set and the unlock pat
 
 | # | Step | Expected |
 |---|---|---|
-| T1 | In Steam, press Play on "Baldur's Gate 3 Toolkit" | A Toolkit window appears within about a minute |
+| T1 | In Steam, press Play on "Baldur's Gate 3 Toolkit" | A Toolkit window appears within a minute or two. A first-run configuration dialog (paths) may come first; note what it asks and what you entered |
 | T2 | Go through the start screen and create a new empty project called `BOTOR_Scratch` | The project is created and the main editor opens |
 | T3 | Open a few panels (root templates, stats editor) | Panels render and respond; no blank or black panels |
 | T4 | Save and close the Toolkit, reopen it | The scratch project is listed and opens |
@@ -54,6 +54,8 @@ Toolkit under Proton with the shared-prefix launch option set and the unlock pat
 Report pass/fail per step and any error text.
 
 ## Notes for the next chat
+
+- The BG3 prefix runs the Toolkit on Wine Mono; Microsoft .NET 4.8 was deliberately not installed (see `SETUP.md` 5a). Install it only on concrete WPF breakage reported by the owner. protontricks is broken here; use winetricks directly.
 
 - Game installs are on `/mnt/4tb-NVME/SteamGames/steamapps/common/`.
 - Steam rewrites its config files on exit, so launch options must be set in the Steam UI or with Steam closed.
