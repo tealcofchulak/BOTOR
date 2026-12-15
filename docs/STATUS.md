@@ -38,8 +38,7 @@ Nothing. Waiting on the owner's checks.
 ## Open questions for the owner
 
 1. Does the title bar show "(Dev)" (T6), and do levels open and save (T7, T8)?
-2. Delete `compatdata/1086940.failed-dotnet48` (3.2 GB)?
-3. Test setup for M1: custom test level or spawning into a vanilla area?
+2. Test setup for M1: custom test level or spawning into a vanilla area?
 
 ## In-game checks awaiting the owner
 

@@ -113,7 +113,7 @@ State on 2026-12-16:
   - 2026-12-16, Microsoft's `ndp48-x86-x64-allos-enu.exe` run directly (Wine Mono removed, Windows 7 mode, `fusion=b`) on a copy of the prefix: also status 67.
   - Do not repeat either on the live prefix. Untried routes: a different Proton/Wine build for both the game and the Toolkit, or a Windows VM.
 - `protontricks` 1.14.1 does not work on this machine: Steam keeps its app cache in `appcache/appinfo/` and protontricks looks for `appcache/appinfo.vdf`. Use `winetricks` directly with Proton's Wine (`WINEPREFIX=<compatdata>/1086940/pfx WINE=<proton>/files/bin/wine WINESERVER=<proton>/files/bin/wineserver`).
-- **Prefix backup:** `compatdata/1086940.bak-2026-12-16-pre-dotnet48` is a full copy of the game's prefix from before the .NET attempts. `compatdata/1086940.failed-dotnet48` is the prefix as the failed install left it; it can be deleted.
+- **Prefix backup:** `compatdata/1086940.bak-2026-12-16-pre-dotnet48` is a full copy of the game's prefix from before the .NET attempts. The copy the failed install left behind was deleted on 2026-12-16.
 - Before changing anything in the game's prefix: close the game and the Toolkit, and copy `compatdata/1086940` first.
 
 ### 6. Smoke test (Toolkit machine)
