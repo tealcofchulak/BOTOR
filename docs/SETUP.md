@@ -98,6 +98,13 @@ State on 2026-12-16:
 - Steam rewrites its config files when it exits, so set launch options in the Steam UI (or edit `localconfig.vdf` only while Steam is closed).
 - `protontricks` cannot currently target these prefixes (it fails reading Steam's `appinfo.vdf`).
 - **Wayland is switched off for the Toolkit** (owner's instruction). This machine sets `PROTON_ENABLE_WAYLAND=1` and `PROTON_ENABLE_HDR=1` globally; Proton-CachyOS drops its Wayland driver again when the variable is `0`, so the launch option above puts the Toolkit on X11 (XWayland). Applied by the owner in Steam on 2026-12-16.
+- **Black menus fix.** Under Wine Mono the Toolkit's WPF menus and popups stayed black until the mouse passed over them (owner's report, 2026-12-16). WPF hardware acceleration is switched off in the shared prefix, which Wine Mono's WPF renderer honours:
+
+  ```
+  wine reg add "HKCU\Software\Microsoft\Avalon.Graphics" /v DisableHWAcceleration /t REG_DWORD /d 1 /f
+  ```
+
+  run with Proton's Wine and `WINEPREFIX=<compatdata>/1086940/pfx` while the game and Toolkit are closed. It only affects WPF user interface drawing (the Toolkit's panels and Larian's launcher), not the 3D viewport or the game. Undo by deleting the value. If menus are still black, the next thing to try is adding `WINEDLLOVERRIDES="d3d9=b"` to the Toolkit's launch options (Wine's own Direct3D 9 instead of DXVK for WPF).
 - **.NET in the prefix:** Wine Mono 11.3 (bundled with Proton-CachyOS; it presents itself as .NET Framework 4.x). Microsoft's .NET Framework is **not** installed and **could not be installed** on this Proton build:
   - 2026-12-16, `winetricks -q dotnet48` with Proton's Wine against the game's prefix: the .NET 4.0 prerequisite installer aborted with status 67 after Wine Mono had already been removed. The prefix was restored from a backup.
   - 2026-12-16, Microsoft's `ndp48-x86-x64-allos-enu.exe` run directly (Wine Mono removed, Windows 7 mode, `fusion=b`) on a copy of the prefix: also status 67.

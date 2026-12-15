@@ -22,19 +22,19 @@ Always current. Rewritten by `/handoff` at the end of every chat.
 
 ## Next
 
-1. Owner: start the Toolkit again and report whether the Perforce and data-path prompts are gone, and send a screenshot of the broken menus.
-2. Fix the menu rendering (cause unknown: Wine Mono's WPF, or developer-only menu entries).
+1. Owner: start the Toolkit again and report whether the Perforce and data-path prompts are gone, and whether menus still draw black (WPF hardware acceleration is now off in the prefix).
+2. If menus are still black: add `WINEDLLOVERRIDES="d3d9=b"` to the Toolkit launch options (`SETUP.md` 5a).
 3. Then checks T1–T8, the scratch mod smoke test, the M1 test setup decision, and tag `m1.0-done`.
 
 ## Blocked
 
-- **Menus render wrongly** in the Toolkit under Wine Mono. Microsoft .NET Framework 4.8 cannot be installed on this Proton build (two attempts, installer status 67; see `SETUP.md` 5a), so that remedy is not available as is.
+- **Menus drew black until moused over** in the Toolkit under Wine Mono; a fix is applied but unconfirmed. Microsoft .NET Framework 4.8 cannot be installed on this Proton build (two attempts, installer status 67; see `SETUP.md` 5a), so that remedy is not available as is.
 - **Unlock unconfirmed** until the owner reruns with the configuration fix.
 
 ## Open questions for the owner
 
 1. After the fix: are the Perforce/data-path prompts gone? If a data path is still asked for, what exactly does the dialog say?
-2. What do the broken menus look like (screenshot)?
+2. Are the menus still black until moused over?
 3. Delete `compatdata/1086940.failed-dotnet48` (3.2 GB, the prefix as the failed .NET install left it)?
 4. Test setup for M1: custom test level or spawning into a vanilla area?
 
