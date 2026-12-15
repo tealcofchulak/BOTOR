@@ -22,19 +22,21 @@ Always current. Rewritten by `/handoff` at the end of every chat.
 
 ## Next
 
-1. Owner: paste the shared-prefix launch option into Steam (`SETUP.md` 5a) and run checks T1–T8 below.
-2. If T6–T8 pass: empty scratch mod smoke test in game, decide the M1 test setup, tag `m1.0-done`.
-3. If a check fails: report the error text; restore the stock DLL with `tools/toolkit-unlock/patch.sh restore` if the Toolkit will not start.
+1. Owner: start the Toolkit again and report whether the Perforce and data-path prompts are gone, and send a screenshot of the broken menus.
+2. Fix the menu rendering (cause unknown: Wine Mono's WPF, or developer-only menu entries).
+3. Then checks T1–T8, the scratch mod smoke test, the M1 test setup decision, and tag `m1.0-done`.
 
 ## Blocked
 
-- **Launch option not applied.** Steam was running and overwrites its config on exit; the owner sets it in the Steam UI.
-- **Unlock unconfirmed.** Installed and starts cleanly, but nobody has looked at the window yet.
+- **Menus render wrongly** in the Toolkit under Wine Mono. Microsoft .NET Framework 4.8 cannot be installed on this Proton build (two attempts, installer status 67; see `SETUP.md` 5a), so that remedy is not available as is.
+- **Unlock unconfirmed** until the owner reruns with the configuration fix.
 
 ## Open questions for the owner
 
-1. Results of checks T1–T8.
-2. Test setup for M1: custom test level or spawning into a vanilla area? Decided at the end of M1.0 unless you have a preference.
+1. After the fix: are the Perforce/data-path prompts gone? If a data path is still asked for, what exactly does the dialog say?
+2. What do the broken menus look like (screenshot)?
+3. Delete `compatdata/1086940.failed-dotnet48` (3.2 GB, the prefix as the failed .NET install left it)?
+4. Test setup for M1: custom test level or spawning into a vanilla area?
 
 ## In-game checks awaiting the owner
 

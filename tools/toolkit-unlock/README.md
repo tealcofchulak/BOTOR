@@ -8,7 +8,7 @@ The behaviour follows the edits Siegfre documents in that mod's "DIY - Code Chan
 
 | Method | Stock behaviour | Patched |
 |---|---|---|
-| `FileAccess.IsBuildExternal` (get) | stored flag, true in the retail Toolkit | false, except true when the calling method's name contains `Configuration` |
+| `FileAccess.IsBuildExternal` (get) | stored flag, true in the retail Toolkit | false (developer build), except true when the immediate caller's type or method name contains `Config` |
 | `FileAccess.IsBuildExternal` (set) | stores the flag | does nothing |
 | `FileAccess.HasDeveloperPermissions` | permission mode check | true, except false for a few resource-import callers |
 | `FileAccess.Setup` | registers vanilla module folders as restricted | does nothing |
@@ -16,7 +16,9 @@ The behaviour follows the edits Siegfre documents in that mod's "DIY - Code Chan
 | `FileAccess.IsRestrictedFile` | checks the restricted list | false |
 | `WorkflowService.IsFullLevelEditingAllowed`, `IsDialogAndStoryEditingAllowed` | false in the public workflow | true |
 
-The caller checks live in `UnlockHelper.cs`, built as `BotorToolkitUnlock.dll` and placed next to the patched DLL. "Caller" means the first stack frame outside `EditorFramework`.
+The caller checks live in `UnlockHelper.cs`, built as `BotorToolkitUnlock.dll` and placed next to the patched DLL.
+
+**Why configuration code stays "retail".** In Toolkit 4.1.1.6931813 the stock DLL reads `IsBuildExternal` in nine places. Those in `Configuration` (`.ctor`, `get_UseP4`), `ConfigControl` and `FrameworkClass.UpdateConfigFromCmdLine` decide whether Perforce is used and whether the settings dialog shows developer categories; they must keep seeing a retail build, or the Toolkit asks for Perforce settings and raw data paths. The others (`FrameworkClass.Setup`, `WorkflowService.set_SelectedWorkflow` / `Prepare`, `FileAccess.IsAccessGranted`) grant developer permission and non-public workflows; they see a developer build. The mod's original rule looked at the first caller outside `EditorFramework`, which no longer matches because this Toolkit's configuration code is inside `EditorFramework`; first found by the owner on 2026-12-16 (P4/data-path prompts). For `HasDeveloperPermissions` the mod's rule (first frame outside `EditorFramework`) is kept.
 
 **Not patched:** `DialogPlugin.dll` and `DialogPluginUI.dll` (mixed C++/.NET). The mod changes them to fix dialogue saving; BOTOR needs that at M7.
 

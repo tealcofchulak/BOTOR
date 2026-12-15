@@ -13,7 +13,7 @@ Do not update any of these without first testing the new version in a scratch pr
 |---|---|---|
 | Baldur's Gate 3 | Steam app 1086940, build **27290467**, main-menu version **4.1.1.7854485** (`Data/` contains `Patch8_HotFix11.pak`). Pinned by the owner 2026-12-16 | Steam `appmanifest_1086940.acf`; version string from the owner |
 | BG3 Toolkit | Steam app 2934770, build **19988805**, `Glasses.exe` version **4.1.1.6931813**. Stock `EditorFramework.dll` sha256 `317c2fac6fa21e30321f8e4be584d44231a267f5c5f4b37f870f7267022c2734` (1,475,072 bytes) | Steam `appmanifest_2934770.acf`; version string read from `Glasses.exe`, 2026-12-16 |
-| Toolkit unlock | **BOTOR's own patch of the pinned `EditorFramework.dll`** (`tools/toolkit-unlock/`), installed 2026-12-16 on the owner's desktop. Installed `EditorFramework.dll` sha256 `17560938215cc86511d70113dce07f07ffc588456321b324f61a8eb9c491605a`; `BotorToolkitUnlock.dll` sha256 `1cf3175fa94d5f4d9446c627d19ecdeda9d383438576fbbf573d7bbec079e8aa`; stock kept as `EditorFramework.dll.stock` | `tools/toolkit-unlock/README.md` |
+| Toolkit unlock | **BOTOR's own patch of the pinned `EditorFramework.dll`** (`tools/toolkit-unlock/`), installed 2026-12-16 on the owner's desktop. Installed `EditorFramework.dll` sha256 `17560938215cc86511d70113dce07f07ffc588456321b324f61a8eb9c491605a`; `BotorToolkitUnlock.dll` sha256 `a87166be84ef2afc5b6e17c1d12fd9396318dd9e3d15f8f6baac525e1f14691d` (rebuilt 2026-12-16 with the configuration fix); stock kept as `EditorFramework.dll.stock` | `tools/toolkit-unlock/README.md` |
 | BG3 Toolkit Unlocked (reference only) | Release 0.2.0, Nexus Mods BG3 mod 12021, file id 71054, by Siegfre; archive sha256 `8be2b8b0c80524fe5463fcbbcb48860cfa979bab2f6b91daf46a5e4723a0d1db`. **Not installed**: built from Toolkit 4.1.1.5854927. Its documented edits are what BOTOR's patch re-applies | Nexus API, 2026-12-16 |
 | KOTOR 1 | Steam app 32370, build 4143502; `swkotor.exe` hash in `docs/kotor-reference/manifest.json` | extraction run 2026-12-15 |
 | Python | 3.10 or newer (developed on 3.14) | |
@@ -88,7 +88,7 @@ State on 2026-12-16:
 - **The Toolkit must share Baldur's Gate 3's Proton prefix**, so it sees the game's `AppData/Local/Larian Studios/Baldur's Gate 3` folder (Mods, PlayerProfiles) and the same Documents folder. Steam gives each app its own prefix by default (`compatdata/2934770` for the Toolkit, `compatdata/1086940` for the game). Set this in Steam → Baldur's Gate 3 Toolkit → Properties → Launch Options:
 
   ```
-  STEAM_COMPAT_DATA_PATH="/mnt/4tb-NVME/SteamGames/steamapps/compatdata/1086940" %command%
+  PROTON_ENABLE_WAYLAND=0 PROTON_ENABLE_HDR=0 STEAM_COMPAT_DATA_PATH="/mnt/4tb-NVME/SteamGames/steamapps/compatdata/1086940" %command%
   ```
 
   Adjust the path to the Steam library that holds BG3 on other machines.
@@ -97,9 +97,14 @@ State on 2026-12-16:
 - Do not run the Toolkit and the game at the same time until that has been tried deliberately: they would share one Wine server.
 - Steam rewrites its config files when it exits, so set launch options in the Steam UI (or edit `localconfig.vdf` only while Steam is closed).
 - `protontricks` cannot currently target these prefixes (it fails reading Steam's `appinfo.vdf`).
-- **.NET in the prefix (checked 2026-12-16):** both the game's and the Toolkit's prefix already have a .NET Framework implementation: Wine Mono 11.3 (bundled with Proton-CachyOS), which reports itself as .NET Framework 4.8.1. Microsoft's own .NET Framework is not installed in either. With .NET exception tracing on, the Toolkit loads its plugins and WPF and reaches its configuration panel code on Wine Mono; the exceptions logged are handled ones (missing satellite resource DLLs, a missing font family, no `p4` executable).
-- **Do not install Microsoft .NET Framework 4.8 pre-emptively.** It replaces Wine Mono in the game's own prefix, is slow, frequently fails on current Proton, and is hard to undo. Do it only if the owner sees concrete WPF breakage (blank or black panels, crashes on opening editors), and then: back up `compatdata/1086940` first, and log the result in `RISKS.md`.
-- `protontricks` 1.14.1 does not work on this machine: Steam now keeps its app cache in `appcache/appinfo/` and protontricks looks for `appcache/appinfo.vdf`. If .NET must be installed, run `winetricks` directly against the prefix with Proton's Wine (`WINEPREFIX=<compatdata>/1086940/pfx WINE=<proton>/files/bin/wine winetricks dotnet48`) or update protontricks.
+- **Wayland is switched off for the Toolkit** (owner's instruction). This machine sets `PROTON_ENABLE_WAYLAND=1` and `PROTON_ENABLE_HDR=1` globally; Proton-CachyOS drops its Wayland driver again when the variable is `0`, so the launch option above puts the Toolkit on X11 (XWayland). Applied by the owner in Steam on 2026-12-16.
+- **.NET in the prefix:** Wine Mono 11.3 (bundled with Proton-CachyOS; it presents itself as .NET Framework 4.x). Microsoft's .NET Framework is **not** installed and **could not be installed** on this Proton build:
+  - 2026-12-16, `winetricks -q dotnet48` with Proton's Wine against the game's prefix: the .NET 4.0 prerequisite installer aborted with status 67 after Wine Mono had already been removed. The prefix was restored from a backup.
+  - 2026-12-16, Microsoft's `ndp48-x86-x64-allos-enu.exe` run directly (Wine Mono removed, Windows 7 mode, `fusion=b`) on a copy of the prefix: also status 67.
+  - Do not repeat either on the live prefix. Untried routes: a different Proton/Wine build for both the game and the Toolkit, or a Windows VM.
+- `protontricks` 1.14.1 does not work on this machine: Steam keeps its app cache in `appcache/appinfo/` and protontricks looks for `appcache/appinfo.vdf`. Use `winetricks` directly with Proton's Wine (`WINEPREFIX=<compatdata>/1086940/pfx WINE=<proton>/files/bin/wine WINESERVER=<proton>/files/bin/wineserver`).
+- **Prefix backup:** `compatdata/1086940.bak-2026-12-16-pre-dotnet48` is a full copy of the game's prefix from before the .NET attempts. `compatdata/1086940.failed-dotnet48` is the prefix as the failed install left it; it can be deleted.
+- Before changing anything in the game's prefix: close the game and the Toolkit, and copy `compatdata/1086940` first.
 
 ### 6. Smoke test (Toolkit machine)
 

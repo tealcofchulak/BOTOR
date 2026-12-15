@@ -16,8 +16,8 @@ namespace BotorToolkitUnlock
 {
     public static class Caller
     {
-        // Callers that must still see an "external" (retail) build.
-        static readonly string[] ExternalForMethods = { "Configuration" };
+        // Callers (type or method name) that must still see an "external" (retail) build.
+        static readonly string[] ExternalForCallers = { "Config" };
 
         // Callers that must NOT get developer permissions (resource import paths).
         static readonly string[] NoDevForMethods =
@@ -50,13 +50,37 @@ namespace BotorToolkitUnlock
             return false;
         }
 
+        // The immediate caller of FileAccess.IsBuildExternal, EditorFramework included.
+        static void FindImmediate(out string typeName, out string methodName)
+        {
+            typeName = "Unknown";
+            methodName = "Unknown";
+            Assembly self = typeof(Caller).Assembly;
+            StackTrace trace = new StackTrace(false);
+            for (int i = 1; i < trace.FrameCount; i++)
+            {
+                MethodBase method = trace.GetFrame(i).GetMethod();
+                if (method == null || method.DeclaringType == null) continue;
+                if (method.DeclaringType.Assembly == self) continue;
+                if (method.DeclaringType.FullName == "EditorFramework.IO.FileAccess") continue;
+                typeName = method.DeclaringType.FullName ?? "Unknown";
+                methodName = method.Name ?? "Unknown";
+                return;
+            }
+        }
+
+        // Developer build everywhere except configuration code, which keeps the retail
+        // behaviour: no Perforce, the retail settings dialog, the retail data path handling.
+        // In Toolkit 4.1.1.6931813 that code is EditorFramework's own Configuration,
+        // ConfigControl and FrameworkClass.UpdateConfigFromCmdLine, so the immediate caller
+        // is what counts (the mod's original rule only looked outside EditorFramework).
         public static bool IsBuildExternal()
         {
             try
             {
-                string cls, method;
-                Find(out cls, out method);
-                return ContainsAny(method, ExternalForMethods);
+                string type, method;
+                FindImmediate(out type, out method);
+                return ContainsAny(type, ExternalForCallers) || ContainsAny(method, ExternalForCallers);
             }
             catch (Exception)
             {
