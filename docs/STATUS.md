@@ -22,21 +22,20 @@ Always current. Rewritten by `/handoff` at the end of every chat.
 
 ## Next
 
-1. Owner: start the Toolkit again and report whether the Perforce and data-path prompts are gone, and whether menus still draw black (WPF hardware acceleration is now off in the prefix).
-2. If menus are still black: add `WINEDLLOVERRIDES="d3d9=b"` to the Toolkit launch options (`SETUP.md` 5a).
+1. Owner: install the "Baldur's Gate 3 Toolkit Data" DLC for the game in Steam (`SETUP.md` step 4), then confirm the game is still on build 27290467.
+2. Owner: start the Toolkit, enter the data path `S:\steamapps\common\Baldurs Gate 3\Data`, and report: accepted? Perforce prompt gone? menus still black?
 3. Then checks T1–T8, the scratch mod smoke test, the M1 test setup decision, and tag `m1.0-done`.
 
 ## Blocked
 
-- **Menus drew black until moused over** in the Toolkit under Wine Mono; a fix is applied but unconfirmed. Microsoft .NET Framework 4.8 cannot be installed on this Proton build (two attempts, installer status 67; see `SETUP.md` 5a), so that remedy is not available as is.
-- **Unlock unconfirmed** until the owner reruns with the configuration fix.
+- **Toolkit data missing.** The game's `Data` folder has no `Editor` folder because the Toolkit Data DLC is not installed; the Toolkit therefore rejects the data path. Only the owner can install it (Steam UI, large download).
+- **Menu fix and configuration fix unconfirmed** until the Toolkit gets past its settings dialog.
 
 ## Open questions for the owner
 
-1. After the fix: are the Perforce/data-path prompts gone? If a data path is still asked for, what exactly does the dialog say?
-2. Are the menus still black until moused over?
-3. Delete `compatdata/1086940.failed-dotnet48` (3.2 GB, the prefix as the failed .NET install left it)?
-4. Test setup for M1: custom test level or spawning into a vanilla area?
+1. After the DLC: is the data path accepted, is the Perforce prompt gone, are the menus still black?
+2. Delete `compatdata/1086940.failed-dotnet48` (3.2 GB)?
+3. Test setup for M1: custom test level or spawning into a vanilla area?
 
 ## In-game checks awaiting the owner
 

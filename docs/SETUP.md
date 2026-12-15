@@ -60,6 +60,9 @@ Expected: `self-test: 30/30 ok`.
 ### 4. Games (Toolkit machine)
 
 - Install Baldur's Gate 3 and the BG3 Toolkit from Steam at the pinned builds.
+- **Install the game's "Baldur's Gate 3 Toolkit Data" DLC** (Steam app 2956320): Steam → Baldur's Gate 3 → Properties → DLC → tick it. It puts the editor data into the game's `Data` folder, including `Data\Editor`. Without it the Toolkit rejects the game's data path ("Please enter a valid data path for the game!"): its settings check is literally "does `<data path>\Editor` exist". The Toolkit application (app 2934770) does not include this data. If the DLC is not listed, add it to the account from its store page first.
+- Data path to enter in the Toolkit on the owner's desktop: `S:\steamapps\common\Baldurs Gate 3\Data` (the prefix maps `S:` to `/mnt/4tb-NVME/SteamGames`).
+- Installing the DLC must not move the game off its pinned build: check the build id in `appmanifest_1086940.acf` before and after.
 - Install KOTOR 1 only if the reference data needs re-extracting (`docs/kotor-reference/EXTRACTION.md`); the extracted tables are already in the repo.
 
 ### 5. Toolkit unlock (Toolkit machine)
