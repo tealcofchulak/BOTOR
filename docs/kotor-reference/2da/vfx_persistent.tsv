@@ -1,0 +1,4 @@
+row_index	row_label	label	shape	radius	width	length	onenter	onexit	heartbeat	orientwithground	durationvfx	model01	model02	model03	numact01	numact02	numact03	duration01	duration02	duration03	edgewght01	edgewght02	edgewght03	soundimpact	soundduration	soundcessation	soundoneshot	soundoneshotpercentage	modelmin01	modelmin02	modelmin03
+0	0	VFX_PLOT_AOE_KOR_HEAT	R	****	10	20	****	****	****	0	****	****	****	****	****	****	****	****	****	****	****	****	****	****	****	****	****	****	****	****	****
+1	1	VFX_PLOT_AOE_KOR_COLD	R	****	10	20	****	****	****	0	****	****	****	****	****	****	****	****	****	****	****	****	****	****	****	****	****	****	****	****	****
+2	2	VFX_PLOT_AOE_KOR_ELECTRICITY	R	****	10	20	****	****	****	0	****	****	****	****	****	****	****	****	****	****	****	****	****	****	****	****	****	****	****	****	****

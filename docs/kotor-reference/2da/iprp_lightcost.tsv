@@ -1,0 +1,6 @@
+row_index	row_label	name	label	cost
+0	0	****	Type:_Random	0
+1	1	32280	Type:_Dim_(5m)	0.2
+2	2	32281	Type:_Low_(10m)	0.3
+3	3	32282	Type:_Normal_(15m)	0.4
+4	4	32283	Type:_Bright_(20m)	0.5

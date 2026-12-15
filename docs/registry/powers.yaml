@@ -1,0 +1,14 @@
+# BOTOR registry: Force powers (K1 table: spells.2da). Schema: docs/registry/README.md
+entries:
+  - id: power.force_push
+    kind: power
+    kotor_source: {file: spells.2da, row: 23}
+    bg3_impl: BOTOR_Target_ForcePush
+    depends_on: [system.force_points]
+    mapping: [MAP-002, MAP-003]
+    status: proposed
+    milestone: M1.1
+    notes: >-
+      M1 PoC power. Chosen because the K1 row has no prerequisite power, no alignment
+      (goodevil '-'), and a flat forcepoints cost, so it exercises the cost model without
+      pulling in alignment. Built as a new BG3 spell from scratch; planned resref.

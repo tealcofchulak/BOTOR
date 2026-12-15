@@ -1,0 +1,2 @@
+# Needed by scripts/check_registry.py (and therefore by the commit hook).
+PyYAML>=6.0

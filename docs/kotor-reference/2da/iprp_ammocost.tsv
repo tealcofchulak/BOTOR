@@ -1,0 +1,17 @@
+row_index	row_label	name	label	cost	arrow	bolt	bullet
+0	0	****	Random	0	****	****	****
+1	1	****	Basic	2	NW_WAMAR001	NW_WAMBO001	NW_WAMBU001
+2	2	****	1d6Fire	4	NW_WAMMAR002	NW_WAMMBO005	NW_WAMMBU005
+3	3	****	1d6Cold	4	NW_WAMMAR005	NW_WAMMBO001	NW_WAMMBU006
+4	4	****	1d6Light	4	NW_WAMMAR006	NW_WAMMBO002	NW_WAMMBU007
+5	5	****	****	****	****	****	****
+6	6	****	****	****	****	****	****
+7	7	****	****	****	****	****	****
+8	8	****	****	****	****	****	****
+9	9	****	****	****	****	****	****
+10	10	****	****	****	****	****	****
+11	11	****	1	5	NW_WAMMAR004	NW_WAMMBO004	NW_WAMMBU004
+12	12	****	2	6	NW_WAMMAR005	NW_WAMMBO005	NW_WAMMBU005
+13	13	****	3	7	NW_WAMMAR006	NW_WAMMBO006	NW_WAMMBU006
+14	14	****	****	****	****	****	****
+15	15	****	****	****	****	****	****

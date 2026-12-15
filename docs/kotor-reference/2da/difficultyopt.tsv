@@ -1,0 +1,5 @@
+row_index	row_label	name	desc	multiplier
+0	0	42335	Easy	0.5
+1	1	42336	Normal	1.0
+2	2	42337	Difficult	1.5
+3	3	****	Default	1.0

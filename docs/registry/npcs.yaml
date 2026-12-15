@@ -1,0 +1,21 @@
+# BOTOR registry: NPCs / creatures. Schema: docs/registry/README.md
+entries:
+  - id: npc.poc_test_character
+    kind: npc
+    kotor_source: "none: PoC-only test character, no K1 counterpart"
+    bg3_impl: "placeholder: vanilla humanoid template granted the PoC power and lightsaber"
+    depends_on: [power.force_push, weapon.lightsaber]
+    mapping: [MAP-001]
+    status: proposed
+    milestone: M1.4
+    notes: How the tester gets the power and the weapon is decided in M1.0 (see MILESTONES.md).
+
+  - id: npc.poc_blaster_enemy
+    kind: npc
+    kotor_source: "none: PoC-only hostile test dummy, no K1 counterpart"
+    bg3_impl: "placeholder: vanilla humanoid template, hostile, equipped with the PoC blaster"
+    depends_on: [weapon.blaster_pistol]
+    mapping: [MAP-001]
+    status: proposed
+    milestone: M1.3
+    notes: Must attack the player with the blaster at range using stock BG3 AI.

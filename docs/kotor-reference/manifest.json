@@ -1,0 +1,1265 @@
+{
+  "chitin_key_sha256": "2029ec1ee3f0e78a951320a7d9e3cfd0c21fc7ad6ec875e5de59a75f1c62df98",
+  "descriptions_included": false,
+  "dialog_tlk_sha256": "85092f38c3d70592c3d58e6494c1d08b8c3bde436df08a06f927e6bcea094212",
+  "game": "KOTOR 1",
+  "install_fingerprint": "swkotor.exe sha256=34e6d971c034222a417995d8e1e8fdd9f8781795c9c289bd86c499a439f34c88 size=4395008",
+  "override_2da_present_but_ignored": [],
+  "tables": {
+    "acbonus": {
+      "bif": "data/2da.bif",
+      "cols": 6,
+      "rows": 21,
+      "sha256": "382618152cef600ab3ab8dcf656b42f71113d6e5ca1f21e39cbe8c7442b67a99"
+    },
+    "actions": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 39,
+      "sha256": "d236f3697a64c5932d8130743a4ca729dee0297c815dd227900db54199144688"
+    },
+    "aiscripts": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 3,
+      "sha256": "906ae98d2343a23524652b5320e5f3df284448b59b14fceefa09e4bc197ab7f9"
+    },
+    "aliensound": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 299,
+      "sha256": "12553463087d305cd9c4551cfb76ad7ebc4d6b7400279c44783b4fbb2d902287"
+    },
+    "ambientmusic": {
+      "bif": "data/2da.bif",
+      "cols": 5,
+      "rows": 49,
+      "sha256": "967ea87c62382cce5999faf5f290839a520a62a23daa29ec103e02985556d27a"
+    },
+    "ambientsound": {
+      "bif": "data/2da.bif",
+      "cols": 10,
+      "rows": 48,
+      "sha256": "c12ee61b42eb9158ac0489da7a8738beff5a8076500dd33df5c47f0988911a67"
+    },
+    "ammunitiontypes": {
+      "bif": "data/2da.bif",
+      "cols": 10,
+      "rows": 6,
+      "sha256": "11900ec7c7246cea1552a645691ab64ad2d2f804cf5de716492c257a3b56154c"
+    },
+    "animations": {
+      "bif": "data/2da.bif",
+      "cols": 15,
+      "rows": 394,
+      "sha256": "2a138748b12bd610200ccbc9d28272065d091fa7f150d20e0a97ad25b1421219"
+    },
+    "appearance": {
+      "bif": "data/2da.bif",
+      "cols": 80,
+      "rows": 509,
+      "sha256": "955ea39f7d111cbb1099eaa52cc3abb3ff91dbeda231672774d902f1d3d60f2d"
+    },
+    "appearancesndset": {
+      "bif": "data/2da.bif",
+      "cols": 9,
+      "rows": 16,
+      "sha256": "0e3388bcb34f16c40d56a5a9ba00919bc9c533b50ec9b185bbd6a884a2ab9a76"
+    },
+    "areaeffects": {
+      "bif": "data/2da.bif",
+      "cols": 9,
+      "rows": 3,
+      "sha256": "73ea7f344de29aa98ac02994ac6ab61cf5296681b87bb914e5f0e4e828113d1b"
+    },
+    "baseitems": {
+      "bif": "data/2da.bif",
+      "cols": 61,
+      "rows": 92,
+      "sha256": "e9d031faf0a5d3d4e9ccf33aee5233fda8f781a58b30fa722e7cf12b78c85c95"
+    },
+    "bindablekeys": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 85,
+      "sha256": "cc4c325d73725a248b9778fb411646c18d66c40cde2a5c849e70db25054c3ad9"
+    },
+    "bodybag": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 10,
+      "sha256": "df710ca2309c5a6b196256f88e4e18ed209522a10241415af575149dfb8d0a66"
+    },
+    "caarmorclass": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 8,
+      "sha256": "b4e23537f1dc657ce9d872906012bda0a2034329079314404895a7ca215ff17a"
+    },
+    "camerastyle": {
+      "bif": "data/2da.bif",
+      "cols": 16,
+      "rows": 9,
+      "sha256": "b1f3d321414f16c5768b5453b803d10a2605cc3c2799da65426122f8ec6f99a0"
+    },
+    "capart": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 18,
+      "sha256": "ee4dd69a1f53c62f31eb14f9cfd2b4c740aa8c2e4f5470b1b6441896a375c881"
+    },
+    "categories": {
+      "bif": "data/2da.bif",
+      "cols": 1,
+      "rows": 15,
+      "sha256": "296e8477d55b2c056c6b2f18f267d15f75a0f2d2d4a531a781de23c3412aae72"
+    },
+    "catype": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 5,
+      "sha256": "bff21f2bfc3402fb62516f0cba0e3a5507f3eb9217bd8c29662cfe5dea2db51a"
+    },
+    "chargenclothes": {
+      "bif": "data/2da.bif",
+      "cols": 1,
+      "rows": 8,
+      "sha256": "c226d0edb898e1f9e0beccc99321520873c1f3d32b1fd173e3e13b38293e2bab"
+    },
+    "classes": {
+      "bif": "data/2da.bif",
+      "cols": 49,
+      "rows": 9,
+      "sha256": "5f5ba64b7a9590105ce23ae001cd08df0be3afc40020cd8f3ac1560dc8cbc2a4"
+    },
+    "classpowergain": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 20,
+      "sha256": "62dd05abc56e0955192183ac8d59a7542e8f3aacc931ec113d29cfe46e29306f"
+    },
+    "cls_atk_1": {
+      "bif": "data/2da.bif",
+      "cols": 1,
+      "rows": 20,
+      "sha256": "a07ba82f7fecc963f067c63af032097699bcb987432b83396c7ed28270793a05"
+    },
+    "cls_atk_2": {
+      "bif": "data/2da.bif",
+      "cols": 1,
+      "rows": 20,
+      "sha256": "33a1b2d87e126a19217b7a429daa22a0592198a416bd573b7dfe6f64d7df76b6"
+    },
+    "cls_atk_3": {
+      "bif": "data/2da.bif",
+      "cols": 1,
+      "rows": 60,
+      "sha256": "701dfe04a32e3d7ce8880947a1df8c5472604a1742d768680348febe5eecec4b"
+    },
+    "cls_spgn_jedi": {
+      "bif": "data/2da.bif",
+      "cols": 9,
+      "rows": 20,
+      "sha256": "41922ef798f15a02b9e6d06c10ea34eb7db12f2093f4e602da2b74614fddfb77"
+    },
+    "cls_st_cm_drd": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 20,
+      "sha256": "9b6737b597f112254d705ef76e5be05bd4f854dd4661667c69c80d1baa12113d"
+    },
+    "cls_st_ex_drd": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 20,
+      "sha256": "34c676fde5bd9a2e0d6e2122035c79840d0b3a8f705d7c005f6ecd10d2ad3ce5"
+    },
+    "cls_st_jedi_c": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 20,
+      "sha256": "4a71ae10907424ba3e8aeac3d1e5cf3344a481da7dd9232eda3f81d686495a90"
+    },
+    "cls_st_jedi_g": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 20,
+      "sha256": "cba1c621a887697d589f3621f4f5edd0362159af35f367372f0fb52f6bec67d1"
+    },
+    "cls_st_jedi_s": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 20,
+      "sha256": "cba1c621a887697d589f3621f4f5edd0362159af35f367372f0fb52f6bec67d1"
+    },
+    "cls_st_minion": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 20,
+      "sha256": "98ad5474788fc2be7cb76c0031bfab2491bdda0d964c1abf9d874e1a131d27de"
+    },
+    "cls_st_scndrl": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 20,
+      "sha256": "34c676fde5bd9a2e0d6e2122035c79840d0b3a8f705d7c005f6ecd10d2ad3ce5"
+    },
+    "cls_st_scout": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 20,
+      "sha256": "835723bf2ec4726d2fdbf10632be08fadb3cff889a888ad1fe84a63f5bef7bf3"
+    },
+    "cls_st_soldier": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 20,
+      "sha256": "9b6737b597f112254d705ef76e5be05bd4f854dd4661667c69c80d1baa12113d"
+    },
+    "combatanimations": {
+      "bif": "data/2da.bif",
+      "cols": 31,
+      "rows": 58,
+      "sha256": "b8caf6b7b004a98c2ed15fa2c50d73f6553ad7e4881c2f2430472ecfeea26660"
+    },
+    "combatmodes": {
+      "bif": "data/2da.bif",
+      "cols": 1,
+      "rows": 4,
+      "sha256": "eb3b5ed2d5581b40d9b1e4dab54e15b1172cb0c2d008c73d987bbbada3603a64"
+    },
+    "comptypes": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 2,
+      "sha256": "c7b005998dc715225b8b1f00c4c6e392e6751bda605520f9ee8b8f39f813b134"
+    },
+    "creaturesize": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 6,
+      "sha256": "8b86b96ce41b301f8f0d7e0c7d659a823a96720794e953f8fd244d0acaa7d6ae"
+    },
+    "creaturespeed": {
+      "bif": "data/2da.bif",
+      "cols": 5,
+      "rows": 12,
+      "sha256": "77d4b0117b891f567b50b033eb3aaa02805ab30f0d92199fb3e99ca3e455f608"
+    },
+    "credits": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 16,
+      "sha256": "0c9f1f1f2b6f0cbbf55a069dd7326de21b68719aa4f22701fdf4536003a6ea70"
+    },
+    "crtemplates": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 10,
+      "sha256": "f50b16810e00c5c5d89325a1b831cf83b8a3c10ef0d43360b5d977a22c1e2cfd"
+    },
+    "cursors": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 11,
+      "sha256": "3de524907d98118a1f17c086164d1bed4750dab1f535338d8408f2424e7ad67e"
+    },
+    "damagehitvisual": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 13,
+      "sha256": "105d6a84bcae3766cac3532f2f5df74c833b9c622d9fd4c6466ccf88f1579aae"
+    },
+    "defaultacsounds": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 9,
+      "sha256": "c8840f511739b70e86c73b3e1708af6eb3ce3fafc9407314a728a41c55c54e5e"
+    },
+    "dialoganimations": {
+      "bif": "data/2da.bif",
+      "cols": 6,
+      "rows": 227,
+      "sha256": "aea97e7b52b3baa49ee1ad1e82f620e0039ee930496e0d93fe0ea8b9a25649c1"
+    },
+    "dialogtokens": {
+      "bif": "data/2da.bif",
+      "cols": 1,
+      "rows": 6,
+      "sha256": "bc0dfbf1c24839d26ffaac9f93c7993ce130acf0d4dfd567cbafd22fdf5d63e6"
+    },
+    "difficultyopt": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 4,
+      "sha256": "70f731e7f1629e36d9c11f30128abfd302423f1234f95a0444a8f50bde07ca33"
+    },
+    "diffsettings": {
+      "bif": "data/2da.bif",
+      "cols": 6,
+      "rows": 6,
+      "sha256": "02e102be8f28b75dc95d9a6da2bdfbebbdc7dcb3cb488997efeb58bca93740cf"
+    },
+    "disease": {
+      "bif": "data/2da.bif",
+      "cols": 17,
+      "rows": 17,
+      "sha256": "e785b312fd2e25f3bcf3b22cf8f315bee03cfd0bda44b23b5991e450a867f9e3"
+    },
+    "domains": {
+      "bif": "data/2da.bif",
+      "cols": 15,
+      "rows": 22,
+      "sha256": "a119783edf39493689938f433dab1192b5d6c688fb4b96988512ea9dca5e8694"
+    },
+    "doortypes": {
+      "bif": "data/2da.bif",
+      "cols": 8,
+      "rows": 69,
+      "sha256": "515f7f61d1c271855cb1c79a47cc4d73fb8ed2245945a91f130df97abf55601a"
+    },
+    "droiddischarge": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 15,
+      "sha256": "280382887f6d8c4ce14f3f5735547011b45f204ddae1d1bf9438ec2452a24ae6"
+    },
+    "effectanim": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 1,
+      "sha256": "6e7de20574215a179e4e53853f86b73bbf1aa53a4dbfe6d7b2e9b7211a3cbb16"
+    },
+    "effecticon": {
+      "bif": "data/2da.bif",
+      "cols": 5,
+      "rows": 62,
+      "sha256": "d8f45f28033fade02027ef165c1433520512670dfc0efbb7596a9460800da2f7"
+    },
+    "effecticons": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 107,
+      "sha256": "ba37d059f37e5e1bc306f74fc9ab563779e60f5e88e98ea3e8a78d476bf46e18"
+    },
+    "encdifficulty": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 5,
+      "sha256": "da877716974e187a10bca3df5ad5e6f77d74464b9ee85f585cec01b4f74bd0de"
+    },
+    "encumbrance": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 51,
+      "sha256": "50e6db1c87c8d638b4b495a344f137677dadbf6a2176ca04d762f19b0c08abdb"
+    },
+    "environment": {
+      "bif": "data/2da.bif",
+      "cols": 42,
+      "rows": 24,
+      "sha256": "76e78a779f4e8b6e2eb2b25465c1ae0d46755d163a8a958aba79aca70744f113"
+    },
+    "excitedduration": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 3,
+      "sha256": "93f5be51b27c7e146fe9922c614d44d726a3fc4a5987df97624fe876979ada51"
+    },
+    "exptable": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 21,
+      "sha256": "0cf5bef9cd0ef22157389c81273c32a50c5bb8759879c41724505e474bbc04e4"
+    },
+    "feat": {
+      "bif": "data/2da.bif",
+      "cols": 60,
+      "rows": 125,
+      "sha256": "7e0253ddf8352d230aad34ebfce40d0c8ebf9488f86f46df8817808e8a2205dc"
+    },
+    "featgain": {
+      "bif": "data/2da.bif",
+      "cols": 17,
+      "rows": 20,
+      "sha256": "d3748fd5ff50218645d13c5c4563c7ba73482f456fca109ef1fef30e6a907971"
+    },
+    "feedbacktext": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 3,
+      "sha256": "16215294329c5afacee3d7fc35d04e3bc94cc4d88417e3944dddea04ca216db5"
+    },
+    "footstepsounds": {
+      "bif": "data/2da.bif",
+      "cols": 35,
+      "rows": 11,
+      "sha256": "a945f02db29228eb361848b093e4524a33178469573394bda57171910356187f"
+    },
+    "forceadjust": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 11,
+      "sha256": "2f94b8a8f4b052b54ab5d011d5d840d8785ccb6c6a7092f7120a63415c60abf0"
+    },
+    "forceshields": {
+      "bif": "data/2da.bif",
+      "cols": 20,
+      "rows": 19,
+      "sha256": "9086d48797612e703c280c0bfd8f20bbd938427fcbe784da67d52c1862658862"
+    },
+    "formations": {
+      "bif": "data/2da.bif",
+      "cols": 21,
+      "rows": 3,
+      "sha256": "fb8307f05e4e76a306988ef30e9e205d80f1d719b002de5a97b23695706568d6"
+    },
+    "fractionalcr": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 5,
+      "sha256": "a4d43e20ecf02a7faddd88a19443b8a99d97418e0ab5e5cd49132ed746acc2cd"
+    },
+    "gameeffects": {
+      "bif": "data/2da.bif",
+      "cols": 34,
+      "rows": 25,
+      "sha256": "92a7f2610c80d2568881b189ca00403800c34204017cdd93743dc951d7cda693"
+    },
+    "gamespyrooms": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 12,
+      "sha256": "8e18fa166a6ec284ea53ea9bd46ab72643766c5289a5ec9253174cdd72e8017a"
+    },
+    "gamma": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 3,
+      "sha256": "6533ec8156f347562a4afb6df1a7a95961a952399faaaf24bb72fb44be4e53e2"
+    },
+    "gender": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 5,
+      "sha256": "ef97ad83f4b5177387bd51eb777e14cf550508eb679377457b8dce5443c0aa04"
+    },
+    "genericdoors": {
+      "bif": "data/2da.bif",
+      "cols": 10,
+      "rows": 65,
+      "sha256": "784c34c2e0fdaa6c9609f3ae36aa5ad1ebd87d6dff19e045d1181f801e89187e"
+    },
+    "globalcat": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 1185,
+      "sha256": "84270f97bf643c7077bfde8a9fbbf9e5a166605906e486d027f519097fa96be6"
+    },
+    "grenadesnd": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 31,
+      "sha256": "154c679e107cf8194aad094dd61b860bdfc70ab1a46f240f5320421fdc215bf9"
+    },
+    "guisounds": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 17,
+      "sha256": "db8e0140cbe172bef87663d75d52e8e993e7c3145b7c5064547a0f4bec0d68b9"
+    },
+    "heads": {
+      "bif": "data/2da.bif",
+      "cols": 7,
+      "rows": 107,
+      "sha256": "4e2fad9ab32970765718a6df524b3db399efc6920b1f595d062e8b302450788c"
+    },
+    "hen_companion": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 8,
+      "sha256": "ce647a036a4fa1cc5a4636c95efdbcfecbac00eb6e42c2064c3855fd7375f4cf"
+    },
+    "hen_familiar": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 8,
+      "sha256": "ababaa859905f8740519ff33a68accc6466ccc30be85a39950b42eb59b43b1f8"
+    },
+    "inventorysnds": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 33,
+      "sha256": "7eb0a5aaf538055e0d219064ad015e94f31f5f98762803b6dec52923db0c684e"
+    },
+    "iprp_abilities": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 6,
+      "sha256": "b34011c03f71c3d5b7cbe5b2cf1e8d6606579716b16da24f64df641600530b54"
+    },
+    "iprp_acmodtype": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 5,
+      "sha256": "d8ba03fbb6c685e5feb980fabf43bd770ffff174bb8fecd2ea56723f1744d90e"
+    },
+    "iprp_aligngrp": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 4,
+      "sha256": "dbdfddbf485236f68efcefd7198c62a92d2417f7b26de33cc1dff9863911f36a"
+    },
+    "iprp_alignment": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 9,
+      "sha256": "dcabc8bce127bbd248ec49154cc927c4442ca6bb2628e2be806d048326c59575"
+    },
+    "iprp_ammocost": {
+      "bif": "data/2da.bif",
+      "cols": 6,
+      "rows": 16,
+      "sha256": "ebe92c5d3292db43107a0c909b8471832ed49fabcba2002bb917bc573c06e583"
+    },
+    "iprp_ammotype": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 3,
+      "sha256": "95aa7ae1c582a8cb1088dcc978fb28b48948d37d9137a4f643bb5d8f18180a3c"
+    },
+    "iprp_amount": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 5,
+      "sha256": "1436e11bc99ccb5d5e7613197513535e9fdc595d7b2c7ced44743baefad58b02"
+    },
+    "iprp_base1": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 0,
+      "sha256": "a3d0b0972240d47f5e35eb2429f81c8b350cbe2fd46642fc67204db9cda81102"
+    },
+    "iprp_bladecost": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 6,
+      "sha256": "fdc9374dbd7ab43f229147b90d5057ab5baf6ac283a044ba8f260b97e29069a7"
+    },
+    "iprp_bonuscost": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 11,
+      "sha256": "bdf2e9f9b3424266a55fb280e23cf374c8f01a2821120fc2e3c491a4e301e5c0"
+    },
+    "iprp_chargecost": {
+      "bif": "data/2da.bif",
+      "cols": 5,
+      "rows": 19,
+      "sha256": "b441dd7462b09f3609b7ab1922f17f4683edbc4a6850f505cf5fcdb8e2274d5c"
+    },
+    "iprp_color": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 7,
+      "sha256": "b85e8bceb99f3a5f69c5d8276d4459a1fbfce5ecdc4582abe9c6b3408bba6c37"
+    },
+    "iprp_combatdam": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 3,
+      "sha256": "0e41ad65a454d2ecc121d6c620dd8bb71bac00885db87de774ad03312085ad16"
+    },
+    "iprp_costtable": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 26,
+      "sha256": "0ee72ccbff4eaf54d520a80c94bf1dd7f062984797e3d0e596e7a50559a5f165"
+    },
+    "iprp_damagecost": {
+      "bif": "data/2da.bif",
+      "cols": 7,
+      "rows": 11,
+      "sha256": "2eb62864b0fde47b6114908133d8180867795d899b68eecd28717db1d2a00e68"
+    },
+    "iprp_damagetype": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 13,
+      "sha256": "4fa25b3cf4534d31155311c43c1152780b31b03050b503007851751a1af6501a"
+    },
+    "iprp_damvulcost": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 8,
+      "sha256": "a7e13349bd6df29067823c5a097aa2e0092ed702811159ce37b19e684bd1ba26"
+    },
+    "iprp_feats": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 21,
+      "sha256": "902c223c00a26e7c687e435768db5916c0fef1dc7a917bcc8f4f933fef428b9e"
+    },
+    "iprp_immuncost": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 8,
+      "sha256": "57dfde317f42bf465c28212ec62d6cf81e9cdd414afe3698cd344837e587e67b"
+    },
+    "iprp_immunity": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 10,
+      "sha256": "f96da98704c513e68038143086432559c2caa21c3bb42e7775ea605026b23043"
+    },
+    "iprp_lightcost": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 5,
+      "sha256": "628afd75ce1753d2fa1ae132aae04ddd0e959ecf9b859f91d85601316c3a7087"
+    },
+    "iprp_meleecost": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 6,
+      "sha256": "193744e1dea9c1d2a70faf1972320cb38bc1941d50dcbf680ce0308fa3a7e609"
+    },
+    "iprp_monstcost": {
+      "bif": "data/2da.bif",
+      "cols": 5,
+      "rows": 58,
+      "sha256": "f1655aaea6294f53455fa23b132ccc6f01dceab055e38a684ba0e65c9d06946f"
+    },
+    "iprp_monsterhit": {
+      "bif": "data/2da.bif",
+      "cols": 5,
+      "rows": 9,
+      "sha256": "6c4fcba06a4728ba7be34a0205ff6231c5f163b192ff247cc7666ae8fc0599ad"
+    },
+    "iprp_neg10cost": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 11,
+      "sha256": "acbdc9526e52aa79d1eedd791fdf34f2647510c3e30d2905347a0bc96cdb9421"
+    },
+    "iprp_neg5cost": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 6,
+      "sha256": "37539a2bc64274bfbe21117f935f4daa26ba69856e25e849b33a35c7f69ea7e5"
+    },
+    "iprp_onhit": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 11,
+      "sha256": "1a427c9904c7533ec4a81f5ff43843139df2c3bc3d41e6279d3c12f62ece3503"
+    },
+    "iprp_onhitcost": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 7,
+      "sha256": "ef2362f9452185a1215ef44b5456bca30577bff6e687845e17bb01bfd15812c6"
+    },
+    "iprp_onhitdc": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 5,
+      "sha256": "f0ac68848328ae72314ea16d552f16d02842585e62f03d2bee4932dc45a9291a"
+    },
+    "iprp_onhitdur": {
+      "bif": "data/2da.bif",
+      "cols": 5,
+      "rows": 9,
+      "sha256": "57c9a67551074f1a77caac4e05c011190fe51fa8951d1d4a03fc3d89d6639fde"
+    },
+    "iprp_paramtable": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 12,
+      "sha256": "676c1b1900314666bf41c841df2c0616d854a0e6a32d12f65bea5d9aca307cec"
+    },
+    "iprp_poison": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 6,
+      "sha256": "f65fc6a1bdc84e70ad0063646f408aaa68e6f4aaa6553838672ee4722f5b78bf"
+    },
+    "iprp_protection": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 5,
+      "sha256": "17bf153e45e9b0acd103bde67382e93ca104d79b3295fb55a2f7e12587706772"
+    },
+    "iprp_redcost": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 6,
+      "sha256": "43302f84ccdfbd32b7f0bca2c599bdcfe0072e75ce6a572d97a40e50b4ccc670"
+    },
+    "iprp_resistcost": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 7,
+      "sha256": "5d9c094174763da73010f1b664db16d81e96ae15b6004c55985adf4e49f41dec"
+    },
+    "iprp_saveelement": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 19,
+      "sha256": "2890558570b5d8a6d34d38dce39d4c345dabd8411b3abca013cbf954b13cbf22"
+    },
+    "iprp_savingthrow": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 4,
+      "sha256": "4ad5001abc3120f60ca6de85570aba814aeb47da0b69974933a7001943201483"
+    },
+    "iprp_slotscost": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 0,
+      "sha256": "d87656995adc9ddf877cc3cc00d49c9cb0db76915b6a29372441439c49fa2e9a"
+    },
+    "iprp_soakcost": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 7,
+      "sha256": "e709a55111b0eda798702a2407429d73e0b1407bf110156176719ad0754aaccb"
+    },
+    "iprp_spellcost": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 188,
+      "sha256": "542599dd56ffedfe47626e9c59d12c1fd245c8d6c35bfeec74168541ade0a008"
+    },
+    "iprp_spelllvcost": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 10,
+      "sha256": "7a5ac3c80a46779891cdf702099379abdbb42625b768a3e80e67e1b81818be3e"
+    },
+    "iprp_spelllvlimm": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 10,
+      "sha256": "df8c26ee2fadaf6bded038a270f68c5b3c27224a2c90f312baac51afcedb9d9f"
+    },
+    "iprp_spells": {
+      "bif": "data/2da.bif",
+      "cols": 10,
+      "rows": 336,
+      "sha256": "48ac46dfb40028ff2020ec1c37ad1d06bc2f56b1df3eed7841ba0e172885f29d"
+    },
+    "iprp_spellshl": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 8,
+      "sha256": "d921be54ce5db24a4baa7a3ef11608f8f0fa49232e22c4f7a070e78045acfbba"
+    },
+    "iprp_srcost": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 12,
+      "sha256": "8fbf46b266afa3be38e176b0a4dbaded31e58551ecdc5800259a91367803e3c8"
+    },
+    "iprp_staminacost": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 0,
+      "sha256": "a3d0b0972240d47f5e35eb2429f81c8b350cbe2fd46642fc67204db9cda81102"
+    },
+    "iprp_terraintype": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 0,
+      "sha256": "d87656995adc9ddf877cc3cc00d49c9cb0db76915b6a29372441439c49fa2e9a"
+    },
+    "iprp_trapcost": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 12,
+      "sha256": "588fb1dee59a8e3e57795a1538e3004fa9e37324e68c636c821bcec060cbe2ed"
+    },
+    "iprp_traps": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 4,
+      "sha256": "2f513ac39a99259b841f75db35ebb28885e7f2ab2a577b2b04e8402b5b044b25"
+    },
+    "iprp_walk": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 2,
+      "sha256": "7df92421336c133c2032d62b677239a16b5749331e97a164c1a139c3b030faf0"
+    },
+    "iprp_weightcost": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 6,
+      "sha256": "4cd7ed41d0a2974a40cd4205b5bf25a3669ab25487821fab580f425d45f885fb"
+    },
+    "iprp_weightinc": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 6,
+      "sha256": "2724243f84abf2c22744aa01076b8ca3195a34b16299a7bc66bc947b3962da9b"
+    },
+    "itempropdef": {
+      "bif": "data/2da.bif",
+      "cols": 8,
+      "rows": 60,
+      "sha256": "43b4b80940407e53120b8c25e42738d29eca9ef2fc0885b438bee4388e00876c"
+    },
+    "itemprops": {
+      "bif": "data/2da.bif",
+      "cols": 27,
+      "rows": 60,
+      "sha256": "24e79d9f8fe8e15ea12697c7e121a45d918853857bbc2034f5eb152c210af678"
+    },
+    "itemvalue": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 60,
+      "sha256": "b7b54bacf1aafc53163ce7807f395e8cb8ab575fc1203f428560a3fa7c7f7d40"
+    },
+    "keymap": {
+      "bif": "data/2da.bif",
+      "cols": 22,
+      "rows": 79,
+      "sha256": "750edf1515018d46d3b66087b21942484e660746c8ecf7cb7335cdd1ec66b0b1"
+    },
+    "lightcolor": {
+      "bif": "data/2da.bif",
+      "cols": 7,
+      "rows": 32,
+      "sha256": "add851ef76361af94f6f6b8def3c29b5c2844d9de40dc6d46d8654fdd8dc9ece"
+    },
+    "loadhints": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 28,
+      "sha256": "99f956d6c3c2db5b01788dc1b7177b98836eb35ce5be17d98c22f71d9c474fd6"
+    },
+    "loadscreenhints": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 91,
+      "sha256": "16a6c236149b3c6481aeee8db78b2600842641e2b474038670c4cb838907f996"
+    },
+    "loadscreens": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 12,
+      "sha256": "7ec4863ebf0a718372f73c73814910294c41086de08982952404072952a12d5c"
+    },
+    "masterfeats": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 3,
+      "sha256": "65bfbf259af25a2d78d388db131ba44b843a86ccbd998b564019116f0531cb6a"
+    },
+    "metamagic": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 7,
+      "sha256": "c4c61a13c8790456ed27f178ad3659c69e8a4eea0314bd55be2d96a2850ad0bd"
+    },
+    "minglobalrim": {
+      "bif": "data/2da.bif",
+      "cols": 1,
+      "rows": 3,
+      "sha256": "940d643481cdbd31d17b82c48353307c50756f342e53e76fdea9c00f4314a088"
+    },
+    "modulesave": {
+      "bif": "data/2da.bif",
+      "cols": 6,
+      "rows": 123,
+      "sha256": "676e16057a1e0bed6c5e848f12067c254f01409129e1c177f69224da05e93f17"
+    },
+    "movies": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 107,
+      "sha256": "cc363be55189e76e5af62fa661ded9a56ff22b991c82c6146958ae498c1995f8"
+    },
+    "namefilter": {
+      "bif": "data/2da.bif",
+      "cols": 1,
+      "rows": 3,
+      "sha256": "5a64ac24140b3e840f08b937f63457a183ccac1159180a10288b4cbd71989261"
+    },
+    "npc": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 11,
+      "sha256": "b60efdfa3b000e40283a8bd0a86d542c69709fbe03775ebe59f0d34d7833d014"
+    },
+    "nwconfig": {
+      "bif": "data/2da.bif",
+      "cols": 13,
+      "rows": 7,
+      "sha256": "fbe34b92f7a31280a7bce3015d29e59f1a89e2d434a14c64cc9a768293bf6ea4"
+    },
+    "nwconfig2": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 7,
+      "sha256": "8a8100dc481bb36b6d58a9c715752f10c3e750f18b784318fb80489b18471ad6"
+    },
+    "pazaakdecks": {
+      "bif": "data/2da.bif",
+      "cols": 11,
+      "rows": 4,
+      "sha256": "8c54697fe41cd8ec37eb594c0bb87f99d6d703567438aed2eec20191d744ddb7"
+    },
+    "phenotype": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 3,
+      "sha256": "502f1c86c6fc1707d1e2b67c69c88ec80fc46350124d829cddffa479f339b215"
+    },
+    "placeableobjsnds": {
+      "bif": "data/2da.bif",
+      "cols": 7,
+      "rows": 70,
+      "sha256": "edebafa8fbe2cef5cc182a7d7eb079bd8f6491bf44a0a923f041e039a6d18407"
+    },
+    "placeables": {
+      "bif": "data/2da.bif",
+      "cols": 17,
+      "rows": 232,
+      "sha256": "12470f0c2b9a4373149e14e1b66470f14affb9ce15294fe6dd3780bcd5088d22"
+    },
+    "placeabletypes": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 9,
+      "sha256": "4bdaaa97ca48ab6e5427c0ac0a9a2ce90a3ce45ed63f2f5a8e6725a69def1606"
+    },
+    "planetary": {
+      "bif": "data/2da.bif",
+      "cols": 6,
+      "rows": 17,
+      "sha256": "da30b61e384db88e179e718aa0bcfc4efbfe3d26fcc27f15d069c481f0cc2c60"
+    },
+    "plot": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 75,
+      "sha256": "dc3996824aad4a952c2547744eff7b83e32a4a1547dbbd9b72dd8a59e0d990dd"
+    },
+    "poison": {
+      "bif": "data/2da.bif",
+      "cols": 14,
+      "rows": 6,
+      "sha256": "1f2e1dcd3efd8f23886941beafa24f272dea2fb1afad39f58d19ce4c7f5b3c58"
+    },
+    "polymorph": {
+      "bif": "data/2da.bif",
+      "cols": 16,
+      "rows": 1,
+      "sha256": "59555cca9fd0083cc2c2c05b3f28bdb95da6f10e105a1832845108aa9028d057"
+    },
+    "portraits": {
+      "bif": "data/2da.bif",
+      "cols": 14,
+      "rows": 41,
+      "sha256": "4081846f2d3d5e1f43bff728960a424e12d5d91450273dd012973c94df088461"
+    },
+    "pregen": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 23,
+      "sha256": "47bf87430217b507eea640be09fd2a757cfa9c30230b8be5335c757f364dc7d5"
+    },
+    "prioritygroups": {
+      "bif": "data/2da.bif",
+      "cols": 9,
+      "rows": 27,
+      "sha256": "1bcff486b7bd5aa7aea28c0e579d0983cf1daf29a5bb038e0738ec660219642e"
+    },
+    "pvpsettings": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 4,
+      "sha256": "660578be49798f4ffb9e3751b2c59a98e1770225a1f45d1ebd41d954bdee7b8a"
+    },
+    "racialtypes": {
+      "bif": "data/2da.bif",
+      "cols": 22,
+      "rows": 7,
+      "sha256": "f2b4b0b7fb6e07bd5a4dd528a85d082f04ad3954d94a907eac86b6c620462a8d"
+    },
+    "ranges": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 21,
+      "sha256": "1be20e544c747a75c1d5a8cc5b12c950b8f46b8d6d8289961d79cf8ff134fb16"
+    },
+    "regeneration": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 2,
+      "sha256": "57c7e8e9a81325a8609ed145e1eb05623aa2acd30bf53f5df5b13e7478a8ff6b"
+    },
+    "removefxondeath": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 2,
+      "sha256": "cce0a8c6fcd08287f57f6be7671064e1570da42d8a98b832823076555fcf17af"
+    },
+    "repadjust": {
+      "bif": "data/2da.bif",
+      "cols": 12,
+      "rows": 4,
+      "sha256": "4133c504069a612276cba14b7b46780e65a3840e2e53d3f2505ebbb868c1a9ca"
+    },
+    "replacetexture": {
+      "bif": "data/2da.bif",
+      "cols": 1,
+      "rows": 2,
+      "sha256": "e6fb4323df249b62c5da3cb311934d36697b7b7add9c26d0e5ed167f4679745a"
+    },
+    "repute": {
+      "bif": "data/2da.bif",
+      "cols": 21,
+      "rows": 21,
+      "sha256": "0bd2ea4ddd5881ae178a2eaa1ac4e19f698eca6681682f1354bb75105ff94f88"
+    },
+    "rrf_nss": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 15,
+      "sha256": "18f921c7b117e1afb7b289f10ec8bedee0dd4e180465867745ff519da722656f"
+    },
+    "rrf_wav": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 19,
+      "sha256": "c7f6c144645c65fe1a7abf870fe3919124edb67cf78ad80439820e52cbff8397"
+    },
+    "rumble": {
+      "bif": "data/2da.bif",
+      "cols": 32,
+      "rows": 22,
+      "sha256": "ebb2f519abb5bb5e9b1a1246e57cda0a3dbf3147f031a1aaa208c5d4bd132f11"
+    },
+    "skills": {
+      "bif": "data/2da.bif",
+      "cols": 30,
+      "rows": 8,
+      "sha256": "62636c0453fcbe636dd97d6a7800e27323145a164aebd855bdd04dee99b42348"
+    },
+    "skillvsitemcost": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 50,
+      "sha256": "24d990c748ad0030a06b42cc5c856d49de6459ad53a16496904ef53ae678b594"
+    },
+    "soundcatfilters": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 14,
+      "sha256": "f6bd6950219faa2d6aeb2c23d08918529c0a8c2d8bc32327b32ee798582a99bc"
+    },
+    "sounddefaultspos": {
+      "bif": "data/2da.bif",
+      "cols": 6,
+      "rows": 3,
+      "sha256": "62a48f4e2019601ac3a1a997ede7191f87d3d3ef9f16d2cd2545999e4505ac4e"
+    },
+    "sounddefaultstim": {
+      "bif": "data/2da.bif",
+      "cols": 8,
+      "rows": 5,
+      "sha256": "006bacb5bea912e6255a1b36e429e8ac0e094cf2b5ecbf40b867063613f5e8e2"
+    },
+    "soundeax": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 24,
+      "sha256": "fc1bccd5112b09ece5ce2910dc6c78e4a74c891bee381131059c454d68fc855d"
+    },
+    "soundgain": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 15,
+      "sha256": "6d9a32d58650329b8ee4936b3794f570a663c3de8b95a5a8fa3a236bfbc00188"
+    },
+    "soundprovider": {
+      "bif": "data/2da.bif",
+      "cols": 4,
+      "rows": 5,
+      "sha256": "5836c9a27377da6f8a6a29e3563a3d27dfd4f84cab4792b2bb0894b1e319dea3"
+    },
+    "soundset": {
+      "bif": "data/2da.bif",
+      "cols": 5,
+      "rows": 90,
+      "sha256": "3f7ebac1310db73aa1fad0692eb1e9c0fe550f1b555e9526cb048b042604760d"
+    },
+    "soundsettype": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 5,
+      "sha256": "dcef4f10c57bf28d6f1918744058f737531c271fed705af00d761212bd0e2ff9"
+    },
+    "soundtypes": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 2,
+      "sha256": "2af063a6da581bf0d2c154718f646bb392e10c22ec4791c939fcb4d7af223ee5"
+    },
+    "spells": {
+      "bif": "data/2da.bif",
+      "cols": 53,
+      "rows": 132,
+      "sha256": "cbef3f22a38c2803c2363164b417600b89a865dad19a2e7edee37ed45744118b"
+    },
+    "statescripts": {
+      "bif": "data/2da.bif",
+      "cols": 2,
+      "rows": 36,
+      "sha256": "cf0554401b76ab82f47f365cd03b7b6c41cec2564a83f71cfcca25a0da5192f0"
+    },
+    "stringtokens": {
+      "bif": "data/2da.bif",
+      "cols": 8,
+      "rows": 127,
+      "sha256": "fedea3ad81648b2207a14f354cf49e5ad1711a9b6172d8ea0677f485b2e48340"
+    },
+    "subrace": {
+      "bif": "data/2da.bif",
+      "cols": 1,
+      "rows": 3,
+      "sha256": "a62a00abd3a457d507c7f9d23fc21077fc76aed6d05c495cd33534a19dd11cd2"
+    },
+    "surfacemat": {
+      "bif": "data/2da.bif",
+      "cols": 7,
+      "rows": 31,
+      "sha256": "db38df7b30443851ea84d150fb1979725fe90f08d16fdfcb6e91aaee05278915"
+    },
+    "swingsounds": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 9,
+      "sha256": "0be4ffc86e0878bda85c8d23ef520af0d4387552b15c4fd7701e66e1dfc17804"
+    },
+    "texpacks": {
+      "bif": "data/2da.bif",
+      "cols": 6,
+      "rows": 3,
+      "sha256": "c8e1211461bab58e8c4c2d20cece8c35cf821dd634322850ee99761fec456346"
+    },
+    "tilecolor": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 16,
+      "sha256": "381817b120fc65455f2ad032b3e4e00bbf3aa0de830683b6b96eb2f420712dec"
+    },
+    "traps": {
+      "bif": "data/2da.bif",
+      "cols": 11,
+      "rows": 14,
+      "sha256": "d5d3b0ad9edd31b717b4529577fca27ad3e7d225c2ffa92510dfba21fc4158f2"
+    },
+    "treasurescale": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 5,
+      "sha256": "b1ced76702a17c48caa4927042e52541abb909a7e408d6e625a0382362a6ebd7"
+    },
+    "tutorial": {
+      "bif": "data/2da.bif",
+      "cols": 5,
+      "rows": 43,
+      "sha256": "589959891507f2ab6d698df80931c557175b553aaed66029ca57e5d8e44d582c"
+    },
+    "tutorial_old": {
+      "bif": "data/2da.bif",
+      "cols": 5,
+      "rows": 42,
+      "sha256": "02abd577661a09b860465155b1786862ad5be1fd9c3ac68a4342adfd9b214c5c"
+    },
+    "upcrystals": {
+      "bif": "data/2da.bif",
+      "cols": 5,
+      "rows": 7,
+      "sha256": "442dba8dea30f3137d580f59a91a4bb861bacc7124f21dc6af78e176b1ee0d8e"
+    },
+    "upgrade": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 25,
+      "sha256": "26cb3f94f6932484c53aee0ac260b3147a30a64752bdaf19b2928c882af706fe"
+    },
+    "upgradetypes": {
+      "bif": "data/2da.bif",
+      "cols": 1,
+      "rows": 10,
+      "sha256": "348c261546ba1244d1c0cfcb24ec15d36aa2cdc5cab42cbad80d89d3f15c8514"
+    },
+    "vfx_persistent": {
+      "bif": "data/2da.bif",
+      "cols": 30,
+      "rows": 3,
+      "sha256": "10fdc48465e5c119670ba369f5f9ce72f936a26fe01d955037d5777e263999b8"
+    },
+    "videoeffects": {
+      "bif": "data/2da.bif",
+      "cols": 7,
+      "rows": 3,
+      "sha256": "4ee7b6e09f4ae14a899f6e7e169f5ac92ea0812126fdb6247b969f2598e4185b"
+    },
+    "videoquality": {
+      "bif": "data/2da.bif",
+      "cols": 5,
+      "rows": 9,
+      "sha256": "f8d0d14bf8b02a3b418349ed2ed90773b1b2e6058dc7aab25986d738caf9c5f9"
+    },
+    "visemes": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 16,
+      "sha256": "8ae39911e3bd4ac7d4e3dbb966c0a0b35af998f8ec8af61e0a67c73827da69a2"
+    },
+    "visualeffects": {
+      "bif": "data/2da.bif",
+      "cols": 29,
+      "rows": 144,
+      "sha256": "4e468f595fc8587a46afea6835e8e4b49a3b56f031596ade89ba4f0767bd0840"
+    },
+    "waypoint": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 5,
+      "sha256": "09fd7e4b58f82dd146b400e7cb858c27146974063386f045035a41d8baf779d7"
+    },
+    "weapondischarge": {
+      "bif": "data/2da.bif",
+      "cols": 16,
+      "rows": 64,
+      "sha256": "f46d066cf1c9430ddb736f8e03671e69eb0206794d2264799dc2b51bce4e6f1e"
+    },
+    "weaponsounds": {
+      "bif": "data/2da.bif",
+      "cols": 29,
+      "rows": 4,
+      "sha256": "19d2ce10195b446f32bba97b235ccc985ee7351f4a0d2a854d4c80f78737ce69"
+    },
+    "xpbaseconst": {
+      "bif": "data/2da.bif",
+      "cols": 3,
+      "rows": 17,
+      "sha256": "e27b738b5181f51815fa83aa7efd987e404b602fa1793492d3c8c45216f3ccbb"
+    },
+    "xptable": {
+      "bif": "data/2da.bif",
+      "cols": 22,
+      "rows": 20,
+      "sha256": "a1a9f9520ae678bc6ea371c82b4c7db1dbc8b5e9435ac564c7e775f1625d2979"
+    }
+  },
+  "tlk_language_id": 0
+}

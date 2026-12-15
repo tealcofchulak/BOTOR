@@ -1,0 +1,42 @@
+# BOTOR registry: cross-cutting systems. Schema: docs/registry/README.md
+entries:
+  - id: system.force_points
+    kind: system
+    kotor_source:
+      - {file: spells.2da, column: forcepoints}
+      - {file: classes.2da, column: forcedie}
+    bg3_impl: BOTOR_ForcePoint
+    depends_on: []
+    mapping: [MAP-002, MAP-003]
+    status: proposed
+    milestone: M1.1
+    notes: >-
+      Force point pool as a custom BG3 ActionResource (same engine feature as Ki/Sorcery
+      Points). Pool size, regeneration and rest behaviour are PROPOSED in MAP-003 and need
+      owner approval before M1.1. resref is the planned ActionResource name.
+
+  - id: system.alignment
+    kind: system
+    kotor_source:
+      - {file: spells.2da, column: goodevil}
+      - {file: forceadjust.2da, column: goodcost}
+      - {file: forceadjust.2da, column: evilcost}
+    bg3_impl: BOTOR_Alignment
+    depends_on: [system.force_points]
+    mapping: [MAP-007]
+    status: proposed
+    milestone: M5
+    notes: >-
+      Light/Dark alignment score, its effect on Force power cost (forceadjust.2da) and
+      dark-side corruption visuals. No BG3 equivalent; custom mechanic PROPOSED in MAP-007.
+      Not needed for M1.
+
+  - id: system.action_economy
+    kind: system
+    kotor_source: "none: K1 round/queue timing is engine behaviour, not 2DA data; K1-side claims in MAP-006 are marked unverified"
+    bg3_impl: "native: BG3 turn-based action / bonus action / reaction / movement"
+    depends_on: []
+    mapping: [MAP-006]
+    status: proposed
+    milestone: M2
+    notes: Full turn-based combat on BG3's native action economy.

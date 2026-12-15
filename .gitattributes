@@ -1,0 +1,20 @@
+# Text sources: normalise line endings so Linux and Windows machines agree.
+* text=auto eol=lf
+*.lsx text eol=lf
+*.lsj text eol=lf
+*.tsv text eol=lf
+
+# Binary mod assets go through Git LFS (decision: docs/SETUP.md "Binary assets").
+*.lsf filter=lfs diff=lfs merge=lfs -text
+*.lsb filter=lfs diff=lfs merge=lfs -text
+*.dds filter=lfs diff=lfs merge=lfs -text
+*.gr2 filter=lfs diff=lfs merge=lfs -text
+*.wem filter=lfs diff=lfs merge=lfs -text
+*.bnk filter=lfs diff=lfs merge=lfs -text
+*.png filter=lfs diff=lfs merge=lfs -text
+*.tga filter=lfs diff=lfs merge=lfs -text
+*.fbx filter=lfs diff=lfs merge=lfs -text
+*.blend filter=lfs diff=lfs merge=lfs -text
+*.data filter=lfs diff=lfs merge=lfs -text
+*.patch filter=lfs diff=lfs merge=lfs -text
+*.bk2 filter=lfs diff=lfs merge=lfs -text

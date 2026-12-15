@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+# Claude Code per-machine settings
+.claude/settings.local.json
+# Built mod packages are build output, never committed
+*.pak
+# Toolkit / editor scratch
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store

@@ -1,0 +1,10 @@
+row_index	row_label	name	label	cost	param1resref	param2resref
+0	0	865	AbilityDrain	3	2	7
+1	1	866	Confusion	2	****	****
+2	2	869	Fear	2	****	****
+3	3	871	Poison	2	8	****
+4	4	872	Slow	2	****	****
+5	5	873	Stun	1	****	****
+6	6	1087	Instant_Kill	****	****	****
+7	7	885	Sleep	****	****	****
+8	8	887	Paralyze	****	****	****

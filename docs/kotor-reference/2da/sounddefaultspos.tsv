@@ -1,0 +1,4 @@
+row_index	row_label	label	radiusinner	radiusouter	randomrngx	randomrngy	height
+0	0	AreaWide	1.0	10.0	0.0	0.0	1.0
+1	1	PositionalRandom	1.0	10.0	10.0	10.0	1.5
+2	2	Positional	1.0	10.0	0.0	0.0	1.5

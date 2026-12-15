@@ -1,0 +1,1457 @@
+strref	text	referenced_by
+0	Bad StrRef	capart.name,catype.name,effecticons.strref
+133	Scout	classes.name
+134	Soldier	classes.name
+135	Scoundrel	classes.name
+143	Weapon Proficency	masterfeats.strref
+144	Weapon Focus	masterfeats.strref
+145	Weapon Specialization	masterfeats.strref
+147	Guard Stance	feat.name
+148	Advanced Jedi Defense	feat.name
+149	Advanced Guard Stance	feat.name
+150	Two-Weapon Fighting	feat.name
+151	Armor Proficiency: Light	feat.name
+152	Armor Proficiency: Medium	feat.name
+153	Armor Proficiency: Heavy	feat.name
+154	Caution	feat.name
+155	Critical Strike	feat.name
+156	Jedi Defense	feat.name
+157	Improved Two-Weapon Fighting	feat.name
+158	Empathy	feat.name
+159	Uncanny Dodge 1	feat.name
+160	Flurry	feat.name
+161	Gear Head	feat.name
+162	Conditioning	feat.name
+163	Uncanny Dodge 2	feat.name
+164	Implant Level 1	feat.name
+165	Implant Level 2	feat.name
+166	Implant Level 3	feat.name
+167	Improved Power Attack	feat.name
+168	Improved Power Blast	feat.name
+169	Improved Critical Strike	feat.name
+170	Improved Sniper Shot	feat.name
+171	Improved Conditioning	feat.name
+172	Master Conditioning	feat.name
+174	Master Jedi Defense	feat.name
+175	Master Guard Stance	feat.name
+176	Master Rapid Shot	feat.name
+177	Perceptive	feat.name
+178	Power Attack	feat.name
+179	Power Blast	feat.name
+180	Rapid Shot	feat.name
+181	Sniper Shot	feat.name
+182	Weapon Focus: Blaster Pistol	feat.name
+183	Weapon Focus: Blaster Rifle	feat.name
+184	Weapon Focus: Grenade	feat.name
+185	Weapon Focus: Heavy Weapons	feat.name
+186	Weapon Focus: Lightsaber	feat.name
+187	Weapon Focus: Melee Weapons	feat.name
+188	Weapon Focus: Simple Weapons	feat.name
+189	Weapon Proficiency: Blaster Pistol	feat.name
+190	Weapon Proficiency: Blaster Rifle	feat.name
+191	Weapon Proficiency: Grenade	feat.name
+192	Weapon Proficiency: Heavy Weapons	feat.name
+193	Weapon Proficiency: Lightsaber	feat.name
+194	Weapon Proficiency: Melee Weapons	feat.name
+195	Weapon Proficiency: Simple Weapons	feat.name
+196	Weapon Specialization: Blaster Pistol	feat.name
+197	Weapon Specialization: Blaster Rifle	feat.name
+198	Weapon Specialization: Grenade	feat.name
+199	Weapon Specialization: Heavy Weapons	feat.name
+200	Weapon Specialization: Lightsaber	feat.name
+201	Weapon Specialization: Melee Weapons	feat.name
+202	Weapon Specialization: Simple Weapons	feat.name
+203	Master Flurry	feat.name
+204	Skill Focus: Computer Use	feat.name
+263	Adv Throw Lightsaber	spells.name
+265	Affect Mind	spells.name
+266	Affliction	spells.name
+267	Burst of Speed	spells.name
+268	Choke	spells.name
+269	Cure	spells.name
+270	Death Field	spells.name
+271	Disable Droid	spells.name
+272	Destroy Droid	spells.name
+273	Dominate Mind	spells.name
+274	Drain Life	spells.name
+275	Fear	spells.name
+276	Force Armor	spells.name
+277	Force Aura	spells.name
+278	Force Breach	spells.name
+279	Force Immunity	spells.name
+280	Force Jump	feat.name
+281	Force Valor	spells.name
+282	Force Push	spells.name
+283	Force Shield	spells.name
+284	Force Storm	spells.name
+285	Force Wave	spells.name
+286	Force Whirlwind	spells.name
+287	Heal	spells.name
+288	Stasis	spells.name
+289	Horror	spells.name
+290	Insanity	spells.name
+291	Kill	spells.name
+292	Knight Valor	spells.name
+293	Knight Speed	spells.name
+294	Force Lightning	spells.name
+295	Master Valor	spells.name
+296	Master Speed	spells.name
+297	Plague	spells.name
+299	Improved Energy Resistance	spells.name
+300	Force Resistance	spells.name
+301	Energy Resistance	spells.name
+302	Shock	spells.name
+303	Stasis Field	spells.name
+304	Slow	spells.name
+305	Stun	spells.name
+306	Stun Droid	spells.name
+307	Force Suppression	spells.name
+308	Throw Lightsaber	spells.name
+309	Wound	spells.name
+311	Body Fuel	spells.name
+312	Combat Regeneration	spells.name
+316	Psychic Static	spells.name
+318	Enhanced Senses	spells.name
+319	Camouflage	spells.name
+321	Whirling Dervish	spells.name
+322	Rage	spells.name
+323	Computer Use	skills.name
+324	Demolitions	skills.name
+325	Stealth	skills.name
+326	Awareness	skills.name
+327	Persuade	skills.name
+328	Repair	skills.name
+329	Security	skills.name
+330	Treat Injury	skills.name
+353	Jedi Guardian	classes.name
+354	Jedi Consular	classes.name
+355	Jedi Sentinel	classes.name
+356	Combat Droid	classes.name
+357	Expert Droid	classes.name
+378	Ceiling Fan	placeables.strref
+379	Computer Panel - floor mount	placeables.strref
+402	Gas cloud	placeables.strref
+408	Force Field	genericdoors.strref
+409	Test Door	genericdoors.strref
+411	Generic Corpse	placeables.strref
+412	Broken Droid	placeables.strref
+413	Rubble	placeables.strref
+436	Blaster	iprp_saveelement.name
+454	Sewer fan	placeables.strref
+455	Acid pool	placeables.strref
+456	Backpack	placeables.strref
+457	Bantha corpse	placeables.strref
+459	Chewed corpse - human commoner	placeables.strref
+460	Crate	placeables.strref
+461	Glowing puddle	placeables.strref
+462	Gong	placeables.strref
+464	Gun turret 2	placeables.strref
+465	Information terminal	placeables.strref
+466	Invisible placeholder	placeables.strref
+467	Kolto tank - empty	placeables.strref
+468	Large locker	placeables.strref
+469	Lever	placeables.strref
+470	Large button on wall	placeables.strref
+471	Pieces of meat	placeables.strref
+472	Metal Box	placeables.strref
+473	Pull chain	placeables.strref
+474	Refuse pile - medium	placeables.strref
+475	Rotting tree	placeables.strref
+476	Rune covered obelisk	placeables.strref
+477	Rune covered pillar	placeables.strref
+478	Sith sarcophagus	placeables.strref
+479	Severed arm holding datapad	placeables.strref
+480	Shyrack webbing	placeables.strref
+481	Star map	placeables.strref
+482	Swoop bike engine	placeables.strref
+483	Twi'lek corpse	placeables.strref
+484	Wall panel	placeables.strref
+485	Weak tree branch	placeables.strref
+486	Winch	placeables.strref
+487	Wookiee corpse	placeables.strref
+488	Quarter Staff	baseitems.name
+489	Stun Baton	baseitems.name
+490	Long Sword	baseitems.name
+491	Vibro Sword	baseitems.name
+492	Short Sword	baseitems.name
+493	Vibro Blade	baseitems.name
+494	Double-Bladed Sword	baseitems.name
+495	Vibro Double-Blade	baseitems.name
+496	Lightsaber	baseitems.name
+497	Double-Bladed Lightsaber	baseitems.name
+498	Short Lightsaber	baseitems.name
+499	Lightsaber Crystals	baseitems.name
+500	Blaster Pistol	baseitems.name
+501	Heavy Blaster	baseitems.name
+502	Hold Out Blaster	baseitems.name
+503	Ion Blaster	baseitems.name
+504	Disruptor Pistol	baseitems.name
+505	Sonic Pistol	baseitems.name
+506	Ion Rifle	baseitems.name
+507	Bowcaster	baseitems.name
+508	Blaster Carbine	baseitems.name
+509	Disruptor Rifle	baseitems.name
+510	Sonic Rifle	baseitems.name
+511	Repeating Blaster	baseitems.name
+512	Heavy Repeating Blaster	baseitems.name
+513	Frag Grenade	baseitems.name
+514	Stun Grenade	baseitems.name
+515	Thermal Detonator	baseitems.name
+516	Poison Grenade	baseitems.name
+517	Flash Grenade	baseitems.name
+518	Sonic Grenade	baseitems.name
+519	Adhesive Grenade	baseitems.name
+520	Cryoban Grenade	baseitems.name
+521	Fire Grenade	baseitems.name
+522	Ion Grenade	baseitems.name
+523	Jedi Robe	baseitems.name
+524	Jedi Knight Robe	baseitems.name
+525	Jedi Master Robe	baseitems.name
+526	Defense Bonus 4	baseitems.name
+527	Defense Bonus 5	baseitems.name
+528	Defense Bonus 6	baseitems.name
+529	Defense Bonus 7	baseitems.name
+530	Defense Bonus 8	baseitems.name
+531	Defense Bonus 9	baseitems.name
+532	Mask	baseitems.name
+533	Gauntlets	baseitems.name
+534	Forearm Bands	baseitems.name
+535	Belt	baseitems.name
+536	Implant 1	baseitems.name
+537	Implant 2	baseitems.name
+538	Implant 3	baseitems.name
+540	Datapad	baseitems.name
+541	Adrenaline	baseitems.name
+542	Combat Shots	baseitems.name
+543	Medical Equipment	baseitems.name
+544	Droid Repair Equipment	baseitems.name
+545	Credits	baseitems.name
+546	Trap Kit	baseitems.name
+547	Security Spikes	baseitems.name
+548	Programming Spikes	baseitems.name
+549	Glow Rod	baseitems.name
+550	Collar Light	baseitems.name
+551	Torch	baseitems.name
+552	Plot Useable Items	baseitems.name
+553	Aesthetic Item	baseitems.name
+554	Droid Light Plating	baseitems.name
+555	Droid Medium Plating	baseitems.name
+556	Droid Heavy Plating	baseitems.name
+557	Droid Search Scope	baseitems.name
+558	Droid Motion Sensors	baseitems.name
+559	Droid Sonic Sensors	baseitems.name
+560	Droid Targeting Computers	baseitems.name
+561	Droid Computer Spike Mount	baseitems.name
+562	Droid Security Spike Mount	baseitems.name
+563	Droid Shield	baseitems.name
+564	Droid Utility Device	baseitems.name
+565	Metal fountain	placeables.strref
+566	Marble fountain	placeables.strref
+567	Blaster Rifle	baseitems.name
+568	Airspeeder	placeables.strref
+569	Military style cot	placeables.strref
+570	Comfortable double bed	placeables.strref
+571	Bench	placeables.strref
+572	Huge blaster cannon	placeables.strref
+573	Tripod mounted blaster cannon	placeables.strref
+574	Large puddle of blood	placeables.strref
+575	Small puddle of blood	placeables.strref
+576	Burning pile of refuse	placeables.strref
+577	Button panel - High tech, hand sized  similar to a computer screen	placeables.strref
+578	Button panel - Low tech, hand sized, stone with a wooden frame	placeables.strref
+579	Chair - military style	placeables.strref
+580	Chair - luxurious	placeables.strref
+581	Chewed corpse - Twi'lek commoner	placeables.strref
+582	Computer panel - wall mount	placeables.strref
+583	Dangling vine - from above	placeables.strref
+584	Desk - basic office	placeables.strref
+585	Desk - fancy office	placeables.strref
+586	Dripping water effect from ceiling	placeables.strref
+587	Electrical spark effect - large	placeables.strref
+588	Electrical spark effect - small	placeables.strref
+589	Environmental suit	placeables.strref
+590	Equipment pack	placeables.strref
+591	Fire pit	placeables.strref
+592	Cage - large	placeables.strref
+593	Cage - small	placeables.strref
+594	Fire pit - large	placeables.strref
+595	Flame burst - continual	placeables.strref
+596	Flame burst - intermittent	placeables.strref
+597	Food pile - organized on a table	placeables.strref
+598	Footlocker	placeables.strref
+599	Hologram - female with swirling lights	placeables.strref
+600	Hologram - Abstract animated multicolored objects	placeables.strref
+601	Hover sled	placeables.strref
+602	Hover sled - with swoop bike engine	placeables.strref
+603	Skeletal human remains	placeables.strref
+604	Junked swoop bike	placeables.strref
+605	Junked  land speeder	placeables.strref
+606	Kiosk - food	placeables.strref
+607	Kiosk - droid parts	placeables.strref
+608	Kiosk - generic	placeables.strref
+609	Kolto harvester	placeables.strref
+610	Kolto tank with floating body	placeables.strref
+611	Landspeeder	placeables.strref
+612	Light beam - spot light from above	placeables.strref
+613	Moisture Vaporator	placeables.strref
+614	Parts pile - organized machine parts on table	placeables.strref
+615	Potted plant - alien looking	placeables.strref
+617	Plasteel cylinder	placeables.strref
+618	Poster	placeables.strref
+619	Rakatan bed	placeables.strref
+620	Wicker Bin	placeables.strref
+621	Wicker Footlocker	placeables.strref
+622	Rakatan corpse on pike	placeables.strref
+623	Rakatan statue - heroic figure	placeables.strref
+624	Rakatan war flag	placeables.strref
+625	Refuse pile - large	placeables.strref
+626	Refuse pile - small	placeables.strref
+627	Corpse - Republic soldier	placeables.strref
+628	Sign	placeables.strref
+629	Corpse - Sith soldier	placeables.strref
+630	Sparking wires - floor	placeables.strref
+631	Sparking wires - wall	placeables.strref
+632	Starship junk pile - large	placeables.strref
+633	Starship junk pile - small	placeables.strref
+634	Statue - Roman style figure	placeables.strref
+635	Statue - Heroic Jedi	placeables.strref
+636	Steam vent - continual	placeables.strref
+637	Steam vent - intermittent	placeables.strref
+638	Swoop bike	placeables.strref
+639	Wind mill	placeables.strref
+640	Landspeeder 2	placeables.strref
+641	Swoop bike 2	placeables.strref
+643	Potted plant 2 - alien looking	placeables.strref
+644	Airspeeder 2	placeables.strref
+645	Generic Corpse 2	placeables.strref
+646	Male	gender.name
+647	Female	gender.name
+648	Both	gender.name
+649	Other	gender.name
+650	None	gender.name
+657	Chewed nobleman's corpse	placeables.strref
+659	Attribute Bonus	itempropdef.name
+660	Defense Bonus	itempropdef.name
+661	Defense Bonus vs Alignment Group	itempropdef.name
+662	Defense Bonus vs Damage Type	itempropdef.name
+663	Defense Bonus vs Racial Group	itempropdef.name
+665	Enhancement Bonus	itempropdef.name
+666	Enhancement Bonus vs Alignment Group	itempropdef.name
+667	Enhancement Bonus vs Racial Group	itempropdef.name
+668	Attack Penalty	itempropdef.name
+670	Bonus Feat	itempropdef.name
+671	Activate Item	itempropdef.name
+672	Damage Bonus	itempropdef.name
+673	Damage Bonus vs Alignment Group	itempropdef.name
+674	Damage Bonus vs Racial Group	itempropdef.name
+675	Damage Immunity	itempropdef.name
+676	Damage Penalty	itempropdef.name
+677	Damage Reduction	itempropdef.name
+678	Damage Resistance	itempropdef.name
+679	Damage Vulnerability	itempropdef.name
+680	Decreased Attribute Score	itempropdef.name
+681	Decreased DB	itempropdef.name
+682	Decreased Skill Modifier	itempropdef.name
+684	Extra Melee Damage Type	itempropdef.name
+685	Extra Ranged Damage Type	itempropdef.name
+686	Immunity	itempropdef.name
+687	Improved Force Resistance	itempropdef.name
+688	Improved Saving Throws	itempropdef.name
+689	Improved Saving Throws: Specific	itempropdef.name
+690	Keen	itempropdef.name
+691	Light	itempropdef.name
+692	Mighty	itempropdef.name
+693	No Damage	itempropdef.name
+694	On Hit Properties	itempropdef.name
+695	Reduced Saving Throws	itempropdef.name
+696	Reduced Saving Throws: Specific	itempropdef.name
+697	Regeneration	itempropdef.name
+698	Skill Bonus	itempropdef.name
+699	Security Spike	itempropdef.name
+700	Attack Bonus	itempropdef.name
+701	Attack Bonus vs Alignment Group	itempropdef.name
+702	Attack Bonus vs Racial Group	itempropdef.name
+703	To Hit Penalty	itempropdef.name
+704	Unlimited Ammunition	itempropdef.name
+705	Alignment Limitation	itempropdef.name
+706	Class Limitation	itempropdef.name
+707	User Limitation	itempropdef.name
+709	Trap	itempropdef.name
+710	Stealth Field Nullifier	itempropdef.name
+711	On Monster Hit	itempropdef.name
+712	Massive Criticals	itempropdef.name
+713	Freedom of Movement	itempropdef.name
+714	Poison	iprp_immunity.name
+715	Monster Damage	itempropdef.name
+716	Special Walk	itempropdef.name
+717	Computer Spike	itempropdef.name
+718	Regeneration Force Points	itempropdef.name
+719	Strength	iprp_abilities.name
+720	Dexterity	iprp_abilities.name
+721	Constitution	iprp_abilities.name
+722	Intelligence	iprp_abilities.name
+723	Wisdom	iprp_abilities.name
+724	Charisma	iprp_abilities.name
+725	All	iprp_aligngrp.name
+726	Neutral	iprp_aligngrp.name
+727	Light Side	iprp_aligngrp.name
+728	Dark Side	iprp_aligngrp.name,iprp_saveelement.name
+729	Bludgeoning	iprp_damagetype.name
+730	Piercing	iprp_damagetype.name
+731	Slashing	iprp_damagetype.name
+732	Acid	iprp_damagetype.name
+733	Cold	iprp_damagetype.name
+734	Light Side	iprp_damagetype.name
+735	Electrical	iprp_damagetype.name
+736	Fire	iprp_damagetype.name
+737	Dark Side	iprp_damagetype.name
+738	Sonic	iprp_damagetype.name
+739	Ion	iprp_damagetype.name,iprp_saveelement.name
+740	Universal	iprp_saveelement.name
+741	Acid	iprp_saveelement.name
+742	Sneak Attack	iprp_immunity.name,iprp_saveelement.name
+744	Cold	iprp_saveelement.name
+745	Death	iprp_immunity.name,iprp_saveelement.name
+746	Disease	iprp_saveelement.name
+747	Light Side	iprp_saveelement.name
+748	Electrical	iprp_saveelement.name
+749	Fear	iprp_immunity.name,iprp_saveelement.name
+750	Fire	iprp_saveelement.name
+751	Mind-Affecting	iprp_saveelement.name
+752	Poison	iprp_saveelement.name
+753	Sonic	iprp_saveelement.name
+754	Traps	iprp_saveelement.name
+755	Force Powers	iprp_saveelement.name
+756	DB Dodge	iprp_acmodtype.name
+757	DB Natural	iprp_acmodtype.name
+758	DB Armor	iprp_acmodtype.name
+759	DB Shield	iprp_acmodtype.name
+760	DB Deflection	iprp_acmodtype.name
+761	1	iprp_amount.name,iprp_damagecost.name,iprp_meleecost.name
+762	2	iprp_amount.name,iprp_damagecost.name,iprp_meleecost.name
+763	3	iprp_amount.name,iprp_damagecost.name,iprp_meleecost.name
+764	4	iprp_amount.name,iprp_damagecost.name,iprp_meleecost.name
+765	5	iprp_amount.name,iprp_damagecost.name,iprp_meleecost.name
+766	Random	iprp_bladecost.name,iprp_damagecost.name,iprp_damvulcost.name,iprp_immuncost.name,iprp_meleecost.name
+767	+1	iprp_bladecost.name
+768	+2	iprp_bladecost.name
+769	+3	iprp_bladecost.name
+770	+4	iprp_bladecost.name
+771	+5	iprp_bladecost.name
+772	Random	iprp_bonuscost.name,iprp_chargecost.name
+773	+1	iprp_bonuscost.name
+774	+2	iprp_bonuscost.name
+775	+3	iprp_bonuscost.name
+776	+4	iprp_bonuscost.name
+777	+5	iprp_bonuscost.name
+778	+6	iprp_bonuscost.name
+779	+7	iprp_bonuscost.name
+780	+8	iprp_bonuscost.name
+781	+9	iprp_bonuscost.name
+782	+10	iprp_bonuscost.name
+783	Single Use	iprp_chargecost.name
+784	5 Charges/Use	iprp_chargecost.name
+785	4 Charges/Use	iprp_chargecost.name
+786	3 Charges/Use	iprp_chargecost.name
+787	2 Charges/Use	iprp_chargecost.name
+788	1 Charge/Use	iprp_chargecost.name
+789	0 Charges/Use	iprp_chargecost.name
+790	1 Use/Day	iprp_chargecost.name
+791	2 Uses/Day	iprp_chargecost.name
+792	3 Uses/Day	iprp_chargecost.name
+793	4 Uses/Day	iprp_chargecost.name
+794	5 Uses/Day	iprp_chargecost.name
+795	Unlimited Use	iprp_chargecost.name
+796	Bludgeoning	iprp_combatdam.name
+797	Piercing	iprp_combatdam.name
+798	Slashing	iprp_combatdam.name
+801	1d4	iprp_damagecost.name,iprp_monstcost.name
+802	1d6	iprp_damagecost.name,iprp_monstcost.name
+803	1d8	iprp_damagecost.name,iprp_monstcost.name
+804	1d10	iprp_damagecost.name,iprp_monstcost.name
+805	2d6	iprp_damagecost.name,iprp_monstcost.name
+806	25% for 2 Rounds	iprp_damvulcost.name,iprp_onhitdur.name
+807	25% for 3 Rounds	iprp_damvulcost.name,iprp_onhitdur.name,iprp_weightcost.name
+808	25% for 4 Rounds	iprp_damvulcost.name,iprp_onhitdur.name
+809	50% for 2 Rounds	iprp_damvulcost.name,iprp_onhitdur.name
+810	50% for 3 Rounds	iprp_damvulcost.name,iprp_onhitdur.name
+811	50% for 4 Rounds	iprp_damvulcost.name,iprp_onhitdur.name
+812	100% for 2 Rounds	iprp_damvulcost.name,iprp_onhitdur.name
+813	1d2	iprp_monstcost.name
+814	1d3	iprp_monstcost.name
+815	2d4	iprp_monstcost.name
+816	3d4	iprp_monstcost.name
+817	4d4	iprp_monstcost.name
+818	5d4	iprp_monstcost.name
+819	3d6	iprp_monstcost.name
+820	4d6	iprp_monstcost.name
+821	5d6	iprp_monstcost.name
+822	6d6	iprp_monstcost.name
+823	7d6	iprp_monstcost.name
+824	8d6	iprp_monstcost.name
+825	9d6	iprp_monstcost.name
+826	10d6	iprp_monstcost.name
+827	2d8	iprp_monstcost.name
+828	3d8	iprp_monstcost.name
+829	4d8	iprp_monstcost.name
+830	5d8	iprp_monstcost.name
+831	6d8	iprp_monstcost.name
+832	7d8	iprp_monstcost.name
+833	8d8	iprp_monstcost.name
+834	9d8	iprp_monstcost.name
+835	10d8	iprp_monstcost.name
+836	2d10	iprp_monstcost.name
+837	3d10	iprp_monstcost.name
+838	4d10	iprp_monstcost.name
+839	5d10	iprp_monstcost.name
+840	6d10	iprp_monstcost.name
+841	7d10	iprp_monstcost.name
+842	8d10	iprp_monstcost.name
+843	9d10	iprp_monstcost.name
+844	10d10	iprp_monstcost.name
+845	1d12	iprp_monstcost.name
+846	2d12	iprp_monstcost.name
+847	3d12	iprp_monstcost.name
+848	4d12	iprp_monstcost.name
+849	5d12	iprp_monstcost.name
+850	6d12	iprp_monstcost.name
+851	7d12	iprp_monstcost.name
+852	8d12	iprp_monstcost.name
+853	9d12	iprp_monstcost.name
+854	10d12	iprp_monstcost.name
+855	1d20	iprp_monstcost.name
+856	2d20	iprp_monstcost.name
+857	3d20	iprp_monstcost.name
+858	4d20	iprp_monstcost.name
+859	5d20	iprp_monstcost.name
+860	6d20	iprp_monstcost.name
+861	7d20	iprp_monstcost.name
+862	8d20	iprp_monstcost.name
+863	9d20	iprp_monstcost.name
+864	10d20	iprp_monstcost.name
+865	Attribute Damage	iprp_immunity.name,iprp_monsterhit.name
+866	Confusion	iprp_monsterhit.name
+869	Fear	iprp_monsterhit.name
+871	Poison	iprp_monsterhit.name
+872	Slow	iprp_monsterhit.name
+873	Stun	iprp_monsterhit.name
+875	Penalty -1	iprp_neg10cost.name,iprp_neg5cost.name
+876	Penalty -2	iprp_neg10cost.name,iprp_neg5cost.name
+877	Penalty -3	iprp_neg10cost.name,iprp_neg5cost.name
+878	Penalty -4	iprp_neg10cost.name,iprp_neg5cost.name
+879	Penalty -5	iprp_neg10cost.name,iprp_neg5cost.name
+880	Penalty -6	iprp_neg10cost.name
+881	Penalty -7	iprp_neg10cost.name
+882	Penalty -8	iprp_neg10cost.name
+883	Penalty -9	iprp_neg10cost.name
+884	Penalty -10	iprp_neg10cost.name
+885	Sleep	iprp_monsterhit.name,iprp_onhit.name
+886	Stun	iprp_onhit.name
+887	Paralyze	iprp_monsterhit.name,iprp_onhit.name
+888	Confusion	iprp_onhit.name
+891	Fear	iprp_onhit.name
+893	Slow	iprp_onhit.name
+902	Attribute Damage	iprp_onhit.name
+903	Item Poison	iprp_onhit.name
+905	Slay RG	iprp_onhit.name
+906	Slay AG	iprp_onhit.name
+910	Bonus 14	iprp_onhitcost.name,iprp_srcost.name
+911	Bonus 16	iprp_onhitcost.name,iprp_srcost.name
+912	Bonus 18	iprp_onhitcost.name,iprp_srcost.name
+913	Bonus 20	iprp_onhitcost.name,iprp_srcost.name
+914	Bonus 22	iprp_onhitcost.name,iprp_srcost.name
+915	Bonus 24	iprp_onhitcost.name,iprp_srcost.name
+916	Bonus 26	iprp_onhitcost.name,iprp_srcost.name
+917	Type	iprp_paramtable.name
+918	Duration	iprp_paramtable.name
+919	Abilities	iprp_paramtable.name
+920	Alignment Group	iprp_paramtable.name
+921	Alignment	iprp_paramtable.name
+922	Racial Type	iprp_paramtable.name
+923	Disease	iprp_paramtable.name
+924	Amount	iprp_paramtable.name
+925	Poison Type	iprp_paramtable.name
+926	Color	iprp_paramtable.name
+927	Weight	iprp_paramtable.name
+928	Str Damage	iprp_poison.name
+929	Dex Damage	iprp_poison.name
+930	Con Damage	iprp_poison.name
+931	Int Damage	iprp_poison.name
+932	Wis Damage	iprp_poison.name
+933	Cha Damage	iprp_poison.name
+934	Bonus +1	iprp_protection.name
+935	Bonus +2	iprp_protection.name
+936	Bonus +3	iprp_protection.name
+937	Bonus +4	iprp_protection.name
+938	Bonus +5	iprp_protection.name
+939	-20%	iprp_redcost.name
+940	-40%	iprp_redcost.name
+941	-60%	iprp_redcost.name
+942	-80%	iprp_redcost.name
+943	-100%	iprp_redcost.name
+944	Resist 5/-	iprp_resistcost.name
+945	Resist 10/-	iprp_resistcost.name
+946	Resist 15/-	iprp_resistcost.name
+947	Resist 20/-	iprp_resistcost.name
+948	Resist 25/-	iprp_resistcost.name
+949	Resist 30/-	iprp_resistcost.name
+950	All	iprp_savingthrow.name
+951	Fortitude	iprp_savingthrow.name
+952	Will	iprp_savingthrow.name
+953	Reflex	iprp_savingthrow.name
+954	Soak5	iprp_soakcost.name
+955	Soak10	iprp_soakcost.name
+956	Soak15	iprp_soakcost.name
+957	Soak20	iprp_soakcost.name
+958	Soak25	iprp_soakcost.name
+959	Soak30	iprp_soakcost.name
+1003	Bonus 10	iprp_srcost.name
+1004	Bonus 12	iprp_srcost.name
+1005	Bonus 28	iprp_srcost.name
+1006	Bonus 30	iprp_srcost.name
+1007	Bonus 32	iprp_srcost.name
+1008	Default	iprp_walk.name
+1009	Zombie Walk	iprp_walk.name
+1010	80%	iprp_weightcost.name
+1011	60%	iprp_weightcost.name
+1012	40%	iprp_weightcost.name
+1013	20%	iprp_weightcost.name
+1014	5 lbs	iprp_weightinc.name
+1015	10 lbs	iprp_weightinc.name
+1016	15 lbs	iprp_weightinc.name
+1017	30 lbs	iprp_weightinc.name
+1018	50 lbs	iprp_weightinc.name
+1019	100 lbs	iprp_weightinc.name
+1020	Buzzing Insects	placeables.strref
+1021	Broken Sewer Fan	placeables.strref
+1029	Rakatan Computer Terminal	placeables.strref
+1032	Sneak Attack I	feat.name
+1033	Sneak Attack II	feat.name
+1034	Sneak Attack III	feat.name
+1035	Sneak Attack IV	feat.name
+1036	Sneak Attack V	feat.name
+1037	Sneak Attack VI	feat.name
+1038	Sneak Attack VII	feat.name
+1039	Sneak Attack VIII	feat.name
+1040	Sneak Attack IX	feat.name
+1041	Sneak Attack X	feat.name
+1042	Skill Focus: Demolitions	feat.name
+1043	Skill Focus: Stealth	feat.name
+1044	Skill Focus: Awareness	feat.name
+1045	Skill Focus: Persuade	feat.name
+1046	Skill Focus: Repair	feat.name
+1047	Skill Focus: Security	feat.name
+1048	Skill Focus: Treat Injury	feat.name
+1049	Master Sniper Shot	feat.name
+1050	Droid Upgrade Class 1	feat.name
+1051	Droid Upgrade Class 2	feat.name
+1052	Droid Upgrade Class 3	feat.name
+1053	Blaster Bolt Deflection: Increase	itempropdef.name
+1054	Blaster Bolt Deflection: Decrease	itempropdef.name
+1055	Feat Required	itempropdef.name
+1076	Gaffi Stick	baseitems.name
+1077	Wookiee Warblade	baseitems.name
+1078	Gamorrean Battleaxe	baseitems.name
+1079	Creature Weapon Slashing	baseitems.name
+1080	Creature Weapon Piercing	baseitems.name
+1081	Creature Weapon Slashing Piercing	baseitems.name
+1082	Creature_Hide_Item	baseitems.name
+1085	Universal	iprp_damagetype.name
+1087	Instant Death	iprp_monsterhit.name,iprp_onhit.name
+1088	100% for 3 Rounds	iprp_onhitdur.name
+1089	100% for 4 Rounds	iprp_onhitdur.name
+1090	DC 10	iprp_onhitdc.name
+1091	DC 14	iprp_onhitdc.name
+1092	DC 18	iprp_onhitdc.name
+1093	DC 22	iprp_onhitdc.name
+1094	DC 100	iprp_onhitdc.name
+1095	Paralysis	iprp_immunity.name,iprp_saveelement.name
+1102	Droid Repair Kit	itempropdef.name
+1103	Medpac I	spells.name
+1104	Medpac II	spells.name
+1105	Medpac III	spells.name
+1106	Antidode Kit	spells.name
+1107	Mind-Affecting	iprp_immunity.name
+1108	Critical Hits	iprp_immunity.name
+1116	Default attack	aiscripts.name_strref
+1120	Grenadier	aiscripts.name_strref
+1121	Jedi/Droid support	aiscripts.name_strref
+1125	Environment Suit: Sonic Upgrade	spells.name
+1190	Master Critical Strike	feat.name
+1191	Master Power Blast	feat.name
+1192	Master Power Attack	feat.name
+1193	Toughness	feat.name
+1194	Master Two-Weapon Fighting	feat.name
+1195	Force Focus: Alter	feat.name
+1196	Force Focus: Control	feat.name
+1197	Force Focus	feat.name
+1198	Improved Force Focus	feat.name
+1199	Master Force Focus	feat.name
+1200	Improved Flurry	feat.name
+1201	Improved Rapid Shot	feat.name
+1263	Adrenaline Shot: Strength	spells.name
+1264	Combat Shot: Battle Stimulant	spells.name
+1265	Shield Disruptor	spells.name
+1266	Shield Disruptor, Advanced	spells.name
+1267	Oil Slick	spells.name
+1268	Gravity Generator	spells.name
+1269	Gravity Generator, Advanced	spells.name
+1270	Slam Attack	spells.name
+1271	Adrenaline Shot: Alacrity	spells.name
+1272	Adrenaline Shot: Stamina	spells.name
+1273	Hyper Adrenaline Shot: Strength	spells.name
+1274	Hyper Adrenaline Shot: Alacrity	spells.name
+1275	Hyper Adrenaline Shot: Stamina	spells.name
+1276	Combat Shot: Hyper Battle Stimulant	spells.name
+1277	Combat Shot: Speed Stimulant	spells.name
+1278	Flash / Stun, Minor	traps.name,traps.trapname
+1279	Flash / Stun, Average	traps.name,traps.trapname
+1280	Flash / Stun, Deadly	traps.name,traps.trapname
+1281	Frag Mine, Minor	traps.name,traps.trapname
+1282	Frag Mine, Average	traps.name,traps.trapname
+1283	Frag Mine, Deadly	traps.name,traps.trapname
+1284	Plasma Mine, Minor	traps.name,traps.trapname
+1285	Plasma Mine, Average	traps.name,traps.trapname
+1286	Plasma Mine, Deadly	traps.name,traps.trapname
+1287	Poison Gas Mine, Minor	traps.name,traps.trapname
+1288	Poison Gas Mine, Average	traps.name,traps.trapname
+1289	Poison Gas Mine, Deadly	traps.name,traps.trapname
+1291	Poison, Mild Weakness	poison.name
+1292	Poison, Average Weakness	poison.name
+1293	Poison, Virulent Weakness	poison.name
+1294	Poison, Mild Damage	poison.name
+1295	Poison, Average Damage	poison.name
+1296	Poison, Virulent Damage 	poison.name
+1297	Repair Kit	spells.name
+1298	5%	iprp_immuncost.name
+1299	10%	iprp_immuncost.name
+1300	25%	iprp_immuncost.name
+1301	50%	iprp_immuncost.name
+1302	75%	iprp_immuncost.name
+1303	90%	iprp_immuncost.name
+1304	100%	iprp_immuncost.name
+1319	Manaan Door 1	genericdoors.strref
+1321	Hard	encdifficulty.strref
+1322	Impossible	encdifficulty.strref
+1324	Normal	encdifficulty.strref
+1325	Easy	encdifficulty.strref
+1326	Very Easy	encdifficulty.strref
+1327	Manaan Door 2	genericdoors.strref
+1329	Korriban Door 1	genericdoors.strref
+1330	Korriban Door 2	genericdoors.strref
+1331	Rakata Door 1	genericdoors.strref
+1332	Rakata Door 2	genericdoors.strref
+1333	Taris Door 1	genericdoors.strref
+1334	Taris Door 2	genericdoors.strref
+1335	Taris Door 3	genericdoors.strref
+1336	Taris Door 4	genericdoors.strref
+1337	Tatooine Door 1	genericdoors.strref
+1339	Sith Door 1	genericdoors.strref
+1340	Sith Door 2	genericdoors.strref
+1341	Kashyyyk Door 1	genericdoors.strref
+1342	1 / Minute	iprp_chargecost.name
+1343	1 / 2 Minutes	iprp_chargecost.name
+1344	1 / 3 Minutes	iprp_chargecost.name
+1345	1 / 4 Minutes	iprp_chargecost.name
+1346	1 / 5 Minutes	iprp_chargecost.name
+1347	Sand People Disguise	spells.name
+1348	Basic Clothing	baseitems.name
+1349	Dantooine Door 1	genericdoors.strref
+1350	Korriban Door 3	genericdoors.strref
+1351	Tatooine Door 2	genericdoors.strref
+1352	Tatooine Door 3	genericdoors.strref
+1385	Energy	iprp_damagetype.name
+1533	Rakata Door 3	genericdoors.strref
+1534	Kashyyyk Door 2	genericdoors.strref
+1535	Czerka Door 1	genericdoors.strref
+1539	Dantooine Door 2	genericdoors.strref
+1540	Dantooine Door 3	genericdoors.strref
+1541	Dantooine Door 4	genericdoors.strref
+1542	Taris Door 5	genericdoors.strref
+1543	Unnamed World Door 1	genericdoors.strref
+1544	Sith Door 3	genericdoors.strref
+1546	Sith Armor	spells.name
+1595	Korriban Door 4	genericdoors.strref
+1596	Korriban Door 5	genericdoors.strref
+1597	Korriban Door 6	genericdoors.strref
+1598	Oil Puddle	placeables.strref
+1599	Cutscene Datapad	placeables.strref
+1600	Kinrath body	placeables.strref
+1601	Kinrath body & Vine	placeables.strref
+1602	Kinrath Egg	placeables.strref
+1603	Campfire, Low-tech	placeables.strref
+1604	Czerka Marker Post	placeables.strref
+1605	Czerka Sonic Device	placeables.strref
+1606	Katarn Body	placeables.strref
+1607	Rakatan Hologram	placeables.strref
+1608	Saber Crystal - Blue	placeables.strref
+1609	Saber Crystal - Green	placeables.strref
+1610	Saber Crystal - Red	placeables.strref
+1611	Pouch	placeables.strref
+1612	Metal Case	placeables.strref
+1613	Pile of Cloth	placeables.strref
+1614	Bag	placeables.strref
+7470	Dantooine - Courtyard	modulesave.areaname
+7851	Dantooine - Matale Grounds	modulesave.areaname
+8000	Dantooine - Grove	modulesave.areaname
+8724	Dantooine - Sandral Grounds	modulesave.areaname
+9145	Dantooine - Crystal Cave	modulesave.areaname
+9153	Dantooine - Ruins	modulesave.areaname
+10221	Endar Spire - Command Module	modulesave.areaname,planetary.name
+10399	Kashyyyk - Czerka Landing Port	modulesave.areaname
+10950	Kashyyyk - The Great Walkway	modulesave.areaname
+11249	Kashyyyk - Village of Rwookrrorro	modulesave.areaname
+11431	Kashyyyk - Woorwill's Home	modulesave.areaname
+11524	Kashyyyk - Worrroznor's Home	modulesave.areaname
+11630	Kashyyyk - Hall of the Chieftain	modulesave.areaname
+11955	Kashyyyk - Upper Shadowlands	modulesave.areaname
+12399	Kashyyyk - Lower Shadowlands	modulesave.areaname
+12882	Korriban - Dreshdae	modulesave.areaname
+13751	Korriban - Sith Academy Entrance	modulesave.areaname
+13919	Korriban - Shyrack Caves	modulesave.areaname
+14014	Korriban - Sith Academy	modulesave.areaname
+15494	Korriban - Tomb of Ajunta Pall	modulesave.areaname
+15717	Korriban - Tomb of Marka Ragnos	modulesave.areaname
+15853	Korriban - Tomb of Tulak Hord	modulesave.areaname
+16033	Korriban - Tomb of Naga Sadow	modulesave.areaname
+18533	Manaan - Ahto East	modulesave.areaname
+19297	Manaan - West Central	modulesave.areaname
+20334	Manaan - Swoop Track	modulesave.areaname
+20496	Manaan - Hrakert Station	modulesave.areaname
+21037	Manaan - Hrakert Rift	modulesave.areaname
+21110	Star Forge	planetary.name
+26976	Tatooine - Anchorhead	modulesave.areaname
+27414	Tatooine - Docking Bay	modulesave.areaname
+27577	Tatooine - Droid Shop	modulesave.areaname
+27773	Tatooine - Hunting Lodge	modulesave.areaname
+28222	Tatooine - Swoop Registration	modulesave.areaname
+28780	Tatooine - Cantina	modulesave.areaname
+29156	Tatooine - Czerka Office	modulesave.areaname
+29451	Tatooine - Dune Sea	modulesave.areaname
+29936	Tatooine - Sand People Territory	modulesave.areaname
+30103	Tatooine - Sand People Enclave	modulesave.areaname
+31373	Human	racialtypes.name
+31374	Droid	racialtypes.name
+31391	Firaxa Loop	placeables.strref
+31392	Korriban Door 7	genericdoors.strref
+31400	Grenade: Frag	spells.name
+31401	Grenade: Stun	spells.name
+31402	Grenade: Thermal Detonator	spells.name
+31403	Grenade: Poison	spells.name
+31404	Grenade: Sonic	spells.name
+31405	Grenade: Adhesive	spells.name
+31406	Grenade: Cryoban	spells.name
+31407	Grenade: Plasma	spells.name
+31408	Grenade: Ion	spells.name
+31409	Grenade: Anti-Rancor	spells.name
+31410	Grenade: Sith Fire	spells.name
+31411	Grenade: Sith Cryoban	spells.name
+31412	Kashyyyk Door 3	genericdoors.strref
+32063	Taris Door 6	genericdoors.strref
+32064	Taris Door 7	genericdoors.strref
+32065	Sith Door 4	genericdoors.strref
+32066	Hammerhead Door 1	genericdoors.strref
+32067	Taris Door 8	genericdoors.strref
+32077	Proficiency All	feat.name
+32079	Battle Meditation	feat.name
+32113	River of Acid	placeables.strref
+32114	Invisible Barrier	placeables.strref
+32115	Malak's Dead Jedi	placeables.strref
+32116	Pillar	placeables.strref
+32117	Falling Roof M39aa	placeables.strref
+32118	Sith Sarcophagus	placeables.strref
+32119	Trap Device	placeables.strref
+32120	Trash Compacting Ceiling	placeables.strref
+32123	Sith Door 5	genericdoors.strref
+32124	Taris Door 9	genericdoors.strref
+32127	Star Forge Door 1	genericdoors.strref
+32136	Energy Shield	spells.name
+32137	Sith Energy Shield	spells.name
+32138	Arkanian Energy Shield	spells.name
+32139	Echani Shield	spells.name
+32140	Mandalorian Melee Shield	spells.name
+32141	Mandalorian Power Shield	spells.name
+32142	Echani Dueling Shield	spells.name
+32143	Yusanis' Dueling Shield	spells.name
+32144	Proto-type Verpine Energy Shield	spells.name
+32145	Cloaking Device	spells.name
+32148	Blue	iprp_color.name
+32150	Manaan Door 3	genericdoors.strref
+32151	Manaan Door 4	genericdoors.strref
+32152	Manaan Door 5	genericdoors.strref
+32153	Manaan Door 6	genericdoors.strref
+32156	Damaged Space Suit	spells.name
+32183	Droid Stun Ray Type 1	spells.name
+32184	Droid Force Field Type 1	spells.name
+32185	Droid Force Field Type 2	spells.name
+32186	Droid Force Field Type 3	spells.name
+32188	Droid Hazard Shield Type 1\n	spells.name
+32190	Droid Hazard Shield Type 2	spells.name
+32191	Droid Hazard Shield Type 3	spells.name
+32192	Droid Stun Ray Type 2	spells.name
+32195	Droid Shield Disruptor Type 1	spells.name
+32196	Droid Shield Disruptor Type 2	spells.name
+32197	Droid Flame Thrower Type 1	spells.name
+32198	Droid Flame Thrower Type 2	spells.name
+32199	Droid Carbonite Stream Type 1	spells.name
+32200	Droid Carbonite Stream Type 2	spells.name
+32201	Droid Gravity Generator Type 1	spells.name
+32202	Droid Gravity Generator Type 2	spells.name
+32206	Cold Serum	spells.name
+32211	Dantooine	planetary.name
+32212	Taris	planetary.name
+32213	Kashyyyk	planetary.name
+32214	Manaan	planetary.name
+32215	Korriban	planetary.name
+32216	Tatooine	planetary.name
+32217	The Leviathan	planetary.name
+32218	Star Forge System	planetary.name
+32229	Disguise	itempropdef.name
+32230	Sabre Crystal - Purple 	placeables.strref
+32231	Sabre Crystal - Yellow	placeables.strref
+32238	Force Cage	placeables.strref
+32239	Floor Panel	placeables.strref
+32240	Ebon Hawk Container	placeables.strref
+32241	Power Conductor	placeables.strref
+32242	Battle Screen 1	placeables.strref
+32243	Battle Screen 2	placeables.strref
+32244	Water Level	placeables.strref
+32245	Deadfall 1	placeables.strref
+32246	Deadfall 2           	placeables.strref
+32271	Pazaak Card	baseitems.name
+32277	Speeder Distortion	placeables.strref
+32278	Rakata Door 4	genericdoors.strref
+32280	Dim	iprp_lightcost.name
+32281	Low	iprp_lightcost.name
+32282	Normal	iprp_lightcost.name
+32283	Bright	iprp_lightcost.name
+32290	Tatooine - Swoop Track	modulesave.areaname
+32343	Pazaak Side Deck	baseitems.name
+33454	Dantooine - Sandral Estate	modulesave.areaname
+33570	Ebon Hawk	modulesave.areaname,planetary.name
+34806	Leviathan - Prison Block	modulesave.areaname
+34887	Leviathan - Bridge	modulesave.areaname
+34989	Leviathan - Hangar	modulesave.areaname
+35196	Manaan - Sith Base	modulesave.areaname
+35431	Star Forge - Deck 1	modulesave.areaname
+35482	Star Forge - Deck 2	modulesave.areaname
+35517	Star Forge - Command Center	modulesave.areaname
+35782	Taris - South Apartments	modulesave.areaname
+35838	Taris - Upper City South	modulesave.areaname
+35872	Taris - Upper City Cantina	modulesave.areaname
+35891	Taris - Hideout	modulesave.areaname
+35894	Taris - Lower City	modulesave.areaname
+35900	Taris - Lower City Apartments	modulesave.areaname
+35938	Taris - Javyar's Cantina	modulesave.areaname
+35973	Taris - Swoop Platform	modulesave.areaname
+35977	Taris - Undercity	modulesave.areaname
+36018	Taris - Lower Sewers	modulesave.areaname
+36080	Taris - Davik's Estate	modulesave.areaname
+36142	Taris - Sith Base	modulesave.areaname
+36193	Taris - Black Vulkar Base	modulesave.areaname
+36382	Taris - Hidden Bek Base	modulesave.areaname
+36566	Tatooine - Eastern Dune Sea	modulesave.areaname
+36604	Unknown World - South Beach	modulesave.areaname
+36638	Unknown World - Temple Exterior	modulesave.areaname
+36639	Unknown World - Elder Settlement	modulesave.areaname
+36744	Unknown World - Temple Catacombs	modulesave.areaname
+36804	Unknown World - Temple Summit	modulesave.areaname
+36847	Resisted	feedbacktext.strref
+36848	Immune	feedbacktext.strref
+36849	Saved	feedbacktext.strref
+37189	Rubble 1	placeables.strref
+37190	Rubble 2	placeables.strref
+37191	Rubble 3	placeables.strref
+37194	Kolto Harvester 1	placeables.strref
+37200	Kolto Harvester 2	placeables.strref
+37202	Invisible Ebon Container	placeables.strref
+37210	Repair Table 1	placeables.strref
+37216	Repair Table 2	placeables.strref
+37218	White Box	placeables.strref
+37221	Manaan Table 1	placeables.strref
+37222	Manaan Table 2	placeables.strref
+37225	Land Speeder 3	placeables.strref
+37227	Force Cage 2	placeables.strref
+37230	Endar Spire Screen	placeables.strref
+37562	GWing Escape Ship	placeables.strref
+37652	Sith Flag	placeables.strref
+37653	Tuskan Rag Pile	placeables.strref
+37654	Ceramic Jar	placeables.strref
+37669	Hammer Head Door - Broken	genericdoors.strref
+38007	Hyper Drive	placeables.strref
+38011	Space suit	placeables.strref
+38012	Hyperdrive part	placeables.strref
+38013	Pazaak Cards	placeables.strref
+38014	Clay Urn	placeables.strref
+38015	Clay Bowl	placeables.strref
+38016	Tossed Pazaak Cards	placeables.strref
+38017	Alien Pale Ale	placeables.strref
+38018	Drink	placeables.strref
+38024	Light	placeables.strref
+38027	Bench 2	placeables.strref
+38149	Advanced Repair Kit	spells.name
+38150	Construction Kit	spells.name
+38151	Remains	bodybag.name
+38157	Rakata Flag - Red	placeables.strref
+38158	Rakata Flag - Black	placeables.strref
+38356	Bantha	soundset.strref
+38357	Brith	soundset.strref
+38358	Droid - Assasin	soundset.strref
+38359	Droid - Astro	soundset.strref
+38360	Droid - Mark IV	soundset.strref
+38361	Droid - Mark I	soundset.strref
+38362	Droid - Mark II	soundset.strref
+38363	Droid - Probe	soundset.strref
+38364	Droid - Protocol	soundset.strref
+38365	Droid - Sentry	soundset.strref
+38366	Droid - Spyder	soundset.strref
+38367	Firixa	soundset.strref
+38368	Droid - War	soundset.strref
+38369	Gamorrean	soundset.strref
+38370	Hutt	soundset.strref
+38371	Iriaz	soundset.strref
+38372	Katarn	soundset.strref
+38373	Kath Hound A	soundset.strref
+38374	Kath Hound B	soundset.strref
+38375	Kinrath	soundset.strref
+38376	Krayt Dragon	soundset.strref
+38377	Mykal	soundset.strref
+38378	Rakghoul	soundset.strref
+38379	Rancor	soundset.strref
+38380	Ronto	soundset.strref
+38381	Sea Beast	soundset.strref
+38382	Tach	soundset.strref
+38383	Tukata	soundset.strref
+38384	Two Head	soundset.strref
+38385	Veerkal	soundset.strref
+38386	Wraid	soundset.strref
+38387	Admiral Saul Karath	soundset.strref
+38388	Bith	soundset.strref
+38389	Calo Nord	soundset.strref
+38390	Commoner - Female	soundset.strref
+38391	Commoner - Female Child	soundset.strref
+38392	Commoner - Male Child	soundset.strref
+38393	Commoner - Male	soundset.strref
+38394	Czerka Officer\n	soundset.strref
+38395	Dark Jedi - Female	soundset.strref
+38396	Dark Jedi - Male	soundset.strref
+38397	Darth Malak	soundset.strref
+38398	Admiral Dodonna	soundset.strref
+38399	Duros	soundset.strref
+38400	Commoner - Fat Female	soundset.strref
+38401	Commoner - Fat Male	soundset.strref
+38402	Human Smuggler	soundset.strref
+38403	Ithorian	soundset.strref
+38404	Jawa	soundset.strref
+38405	Jedi Council - Female	soundset.strref
+38406	Jedi Council - Male	soundset.strref
+38407	Malak	soundset.strref
+38408	Jedi - Female	soundset.strref
+38409	Jedi - Male	soundset.strref
+38410	Mandalorian	soundset.strref
+38411	Rakata	soundset.strref
+38412	Republic Officer	soundset.strref
+38413	Republic Soldier	soundset.strref
+38414	Rodian	soundset.strref
+38415	Selkath	soundset.strref
+38416	Sith Apprentice	soundset.strref
+38417	Sith Apprentice - Female	soundset.strref
+38418	Sith Apprentice - Male	soundset.strref
+38419	Sith Commoner - Female	soundset.strref
+38420	Sith Commoner - Male	soundset.strref
+38421	Sith Soldier	soundset.strref
+38422	Swoop Gang Member	soundset.strref
+38423	Tusken	soundset.strref
+38424	Twilek - Female	soundset.strref
+38425	Twilek - Male	soundset.strref
+38426	Walrusman	soundset.strref
+38427	Wookiee - Female	soundset.strref
+38428	Wookiee - Male	soundset.strref
+38429	Yoda	soundset.strref
+38430	Bastila	soundset.strref
+38431	Canerous Ordo	soundset.strref
+38432	Carth Onasi	soundset.strref
+38433	HK-47	soundset.strref
+38434	Jolee Bindo	soundset.strref
+38435	Juhani	soundset.strref
+38436	Mission	soundset.strref
+38437	Player - Female Black	soundset.strref
+38438	Player - Female White	soundset.strref
+38439	Player - Male Black	soundset.strref
+38440	Player - Male White	soundset.strref
+38441	T3M4	soundset.strref
+38442	Zaalbar	soundset.strref
+38488	Rock Fall Type 1	traps.name,traps.trapname
+38526	Wookiee Toughness	feat.name
+38527	Blaster Integration	feat.name
+38528	Force Camouflage	feat.name
+38529	Force Immunity: Stun	feat.name
+38530	Force Immunity: Fear	feat.name
+38531	Force Immunity: Paralysis	feat.name
+38532	Improved Force Jump	feat.name
+38533	Master Force Jump	feat.name
+38572	SithDoor1 No PresiceUse	genericdoors.strref
+38573	ManaanDoor2 No PresiceUse	genericdoors.strref
+38584	Scoundrel's Luck	feat.name
+38585	Improved Scoundrel's Luck	feat.name
+38586	Master Scoundrel's Luck	feat.name
+38587	Jedi Sense	feat.name
+38588	Knight Sense	feat.name
+38589	Master Sense	feat.name
+38590	Combat Logic Upgrade	feat.name
+38591	Tactician Logic Upgrade	feat.name
+38592	Battle Droid Logic Upgrade	feat.name
+38595	Falling Roof 2	placeables.strref
+38596	Falling Roof Rubble	placeables.strref
+38603	Heap of Garbage	placeables.strref
+38604	Rakata Bench	placeables.strref
+38605	Ruined pillar	placeables.strref
+38606	Ruined pillar container	placeables.strref
+38609	Taris - Upper Sewers	modulesave.areaname
+38657	Sitting Bith	placeables.strref
+38658	Sitting Rakata	placeables.strref
+38659	Sitting Rodian	placeables.strref
+38660	Sitting Selkath	placeables.strref
+38661	Sitting Twilek Female	placeables.strref
+38662	Sitting Twilek Male	placeables.strref
+38663	Sitting Walrusman	placeables.strref
+38664	Sitting WookieeFemale	placeables.strref
+38665	Sitting WookieeMale	placeables.strref
+38666	Sitting Swoopganger	placeables.strref
+38683	Recovery Stim	spells.name
+39043	Dantooine - Jedi Enclave	modulesave.areaname
+39426	Prison	modulesave.areaname
+39953	Korriban - Valley of Dark Lords	modulesave.areaname
+40106	Leviathan - Command Deck	modulesave.areaname
+40132	Manaan - Ahto West	modulesave.areaname
+40197	Manaan - Docking Bay	modulesave.areaname
+40202	Manaan - East Central	modulesave.areaname
+40281	Manaan - Sea Floor	modulesave.areaname
+40283	Manaan - Kolto Control	modulesave.areaname
+40366	Star Forge - Factory	modulesave.areaname
+41260	Unknown World - Central Beach	modulesave.areaname
+41353	Unknown World - North Beach	modulesave.areaname
+41739	Unknown World - Rakatan Settlement	modulesave.areaname
+41757	Unknown World - Temple Main Floor	modulesave.areaname
+41809	Heap of Garbage 2	placeables.strref
+41817	Statue with Sword	placeables.strref
+41823	Sitting Commoner - Male	placeables.strref
+41824	Sitting Commoner - Female	placeables.strref
+41825	Sitting Alien	placeables.strref
+41826	Sitting Alien 2	placeables.strref
+41856	Disguise	baseitems.name
+41858	Dueling	feat.name
+41859	Improved Dueling	feat.name
+41860	Master Dueling	feat.name
+41861	Force Sensitive	feat.name
+41862	Sub droid - Broken	placeables.strref
+41863	Sub droid	placeables.strref
+41864	Corpse - Rancor	placeables.strref
+41865	Corpse - Krayt Dragon	placeables.strref
+41892	Unique Ability:\nMain character Jedi\n\nJedi training affects each Padawan uniquely, allowing them to grow in ability while addressing personal flaws. On rare occasions, however, exceptional individuals open doors to strengths they did not know they had. This feat represents a heightened connection to the Force previously unseen in a newly trained Jedi. This feat grants 40 additional Force Points to the character's base total.	traps.name,traps.trapname
+41897	Invisible Calo Nord rubble	placeables.strref
+41901	Taris - Upper City North	modulesave.areaname
+41906	Minion	classes.name
+41920	Endar Spire - Starboard Section	modulesave.areaname
+41952	Level Information Terminal	placeables.strref
+41986	Improved Toughness	feat.name
+41987	Master Toughness	feat.name
+41993	Master Caution	feat.name
+41994	Improved Caution	feat.name
+41995	Improved Empathy	feat.name
+41996	Master Empathy	feat.name
+42001	Improved Gear Head	feat.name
+42002	Master Gear Head	feat.name
+42009	Taris Door 10 - Broken Door	genericdoors.strref
+42022	Ebon Hawk Container	placeables.strref
+42023	Stock Ticker	placeables.strref
+42024	Czerka Ad Banner	placeables.strref
+42151	Czerka Neon Sign	placeables.strref
+42152	Swoop Race Monitor	placeables.strref
+42153	Lage Cage - Empty (Impassable)	placeables.strref
+42161	Ring of Hanoi 1	placeables.strref
+42162	Ring of Hanoi 2	placeables.strref
+42163	Ring of Hanoi 3	placeables.strref
+42164	Ring of Hanoi 4	placeables.strref
+42190	PROGRAMMING\n\n\nProgrammers\nMARC AUDY\nROBERT BABIAK\nSOPHIA CHAN\nHOWARD CHUNG\nMICHAEL DEVINE\nDAN FESSENDEN\nAARYN FLYNN\nANDREW GARDNER\nROSS GARDNER\nRYAN HOYLE\nJANICE THOMS\nCRAIG WELBURN\n\nGraphics Programmers\nJOHN BIBLE\nPAT CHAN\nPETER WOYTIUK\n\nBioWare Lead Tools Programmer\nDON MOAR\n\nTools Programmers\nOWEN BORSTAD\nTIM SMITH\nKRIS TAN\nSYDNEY TANG\n\nBioWare Director of Programming\nSCOTT GREIG\n\nAdditional Programming\nBROOK BAKAY\nKORIN BAMPTON\nROB BOYD\nBRENON HOLMES\nSTAN MELAX\nCHARLES RANDALL\nDON YAKIELASHEK\n\n\nDESIGN\n\nSenior Writer\nDREW KARPYSHYN\n\nDesigners\nJASON BOOTH\nDAVID GAIDER\nLUKE KRISTJANSON\nCORI MAY\nANDREW "COLONEL_BOB" NOBBS\nBRAD PRINCE\nAIDAN SCANLAN\nPETER THOMAS\nJOHN WINSKI\n\n\n\nAUDIO\n\n\nSound Implementation / Additional Sound Design\nDAVID CHAN\nJOHN HENKE\nSTEVE SIM\n\n\n\nART\n\n\n3D Artists\nDEAN ANDERSEN\nNOLAN CUNNINGHAM\nMIKE GRILLS\nLINDSAY JORGENSEN\nJESSICA MIH\nMATTHEW (JOONSEO) PARK\nARUN RAM-MOHAN\nSEAN SMAILES\nMIKE SPALDING\nJASON SPYKERMAN\nMICHAEL TROTTIER\n\n2D Artists\nSUNG KIM\nMIKE LEONARD\nROB SUGAMA\nRION SWANSON\n\nTechnical Artists\nHARVEY FONG\nTOBYN MANTHORPE\n\n3D Visual Effects Artist\nALEX SCOTT\n\n2D GUI Art\nROB SUGAMA\n\nAdditional Art\nMATT GOLDMAN\n\nConcept Art\nJOHN GALLAGHER\nCASEY HUDSON\nSEAN SMAILES\nMIKE SPALDING\nDEREK WATTS\n\nBioWare Director of Concept Art\nJOHN GALLAGHER\n\nBioWare Director of Promotional Art\nMIKE SASS\n\nPromotional Artists\nTODD GRENIER\nMIKE SASS\n\n\n\nANIMATION\n\n\nIn-Game Animation\nCARMAN CHEUNG\nCHRIS HALE\nMARK HOW\nRICK LI\nKEES RIJNEN\nJOHN SANTOS\nLARRY STEVENS\nHENRIK VASQUEZ\n\nCutscene Director / BioWare Director of Art\nDAVID HIBBELN\n\nLead Cutscene Animator\nTONY DE WAAL\n\nPre-Rendered Cutscene Artists\nCHRIS MANN\nSHERRIDON ROUTLEY\nGINA WELBOURN\nSHANE WELBOURN\n\nIn-Game Cutscene Animators\nCARMAN CHEUNG\nMARK HOW\nRICK LI\nKEES RIJNEN\nLARRY STEVENS\nHENRIK VASQUEZ\n\n\n\nQUALITY ASSURANCE\n\n\nQuality Assurance\nALAIN BAXTER\nDERRICK COLLINS\nNATHAN FREDERICK\nMITCHELL T. FUJINO\nKEITH "K2" HAYWARD\nSCOTT HORNER\nCURTIS KNECHT\nBOB MCCABE\nRYAN PLAMONDON\nCHRIS PRIESTLY\nIAIN STEVENS-GUILLE\nSTANLEY WOO\n\nAdditional QA\nJONATHAN EPP\nBRUCE VENNE\n\nBioWare Director of Quality Assurance \nPHILLIP DEROSA\n\n\n\nBIOWARE MARKETING / COMMUNICATIONS\n\n\nDirector of Marketing\nSCOTT MCLAUGHLAN\n\nCommunications Coordinator\nTERESA COTESTA\n\nCommunications Associate\nTOM OHLE\n\nCommunications Manager\nBRAD GRIER\n\nSenior Web Developer\nROBIN MAYNE\n\nWeb Developers\nJEFF MARVIN\nDULEEPA "DUPS" WIJAYAWARDHANA\n\nCommunity Manager\nJAY WATAMANIUK\n\nLive Team Producer\nDEREK FRENCH\n\nClient Care Specialist\nDAVID MCGRUTHER\n\n\n\nBIOWARE ADMIN\n\n\nJoint CEOs\nRAY MUZYKA       GREG ZESCHUK\n\nDirector of Finance\nRICHARD IWANIUK\n\nDirector of Human Resources\nMARK KLUCHKY\n\nAccountant\nJO-MARIE LANGKOW\n\nPayroll/Benefits Administrator\nKELLEY GRAINGER\n\nHuman Resources Coordinator\nTHERESA BAXTER\n\nHuman Resources Assistant\nLEANNE KOROTASH\n\nSenior Systems Administrators\nCHRIS ZESCHUK\nCRAIG MILLER\n\nSystems Administrators\nBRETT TOLLEFSON\nJULIAN KARST\nNILS KUHNERT\n\nReceptionist\nAGNES GOLDMAN\n\nSpecial Thanks\nSCOTT GREIG\nDIARMID CLARKE\nJONATHAN EPP\nCHRIS CHRISTOU\nBRENT KNOWLES\nKEVIN MARTENS\nDEO PEREZ\nKEITH WARNER\nDAN WHITESIDE\nNOBLE HOUSE KENJUTSU\n\n\n\n\n- LUCASARTS - \n\n\n\n\nProducer\nMICHAEL GALLO\n\nAssistant Producer\nJULIO TORRES\n\nContent Coordinator\nJUSTIN LAMBROS\n\n\n\nQUALITY ASSURANCE\n\nLead Tester\nKIP "TWENTYSEVEN" BUNYEA\n\nAssistant Lead Tester\nADAM "MAN OF VISION" GOODWIN\n\nTesters\nNICK "EYE OF THE TIGER" DENGLER\nCLAY "RULES LAWYER" NORMAN\nTONY "CHUUUCH" CHRISTOPHER\nCHRIS "JIGGIDAH" THOMAS\nRANDY "SHO-NUFF" CHU\nBRANDON "20/20" HUTT\nJASON "THE MAN" LEE\nSONY "GRAMMAR SNOB" GREEN\nJAMES "WAFFLEHOUSE" MORRIS\nIAN "HAP" PARHAM\n\n\n\nCOMPATIBILITY\n\nCompatibility Supervisor / Lead Technical Writer\nLYNN TAYLOR\n \nCompatibility Technicians\nDARRYL COBB\nBENJAMIN ESTABROOK\nBRIAN DEKSNYS\nKRISTIE GARBER\nKIM JARDIN\nDAN MARTINEZ\n\nAdditional Compatibility Testing\nMICHAEL BLAIR\nBRYAN FINOKI\nERIC KNUDSON\nSCOTT TAYLOR\n \nQuality Services Computer Technician\nJOHN CARSEY\n\n\nSOUND\n\n\nLead Sound Designer\nJULIAN KWASNESKI\n\nAdditional Sound Design\nPAUL GORMAN\nTODD DAVIES\nCLINT BAJAKIAN\n\nCutscene Mixing\nJORY PRUM\n\nOriginal Star Wars sound effects\nBEN BURTT\n\n\n\nMUSIC\n \n\nOriginal Music Composed By\nJEREMY SOULE \nARTISTRY ENTERTAINMENT INC. \n\nOriginal Star Wars Music Composed By \nJOHN WILLIAMS (P) AND (C) LUCASFILM\n& TM. ALL RIGHTS RESERVED.\nUSED UNDER AUTHORIZATION. PUBLISHED BY\nBANTHA MUSIC (BMI) ADMINISTERED BY AND/OR\nCOPUBLISHED WITH WARNER-TAMERLANE MUSIC\nPUBLISHING CORP.\n\n\n\nVOICE\n\n\nVO Director\nDARRAGH O'FARRELL\n \nSenior Voice Editor\nCINDY WONG\n \nAssistant Voice Editors\nHARRISON DEUTSCH\nCOYA ELLIOTT\n \nVoice and International Coordinator\nJENNIFER SLOAN\n \nVoices Recorded At\nSCREEN MUSIC STUDIOS\n \nCast\n \nMAIN CHARACTERS\n \nBastila Shan\nJENNIFER HALE\n \nCarth Onasi\nRAPHAEL SBARGE\n \nDarth Malak\nRAFAEL FERRER\n \nCanderous Ordo\nJOHN CYGAN\n \nHK-47\nKRISTOFFER TABORI\n \nJolee Bindo\nKEVIN MICHAEL RICHARDSON\n \nJuhani \nCOURTENAY TAYLOR\n \nMission Vao\nCAT TABER\n\nMaster Vrook\nED ASNER\n \nAdditional Voices Provided By\nANDRE SOGLIUZZO\nAPRIL STEWART\nBILL E. MARTIN\nBRIAN GEORGE\nCAM CLARKE\nCAROLYN SEYMOUR\nCHARITY JAMES\nCHARLES DENNIS\nDAN HAGEN\nDARAN NORRIS\nETHAN PHILLIPS\nFRANK WELKER\nGREGG BERGER\nGREY DELISLE\nHILLARY HUBER\nJ. KAREN THOMAS\nJAMES HORAN\nJASON MARSDEN\nJESS HARNELL\nJIM WARD\nKEVIN SCHON\nKIMBERLY BROOKS\nKRISTOFFER TABORI\nLIZ MARKS\nLLOYD SHERR\nMICHAEL GOUGH\nMICHAEL RALPH\nNATHAN CARLSON\nNEIL KAPLAN\nNEIL ROSS\nNICK JAMESON\nPAT FRALEY\nPAT PINNEY\nPAUL AMENDT\nPHIL LAMARR\nRINO ROMANO\nROBIN ATKIN DOWNES\nROBIN SACHS\nSIMON TEMPLEMAN\nSTEVE BLUM\nSUMALEE MONTANO\nTAMARA PHILLIPS\nTOM KANE\n\n\n\nINTERNATIONAL LOCALIZATION\n\n\nManager of International Production\nDARREN HEDGES\n\nInternational Producer\nBRYAN DAVIS\n\nInternational Lead Tester\nDAVID CHAPMAN\n\n\n\nMARKETING AND PUBLIC RELATIONS\n\n\nProduct Marketing Manager\nDAVID ZEMKE\n\nDirector of Public Relations\nTOM SARRIS\n\nPublic Relations Manager\nHEATHER TWIST PHILLIPS\n\nPublic Relations Specialist\nALEXIS MERVIN\n\nInternet Community Relations Specialist\nRONDA SCOTT\n\nInternet Marketing\nJIM PASSALACQUA\nMELISSA FEDEROFF\nTONY DEWEESE\n\nInternational Marketing / PR\nKATHY APOSTOLI-GREENE\n\nManual Editor\nBRETT RECTOR\n\nManual Writers\nMICHAEL GALLO\nJAMES OHLEN\nLUKE KRISTJANSON\nDREW KARPYSHYN\n\nManual Design\nBEELINE GROUP\n\n\n\nSALES AND OPERATIONS\n\n\nDirector of Sales\nMEREDITH CAHILL \n\nSales Coordinator\nMIKE MAGUIRE\n\nSales Analyst\nGREG ROBLES\n\nChannel Marketing Manager\nTIM MOORE\n\nChannel Marketing Specialist\nKATY WALDEN\n\nDirector of Sales Operations\nJASON HORSTMAN\n\nMaterials Manager\nEVELYNE BOLLING\n\n\n\nQUALITY SERVICES\n\n\nManager of Quality Services\nPAUL PURDY\n\nQuality Assurance Supervisor\nCHIP HINNENBERG\n\nProduct Support Supervisor\nJAY GERACI\n\nDVD / CD Burning Goddesses\nWENDY KAPLAN\nKELLIE WALKER\n\nLucasArts I.S.\nCHRIS BRODY\nJIM CARPENTER\nJOHN DOAK\nJOHN VON EICHHORN\nJOHN "GRANDPA" HANNON\nDARYLL JACOBSON\nCHRIS MCALLISTER\nGARY PFEIFFER\nRICHARD QUINONES\nJOE SHUM\nVICTOR TANCREDI-BALLUGERA\nCHAD WILLIAMS\n\n\nLucasfilm Licensing\nSTACY CHEREGOTIS\nCHRIS GOLLAHER\nKRISTI KAUFMAN\n\n\nSpecial Thanks\nADRIA WILSON\nANDY ALAMANO\nBRENT OSTER\nBRETT SCHNEPF\nCAMELA MCLANAHAN\nCANDICE GINDY\nCLINT YOUNG\nDAN MARTINEZ\nDENISE GOLLAHER\nDONNA CZERWINSKI\nEMILY DUVAL\nHADEN BLACKMAN\nJAMES MILLER\nJANNETT SHIRLEY-PAUL\nJEFF KLIMENT\nJOHN CARSEY\nJON KNOWLES\nK.C. COLEMAN\nKAREN CHELINI\nLEC-RPM\nLELAND CHEE\nLISA SWART\nLIZ ALLEN\nMALCOLM JOHNSON\nMARK BARBOLAK\nMARY BIHR\nMATT URBAN\nMATTHEW FILLBRANDT\nMIKE NELSON\nPEGGY ARY\nRACHEL HARDWICK\nRANDY BREEN\nREEVE THOMPSON\nRJ BERG\nSETH STEINBERG\nSHARA MILLER\nSIMON JEFFERY\nSTEVE MATULAC\nTINA CARTER\nTOM MCCARTHY\n\nVery Special Thanks\nGEORGE LUCAS	credits.name
+42192	Tatooine Vision	movies.strrefname
+42193	Manaan Vision	movies.strrefname
+42194	Kashyyyk Vision	movies.strrefname
+42195	Korriban Vision	movies.strrefname
+42197	Intro	movies.strrefname
+42198	Escape Pod	movies.strrefname
+42199	A Strange Dream	movies.strrefname
+42200	Swoop Bike Crash	movies.strrefname
+42201	Revan's Death	movies.strrefname
+42202	The Leviathan	movies.strrefname
+42203	The Leviathan in Position	movies.strrefname
+42204	Taris Destroyed	movies.strrefname
+42205	Escaping Taris	movies.strrefname
+42206	Dantooine Arrival	movies.strrefname
+42207	Dantooine Departure	movies.strrefname
+42208	Tatooine Arrival	movies.strrefname
+42209	Tatooine Departure	movies.strrefname
+42210	Kashyyyk Arrival	movies.strrefname
+42211	Kashyyyk Departure	movies.strrefname
+42212	Manaan Arrival	movies.strrefname
+42213	Manaan Departure	movies.strrefname
+42214	Korriban Arrival	movies.strrefname
+42215	Korriban Departure	movies.strrefname
+42216	Unknown World Arrival	movies.strrefname
+42217	Unknown World Departure	movies.strrefname
+42218	Bastila's Flight	movies.strrefname
+42219	Battle Above the Unknown World	movies.strrefname
+42220	Ebon Hawk Flyby 1	movies.strrefname
+42221	Ebon Hawk Flyby 2	movies.strrefname
+42222	Ebon Hawk is Hit 1	movies.strrefname
+42223	Ebon Hawk is Hit 2	movies.strrefname
+42224	Hyperspace	movies.strrefname
+42225	Dantooine Vision	movies.strrefname
+42226	Incoming Fighters	movies.strrefname
+42227	The Ebon Hawk Victorious	movies.strrefname
+42228	Captured by the Leviathan	movies.strrefname
+42229	Escaping the Leviathan	movies.strrefname
+42230	Shadowlands Descent	movies.strrefname
+42231	Shadowlands Ascent	movies.strrefname
+42232	Sub Descent	movies.strrefname
+42233	Sub Ascent	movies.strrefname
+42234	Harvester Destroyed	movies.strrefname
+42235	Ancient Firaxa Poisoned	movies.strrefname
+42236	Revelation	movies.strrefname
+42237	The Star Forge	movies.strrefname
+42238	Boarding the Star Forge	movies.strrefname
+42239	Capitol Ships Under Attack	movies.strrefname
+42240	The Sith Defenses Collapse	movies.strrefname
+42241	Defending the Star Forge	movies.strrefname
+42242	Sith Onslaught	movies.strrefname
+42243	The Republic Defeated	movies.strrefname
+42244	Dodonna's End	movies.strrefname
+42245	The Infinite Fleet	movies.strrefname
+42246	Assault on the Star Forge	movies.strrefname
+42247	The Star Forge Destroyed	movies.strrefname
+42248	Producer / Project Director\nCASEY HUDSON	credits.name
+42249	Executive Producers\nRAY MUZYKA \nGREG ZESCHUK 	credits.name
+42250	Lead Programmers\nDAVID FALKNER\nMARK BROCKINGTON	credits.name
+42251	Lead Designer\nJAMES OHLEN	credits.name
+42252	Art Director\nDEREK WATTS	credits.name
+42253	Assistant Producer\nNATHAN PLEWES	credits.name
+42254	Core Game Design\nCASEY HUDSON\nDREW KARPYSHYN\nJAMES OHLEN\nPRESTON WATAMANIUK\nDEREK WATTS\nDAVID FALKNER\nSTEVE GILMOUR\n	credits.name
+42299	Sith Force Field	genericdoors.strref
+42335	Easy	difficultyopt.name
+42336	Normal	difficultyopt.name
+42337	Difficult	difficultyopt.name
+42368	Terantanak	soundset.strref
+42426	Fire Breath	spells.name
+42428	Unknownworld Door 1	genericdoors.strref
+42429	Sonic Howl	spells.name
+42444	Taris - North Apartments	modulesave.areaname
+42501	Yavin	planetary.name
+42502		planetary.name
+42503		planetary.name
+42504		planetary.name
+42505		planetary.name
+42506		planetary.name
+42569	Yavin Station Take-Off	movies.strrefname
+42570	Yavin Station Landing	movies.strrefname
+42571		movies.strrefname
+42572		movies.strrefname
+42573		movies.strrefname
+42574		movies.strrefname
+42575		movies.strrefname
+42576		movies.strrefname
+42577		movies.strrefname
+42578		movies.strrefname
+42580	Live 1 movie 3	movies.strrefname
+42581	Live 1 movie 4	movies.strrefname
+42582	Live 1 movie 5	movies.strrefname
+42583	Live 1 movie 6	movies.strrefname
+42584	Live 1 movie 7	movies.strrefname
+42585	Live 1 movie 8	movies.strrefname
+42586	Live 1 movie 9	movies.strrefname
+42587	Live 1 movie 10	movies.strrefname
+42588		movies.strrefname
+42589		movies.strrefname
+42590		movies.strrefname
+42591		movies.strrefname
+42592		movies.strrefname
+42593		movies.strrefname
+42594		movies.strrefname
+42595		movies.strrefname
+42596		movies.strrefname
+42597		movies.strrefname
+42598		movies.strrefname
+42599		movies.strrefname
+42600		movies.strrefname
+42601		movies.strrefname
+42602		movies.strrefname
+42603		movies.strrefname
+42604		movies.strrefname
+42605		movies.strrefname
+42606		movies.strrefname
+42607		movies.strrefname
+42608		movies.strrefname
+42609		movies.strrefname
+42610		movies.strrefname
+42611		movies.strrefname
+42612		movies.strrefname
+42613		movies.strrefname
+42614		movies.strrefname
+42615		movies.strrefname
+42616		movies.strrefname
+42617		movies.strrefname
+42618		movies.strrefname
+42619		movies.strrefname
+46007	Taris - Swoop Track	modulesave.areaname
+47865	Lead Animator\nSTEVE GILMOUR	credits.name
+47866	Assistant Lead Programmer\nRYAN HOYLE	credits.name
+47867	Audio Producer\nDAVID CHAN	credits.name
+47868	Lead Tools Programmers\nDARREN WONG\nTOM ZAPLACHINSKI	credits.name
+47869	Lead Graphics Programmer\nJASON KNIPE	credits.name
+47870	Quality Assurance Lead\nSCOTT LANGEVIN	credits.name
+47937	- BIOWARE -	credits.name
+48003	Low	texpacks.strrefname
+48004	Medium	texpacks.strrefname
+48005	High	texpacks.strrefname
+48017	Free look	keymap.actionstrref
+48019	Pause Game	keymap.actionstrref
+48021	Select Previous (Left)	keymap.actionstrref
+48023	Select Next (Right)	keymap.actionstrref
+48025	Move Forward	keymap.actionstrref
+48027	Move Backwards	keymap.actionstrref
+48029	Move Left	keymap.actionstrref
+48031	Move Right	keymap.actionstrref
+48033	Change Leader	keymap.actionstrref
+48035	Solo Mode	keymap.actionstrref
+48037	Equipment Screen	keymap.actionstrref
+48039	Inventory Screen	keymap.actionstrref
+48041	Character Screen	keymap.actionstrref
+48043	Skills and Feats	keymap.actionstrref
+48045	Messages Screen	keymap.actionstrref
+48048	Map Screen	keymap.actionstrref
+48050	Quest Screen	keymap.actionstrref
+48052	Options Screen	keymap.actionstrref
+48054	Quick Save	keymap.actionstrref
+48056	Look About	keymap.actionstrref
+48058	Alternate Action	keymap.actionstrref
+48060	Return	bindablekeys.keynamestrref
+48061	Left Arrow	bindablekeys.keynamestrref
+48062	Right Arrow	bindablekeys.keynamestrref
+48063	Up Arrow	bindablekeys.keynamestrref
+48064	Down Arrow	bindablekeys.keynamestrref
+48065	Num-pad 1	bindablekeys.keynamestrref
+48066	Num-pad 2	bindablekeys.keynamestrref
+48067	Num-pad 3	bindablekeys.keynamestrref
+48068	Num-pad 4	bindablekeys.keynamestrref
+48069	Num-pad 5	bindablekeys.keynamestrref
+48070	Num-pad 6	bindablekeys.keynamestrref
+48071	Num-pad 7	bindablekeys.keynamestrref
+48072	Num-pad 8	bindablekeys.keynamestrref
+48073	Num-pad 9	bindablekeys.keynamestrref
+48074	Num-pad 0	bindablekeys.keynamestrref
+48075	Num-pad Decimal	bindablekeys.keynamestrref
+48076	Num-pad Minus	bindablekeys.keynamestrref
+48077	Num-pad Plus	bindablekeys.keynamestrref
+48078	Shift	bindablekeys.keynamestrref
+48079	Alt	bindablekeys.keynamestrref
+48080	CTRL	bindablekeys.keynamestrref
+48081	Tab	bindablekeys.keynamestrref
+48082	Escape	bindablekeys.keynamestrref
+48083	Home	bindablekeys.keynamestrref
+48084	End	bindablekeys.keynamestrref
+48085	Page Up	bindablekeys.keynamestrref
+48086	Page Down	bindablekeys.keynamestrref
+48087	Insert	bindablekeys.keynamestrref
+48088	Delete	bindablekeys.keynamestrref
+48089	Print Screen	bindablekeys.keynamestrref
+48090	F1	bindablekeys.keynamestrref
+48091	F2	bindablekeys.keynamestrref
+48092	F3	bindablekeys.keynamestrref
+48093	F4	bindablekeys.keynamestrref
+48094	F5	bindablekeys.keynamestrref
+48095	F6	bindablekeys.keynamestrref
+48096	F7	bindablekeys.keynamestrref
+48097	F8	bindablekeys.keynamestrref
+48098	F9	bindablekeys.keynamestrref
+48099	F10	bindablekeys.keynamestrref
+48100	F11	bindablekeys.keynamestrref
+48101	F12	bindablekeys.keynamestrref
+48102	A	bindablekeys.keynamestrref
+48103	B	bindablekeys.keynamestrref
+48104	C	bindablekeys.keynamestrref
+48105	D	bindablekeys.keynamestrref
+48106	E	bindablekeys.keynamestrref
+48107	F	bindablekeys.keynamestrref
+48108	G	bindablekeys.keynamestrref
+48109	H	bindablekeys.keynamestrref
+48110	I	bindablekeys.keynamestrref
+48111	J	bindablekeys.keynamestrref
+48112	K	bindablekeys.keynamestrref
+48113	L	bindablekeys.keynamestrref
+48114	M	bindablekeys.keynamestrref
+48115	N	bindablekeys.keynamestrref
+48116	O	bindablekeys.keynamestrref
+48117	P	bindablekeys.keynamestrref
+48118	Q	bindablekeys.keynamestrref
+48119	R	bindablekeys.keynamestrref
+48120	S	bindablekeys.keynamestrref
+48121	T	bindablekeys.keynamestrref
+48122	U	bindablekeys.keynamestrref
+48123	V	bindablekeys.keynamestrref
+48124	W	bindablekeys.keynamestrref
+48125	X	bindablekeys.keynamestrref
+48126	Y	bindablekeys.keynamestrref
+48127	Z	bindablekeys.keynamestrref
+48128	1	bindablekeys.keynamestrref
+48129	2	bindablekeys.keynamestrref
+48130	3	bindablekeys.keynamestrref
+48131	4	bindablekeys.keynamestrref
+48132	5	bindablekeys.keynamestrref
+48133	6	bindablekeys.keynamestrref
+48134	7	bindablekeys.keynamestrref
+48135	8	bindablekeys.keynamestrref
+48136	9	bindablekeys.keynamestrref
+48137	0	bindablekeys.keynamestrref
+48138	Space	bindablekeys.keynamestrref
+48139	Num-pad Enter	bindablekeys.keynamestrref
+48140	Caps-Lock	bindablekeys.keynamestrref
+48141	Pause	bindablekeys.keynamestrref
+48147	Game Menu	keymap.actionstrref
+48289	ToolTips	keymap.actionstrref
+48291	Activate Medical Item	keymap.actionstrref
+48293	Change Skill or Feat	keymap.actionstrref
+48295	Activate Mine	keymap.actionstrref
+48297	Change Hostile Power	keymap.actionstrref
+48299	Activate Non-medical Item	keymap.actionstrref
+48301	Change Hostile Item	keymap.actionstrref
+48303	Activate Left Action	keymap.actionstrref
+48305	Change Friendly Power	keymap.actionstrref
+48307	Activate Middle Action	keymap.actionstrref
+48309	Change Friendly Item	keymap.actionstrref
+48311	Activate Right Action	keymap.actionstrref
+48313	Default Action	keymap.actionstrref
+48315	Cancel combat	keymap.actionstrref
+48317	Mini-Game Action	keymap.actionstrref
+48319	Pan Camera Left	keymap.actionstrref
+48321	Pan Camera Right	keymap.actionstrref
+48382	Flourish Weapon	keymap.actionstrref
+48452	Previous Menu	keymap.actionstrref
+48453	Next Menu	keymap.actionstrref
+48456	Clear Combat Action	keymap.actionstrref
+48462	Action Menu Left	keymap.actionstrref
+48464	Action Menu Right	keymap.actionstrref
+48465	Action Menu Up	keymap.actionstrref
+48466	Action Menu Down	keymap.actionstrref
+48467	Action Menu Queue Action	keymap.actionstrref
+48468	Action Menu Clear Action	keymap.actionstrref
+48469	Action Menu Show/Hide	keymap.actionstrref
+48477	Pause Mini-Game	keymap.actionstrref
+48486	Activate Friendly Power	keymap.actionstrref
+48488	Change Default Action	keymap.actionstrref
+48521	Squad Recovery Kit	baseitems.name
+48533	Yavin Door 1	genericdoors.strref
+48988	Trandoshan	soundset.strref
+49068	StarWars.com Hyperspace	movies.strrefname
+49085	Assistant Lead Designer\nPRESTON WATAMANIUK	credits.name
+49086	Quick Load	keymap.actionstrref
+49088	Toggle Stealth	keymap.actionstrref
+49119	Republic Commando Teaser	movies.strrefname

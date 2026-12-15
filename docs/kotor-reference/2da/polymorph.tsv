@@ -1,0 +1,2 @@
+row_index	row_label	name	appearancetype	racialtype	portraitid	portrait	creatureweapon1	creatureweapon2	creatureweapon3	hideitem	equipped	str	con	dex	naturalacbonus	hpbonus	soundset
+0	0	POLYMORPH_TYPE_SITHSOLDIER	28	1	14	Carth	****	****	****	****	****	18	18	18	5	20	****

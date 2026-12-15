@@ -1,0 +1,4 @@
+row_index	row_label	desc	texture	gui	strrefname	dynmemratio	mem
+0	0	32MB_32BIT	swpc_tex_tpc	swpc_tex_gui	48003	0.750	31457280
+1	1	64MB_32BIT	swpc_tex_tpb	swpc_tex_gui	48004	0.750	62900000
+2	2	128MB_32BIT	swpc_tex_tpa	swpc_tex_gui	48005	0.750	134217728

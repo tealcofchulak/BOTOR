@@ -1,0 +1,14 @@
+row_index	row_label	label	visualeffect	rangedeffect
+0	0	Bludgeoning	****	****
+1	1	Piercing	****	****
+2	2	Slashing	****	****
+3	3	Universal	****	****
+4	4	Acid	****	****
+5	5	Cold	****	****
+6	6	Light_Side	****	****
+7	7	Electrical	****	****
+8	8	Fire	****	****
+9	9	Dark_Side	****	****
+10	10	Sonic	****	****
+11	11	Ion	****	****
+12	12	Blaster	****	4024

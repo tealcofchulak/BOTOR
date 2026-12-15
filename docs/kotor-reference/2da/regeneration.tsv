@@ -1,0 +1,3 @@
+row_index	row_label	label	healthregen	forceregen
+0	0	InCombat	0.0	0.0
+1	1	OutOfCombat	0.0	1.0

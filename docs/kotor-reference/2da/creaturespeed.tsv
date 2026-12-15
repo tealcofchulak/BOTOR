@@ -1,0 +1,13 @@
+row_index	row_label	label	name	2daname	walkrate	runrate
+0	0	PC_Movement	****	PLAYER	3.20	5.40
+1	1	Immobile	****	NOMOVE	0.00	0.00
+2	2	Very_Slow	****	VSLOW	0.75	1.50
+3	3	Slow	****	SLOW	1.25	2.50
+4	4	Normal	****	NORM	1.70	5.40
+5	5	Fast	****	FAST	2.00	6.00
+6	6	Very_Fast	****	VFAST	2.50	6.50
+7	7	Default	****	DEFAULT	1.70	5.40
+8	8	DM_Fast	****	DFAST	5.50	11.00
+9	9	HUGE	****	HUGE	5.00	10.00
+10	10	GIANT	****	GIANT	5.00	10.00
+11	11	Wee_Folk	****	Wee_Folk	0.7	1.4

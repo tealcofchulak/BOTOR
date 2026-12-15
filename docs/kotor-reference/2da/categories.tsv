@@ -1,0 +1,16 @@
+row_index	row_label	category
+0	1	Harmful_AOE_Discriminant
+1	2	Harmful_Ranged
+2	3	Harmful_Touch
+3	4	Beneficial_Healing_AOE
+4	5	Beneficial_Healing_Touch
+5	6	Beneficial_Conditional_AOE
+6	7	Beneficial_Conditional_Single
+7	8	Beneficial_Enhancement_Area
+8	9	Beneficial_Enhancement_Single
+9	10	Beneficial_Enhancement_Self
+10	11	Harmful_AOE_Indiscriminant
+11	12	TALENT_CATEGORY_BENEFICIAL_PROTECTION_SELF
+12	13	TALENT_CATEGORY_BENEFICIAL_PROTECTION_SINGLE
+13	14	TALENT_CATEGORY_BENEFICIAL_PROTECTION_AOE
+14	15	TALENT_CATEGORY_BENEFICIAL_SUMMON

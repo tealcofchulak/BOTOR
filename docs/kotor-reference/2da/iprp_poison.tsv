@@ -1,0 +1,7 @@
+row_index	row_label	name	label
+0	0	928	StrDamage
+1	1	929	DexDamage
+2	2	930	ConDamage
+3	3	931	IntDamage
+4	4	932	WisDamage
+5	5	933	ChaDamage

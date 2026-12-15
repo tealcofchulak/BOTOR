@@ -1,0 +1,7 @@
+row_index	row_label	label	acattackmod	strref
+0	0	INVALID	****	****
+1	1	TINY	2	****
+2	2	SMALL	1	****
+3	3	MEDIUM	0	****
+4	4	LARGE	-1	****
+5	5	HUGE	-2	****

@@ -1,0 +1,8 @@
+row_index	row_label	program	location	type	block
+0	0	Main	nwmain.exe	1	PrivateBuild
+1	1	Server	nwserver.exe	1	PrivateBuild
+2	2	Toolset	nwtoolset.exe	2	FileVersion
+3	3	Updater	nwupdate.exe	1	ProductVersion
+4	4	Config	nwconfig.exe	2	FileVersion
+5	5	Launcher	nwn.exe	2	FileVersion
+6	6	HakPak	utils\nwhak.exe	2	FileVersion

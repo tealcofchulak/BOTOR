@@ -1,0 +1,10 @@
+row_index	row_label	sound1	sound2	sound3
+0	swingshort	ls_swing_s0	ls_swing_s1	ls_swing_s0
+1	swinglong	ls_swing_l0	ls_swing_l0	ls_swing_l0
+2	swingtwirl	ls_swing_t0	ls_swing_t0	ls_swing_t0
+3	clash	ls_swing_c0	ls_swing_c0	ls_swing_c0
+4	parry	ls_parry0	ls_parry1	ls_parry2
+5	leather	ls_hit0	ls_hit1	ls_hit0
+6	wood	ls_hit0	ls_hit1	ls_hit0
+7	metal	ls_hit0	ls_hit1	ls_hit0
+8	stone	ls_hit0	ls_hit1	ls_hit0

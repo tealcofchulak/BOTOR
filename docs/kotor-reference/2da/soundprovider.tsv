@@ -1,0 +1,6 @@
+row_index	row_label	provider	eax	hardware	2d3dbias
+0	0	DirectSound3D Hardware Support	0	1	1.5
+1	1	Creative Labs EAX (TM)	1	1	1.5
+2	2	Creative Labs EAX 2 (TM)	2	1	1.5
+3	3	Creative Labs EAX 3 (TM)	3	1	1.5
+4	4	Miles Fast 2D Positional Audio	0	0	1.0

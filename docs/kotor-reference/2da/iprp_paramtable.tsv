@@ -1,0 +1,13 @@
+row_index	row_label	name	label	tableresref
+0	0	917	Type	IPRP_DAMAGETYPE
+1	1	918	Duration	IPRP_ONHITDUR
+2	2	919	Abilities	IPRP_ABILITIES
+3	3	920	AlignmentGroup	IPRP_ALIGNGRP
+4	4	921	Alignment	IPRP_ALIGNMENT
+5	5	922	RacialType	racialtypes
+6	6	923	Disease	disease
+7	7	924	Amount	IPRP_AMOUNT
+8	8	925	PoisonType	poison
+9	9	926	Color	IPRP_COLOR
+10	10	924	Amount	POISON
+11	11	927	Weight	IPRP_WEIGHTINC

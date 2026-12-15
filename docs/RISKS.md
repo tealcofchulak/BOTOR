@@ -1,0 +1,25 @@
+# Risks
+
+Toolchain, version and IP risks with mitigations. Add an entry to the log whenever a toolkit or game update is tested.
+
+| ID | Risk | Impact | Mitigation | State |
+|---|---|---|---|---|
+| R-01 | BG3 Toolkit Unlocked is unofficial and patch-fragile; a game or Toolkit update can break it or the saved level data | Work stops; data may not load | Pin versions (`SETUP.md`); block Steam auto-update; test any update in a scratch project first; log the outcome below | open: unlock version not yet pinned |
+| R-02 | Steam auto-updates BG3 or the Toolkit past the pins | Same as R-01 | "Only update when I launch", launch outside Steam, keep a backup of both install folders | open |
+| R-03 | The Toolkit is a Windows application; the only machine surveyed so far runs Linux | No machine can build levels | Owner to state where the Toolkit runs; test under Proton in M1.0 or use a Windows machine | open question |
+| R-04 | `docs/kotor-reference/` holds extracted K1 game data (tables and name strings) | Copyright exposure if the repo becomes public | Repo stays private; descriptions are not extracted by default; never publish or redistribute this folder | accepted while private |
+| R-05 | K1 / Star Wars names, characters and assets are third-party IP | Mod cannot be distributed; takedown risk if shared | Personal project, not distributed; original placeholders instead of K1 assets; record any third-party material in the registry | accepted |
+| R-06 | Copying from other authors' Force/lightsaber mods | Breaks Larian's rules and the authors' rights | Unpack for structural reference only; build from scratch; `third_party` field must be empty or justified | standing rule |
+| R-07 | K1 engine behaviour (round timing, FP regeneration, alignment scale, crit semantics) is not in the 2DA tables | Mapping built on memory instead of data | Marked "unverified" in `MAPPING.md`; confirm in K1 or extract scripts/GFF before building on it | open |
+| R-08 | `extract_kotor.py` uses its own KEY/BIF/2DA/TLK parsers | Silent mis-parse | Ran cleanly on the real install (209 tables, plausible contents spot-checked); `--self-test`; output hashes in `manifest.json`. Not cross-checked against KotOR Tool / PyKotor output yet | low; cross-check once |
+| R-09 | GFF data (templates, dialogue, areas) and scripts are not extracted | M2+ blocked on tooling | Extend the script or adopt PyKotor at the start of the milestone that needs it | planned |
+| R-10 | BG3 limits: fixed damage type list, integer resource costs, vanilla level cap below K1's range | Custom mechanics or compromises needed (MAP-007, MAP-008, MAP-011) | Decide in the owning milestone's design sub-milestone; prototype in `poc/` first | open |
+| R-11 | No Git remote and no `git-lfs` on the current machine | No sync or backup; binaries could be committed without LFS | Create a private remote; install `git-lfs` before any binary is added; checker warns | open |
+| R-12 | Project hooks load when a Claude Code session starts and may need approval per machine | Commit hook silently inactive on a new machine | `SETUP.md` step 3 self-test; `/handoff` runs the checker explicitly as well | mitigated |
+| R-13 | The commit hook only guards commits made through Claude Code's Bash tool | Manual terminal commits bypass it | `main` rule + `/handoff`; optionally add a Git `pre-commit` hook calling the checker | accepted |
+
+## Update / test log
+
+| Date | What was tested | Versions | Outcome |
+|---|---|---|---|
+| 2026-12-15 | K1 extraction on the Steam install | K1 build 4143502 | 209 tables, 1456 name strings, no parse problems |
